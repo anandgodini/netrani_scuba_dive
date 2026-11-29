@@ -1,27 +1,34 @@
 const fs = require('fs');
+const path = require('path');
 
-const snippet = fs.readFileSync('scratch/new_post_snippet.ts', 'utf8');
-let postsTs = fs.readFileSync('src/data/posts.ts', 'utf8');
+const postsFilePath = path.join(__dirname, '..', 'src', 'data', 'posts.ts');
+let postsContent = fs.readFileSync(postsFilePath, 'utf8');
 
-// Detect line ending
-const isCrlf = postsTs.includes('\r\n');
-const lineEnd = isCrlf ? '\r\n' : '\n';
-const targetStr = `export const blogPosts: BlogPost[] = [${lineEnd}`;
+const newPost = JSON.parse(fs.readFileSync(path.join(__dirname, 'new_post_object.json'), 'utf8'));
 
-if (!postsTs.includes(targetStr)) {
-  console.log('Trying regex match...');
-  const match = postsTs.match(/export const blogPosts:\s*BlogPost\[\]\s*=\s*\[\r?\n/);
-  if (!match) {
-    console.error('Regex match failed!');
-    process.exit(1);
-  }
-  const formattedSnippet = isCrlf ? snippet.replace(/\r?\n/g, '\r\n') : snippet.replace(/\r\n/g, '\n');
-  const updated = postsTs.slice(0, match.index + match[0].length) + formattedSnippet + postsTs.slice(match.index + match[0].length);
-  fs.writeFileSync('src/data/posts.ts', updated, 'utf8');
-  console.log('Successfully inserted new post into src/data/posts.ts via regex!');
-} else {
-  const formattedSnippet = isCrlf ? snippet.replace(/\r?\n/g, '\r\n') : snippet.replace(/\r\n/g, '\n');
-  const updated = postsTs.replace(targetStr, targetStr + formattedSnippet);
-  fs.writeFileSync('src/data/posts.ts', updated, 'utf8');
-  console.log('Successfully inserted new post into src/data/posts.ts!');
+// Format the new post into TypeScript object syntax matching posts.ts
+const postTs = `  {
+    slug: ${JSON.stringify(newPost.slug)},
+    title: ${JSON.stringify(newPost.title)},
+    metaTitle: ${JSON.stringify(newPost.metaTitle)},
+    subtitle: ${JSON.stringify(newPost.subtitle)},
+    description: ${JSON.stringify(newPost.description)},
+    category: ${JSON.stringify(newPost.category)},
+    tags: ${JSON.stringify(newPost.tags)},
+    readTime: ${JSON.stringify(newPost.readTime)},
+    date: ${JSON.stringify(newPost.date)},
+    coverImage: ${JSON.stringify(newPost.coverImage)},
+    faq: ${JSON.stringify(newPost.faq, null, 10).replace(/^/gm, '    ').trim()},
+    content: \`${newPost.content.replace(/`/g, '\\`').replace(/\${/g, '\\${')}\`
+  },\n`;
+
+const targetMatch = postsContent.match(/export const blogPosts:\s*BlogPost\[\]\s*=\s*\[\r?\n/);
+if (!targetMatch) {
+  console.error("Target regex not found in posts.ts");
+  process.exit(1);
 }
+
+const target = targetMatch[0];
+const updatedContent = postsContent.replace(target, target + postTs);
+fs.writeFileSync(postsFilePath, updatedContent, 'utf8');
+console.log("Successfully inserted new blog post into src/data/posts.ts!");
