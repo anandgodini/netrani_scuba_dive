@@ -7,7 +7,7 @@ import {
 } from "@/components/SlushElements";
 
 export const metadata: Metadata = {
-  title: "Contact Netrani Scuba Dive: Phone Number, WhatsApp & Dive Desk",
+  title: "Contact Netrani Scuba Dive | Phone & WhatsApp Desk",
   description:
     "Direct contact number, WhatsApp desk, map directions, and reporting location details for Netrani Scuba Dive bookings at Netrani Island.",
   keywords: [
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     canonical: "https://www.netraniscubadive.in/contact",
   },
   openGraph: {
-    title: "Contact Netrani Scuba Dive: Phone Number, WhatsApp & Dive Desk",
+    title: "Contact Netrani Scuba Dive | Phone & WhatsApp Desk",
     description:
       "Direct contact number, WhatsApp desk, map directions, and reporting location details for Netrani Scuba Dive bookings at Netrani Island.",
     url: "https://www.netraniscubadive.in/contact",

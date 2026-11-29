@@ -11,9 +11,9 @@ import {
 } from "@/components/SlushElements";
 
 export const metadata: Metadata = {
-  title: "Netrani Island Scuba Diving with Netrani Scuba Dive: Package & Price (₹3,500)",
+  title: "Netrani Island Scuba Diving Packages & Prices (₹3,500)",
   description:
-    "Book the full Netrani Island scuba diving experience with Netrani Scuba Dive for ₹3,500. Includes 30–40 min reef dive, 1:1 certified instructor, boat trip, gear, and free HD media.",
+    "Book Netrani Island scuba diving with Netrani Scuba Dive for ₹3,500. Includes 30–40 min reef dive, 1:1 certified instructor, boat cruise, gear, and free HD media.",
   keywords: [
     "Netrani Island scuba diving",
     "Netrani Scuba Dive",
@@ -31,9 +31,9 @@ export const metadata: Metadata = {
     canonical: "https://www.netraniscubadive.in/netrani-scuba-diving",
   },
   openGraph: {
-    title: "Netrani Island Scuba Diving with Netrani Scuba Dive: Package & Price (₹3,500)",
+    title: "Netrani Island Scuba Diving Packages & Prices (₹3,500)",
     description:
-      "Book the full Netrani Island scuba diving experience with Netrani Scuba Dive for ₹3,500. Includes 30–40 min reef dive, 1:1 certified instructor, boat trip, gear, and free HD media.",
+      "Book Netrani Island scuba diving with Netrani Scuba Dive for ₹3,500. Includes 30–40 min reef dive, 1:1 certified instructor, boat cruise, gear, and free HD media.",
     url: "https://www.netraniscubadive.in/netrani-scuba-diving",
     siteName: "Netrani Scuba Dive",
     images: [

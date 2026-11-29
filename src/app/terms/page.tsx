@@ -3,7 +3,7 @@ import Link from "next/link";
 import { InflatableRibbon, CheckmarkSticker } from "@/components/SlushElements";
 
 export const metadata: Metadata = {
-  title: "Terms and Conditions: Booking & Cancellations | Netrani Scuba Dive",
+  title: "Terms & Conditions: Booking & Cancellation Policy",
   description:
     "Review our booking policy, cancellation terms, refund procedures, and weather-related rescheduling guidelines at Netrani Scuba Dive.",
   keywords: [
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     canonical: "https://www.netraniscubadive.in/terms",
   },
   openGraph: {
-    title: "Terms and Conditions: Booking & Cancellations | Netrani Scuba Dive",
+    title: "Terms & Conditions: Booking & Cancellation Policy",
     description:
       "Review our booking policy, cancellation terms, refund procedures, and weather-related rescheduling guidelines at Netrani Scuba Dive.",
     url: "https://www.netraniscubadive.in/terms",

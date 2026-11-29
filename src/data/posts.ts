@@ -1,4 +1,4 @@
-export interface BlogPost {
+﻿export interface BlogPost {
   slug: string;
   title: string;
   metaTitle?: string;
@@ -289,7 +289,7 @@ If you are planning an adventure in coastal Karnataka, explore the **netrani scu
     title: "Netrani Scuba Diving: What Happens During Your First Underwater Adventure?",
     metaTitle: "Netrani Scuba Diving: What to Expect on Your First Dive",
     subtitle: "Learn what happens during your first Netrani scuba diving adventure off Murudeshwar. Discover marine life, step-by-step dive flow, overcoming anxiety, photography tips, and safety essentials.",
-    description: "What happens during your first Netrani scuba diving experience? Discover marine life encounters, step-by-step dive process, breathing tips, photography advice, and safety.",
+    description: "What happens during your first Netrani scuba dive? Learn the step-by-step dive process, breathing tips, marine encounters, photography advice, and safety.",
     category: "Scuba Diving Guides",
     tags: ["Netrani Scuba Diving","First Time Scuba","Murudeshwar Scuba","Scuba Diving in Netrani Island","Netrani Marine Life","Beginner Diving Tips"],
     readTime: "8 min read",
@@ -713,9 +713,9 @@ Visit [Netrani Scuba Dive](/) to learn more about the diving experience and enqu
   {
     slug: "netrani-scuba-dive-beyond-the-first-dive",
     title: "Netrani Scuba Dive: Beyond the First Dive – Discover Marine Life and Underwater Adventures",
-    metaTitle: "Netrani Scuba Dive: Beyond the First Dive – Marine Life & Adventures",
+    metaTitle: "Netrani Scuba Dive: Beyond the First Dive (Guide)",
     subtitle: "Discover marine life and underwater adventures at Netrani Island off Murudeshwar. Learn what to expect, how to prepare, underwater photography tips, and essential safety advice.",
-    description: "Explore Netrani scuba dive near Murudeshwar. Discover colourful marine life, first-time diving advice, underwater photography tips, package selection, and safety essentials.",
+    description: "Explore Netrani scuba diving near Murudeshwar. Discover rich marine life, first-time diving tips, underwater photography, and essential safety guidelines.",
     category: "Scuba Diving Guides",
     tags: ["Netrani Scuba Dive","Netrani Island Diving","Murudeshwar Scuba","Marine Life Netrani","First Time Scuba","Underwater Photography Netrani"],
     readTime: "9 min read",
@@ -1800,7 +1800,7 @@ Make your next Murdeshwar trip an unforgettable underwater adventure!`
   {
     "slug": "netrani-island-scuba-diving",
     "title": "Netrani Island Scuba Diving: Complete Guide to an Unforgettable Underwater Adventure",
-    "metaTitle": "Netrani Island Scuba Diving: Packages, Beginners & Travel Guide",
+    "metaTitle": "Netrani Island Scuba Diving: Beginner Travel Guide",
     "subtitle": "Discover Netrani Island scuba diving near Murudeshwar. Explore underwater marine life, beginner dives, packages, the best season and travel tips.",
     "description": "Discover Netrani Island scuba diving near Murudeshwar. Explore underwater marine life, beginner dives, packages, the best season and travel tips.",
     "category": "Guides",
@@ -1924,7 +1924,7 @@ Make your next Murdeshwar trip an unforgettable underwater adventure!`
   {
     "slug": "scubadive-in-netrani-island",
     "title": "Scubadive in Netrani Island: A Complete Guide for First-Time Divers and Adventure Lovers",
-    "metaTitle": "Scubadive in Netrani Island: Packages, Experience & Travel Guide",
+    "metaTitle": "Scubadive in Netrani Island: Packages & Experience",
     "subtitle": "Planning a scubadive in Netrani Island? Explore the underwater experience, marine life, diving packages, best season, travel tips and booking advice.",
     "description": "Planning a scubadive in Netrani Island? Explore the underwater experience, marine life, diving packages, best season, travel tips and booking advice.",
     "category": "Guides",
@@ -2097,7 +2097,7 @@ Make your next Murdeshwar trip an unforgettable underwater adventure!`
   {
     slug: "murdeshwar-scuba-dive-netrani-island",
     title: "Murdeshwar Scuba Dive: Explore the Underwater World of Netrani Island",
-    metaTitle: "Murdeshwar Scuba Dive: Explore the Underwater World of Netrani Island",
+    metaTitle: "Murdeshwar Scuba Dive: Explore Netrani Island Reefs",
     subtitle: "Planning a Murdeshwar scuba dive? Discover Netrani Island reef packages, pricing from ₹3,500, beginner try-dives, safety tips, and travel routes.",
     description: "Complete guide to Murdeshwar scuba dive trips. Explore Netrani Island coral reefs, deep dive packages from ₹3,500, beginner guidelines, seasons, and booking advice.",
     category: "Packages",
@@ -2310,9 +2310,9 @@ Explore our [Netrani Island scuba diving packages](/netrani-scuba-diving) and [c
   {
     slug: "netrani-scuba-diving-explore-underwater-world",
     title: "Netrani Scuba Diving: Explore the Underwater World of Netrani Island",
-    metaTitle: "Netrani Scuba Diving: Explore the Underwater World of Netrani Island",
+    metaTitle: "Netrani Scuba Diving: Explore the Underwater World",
     subtitle: "Discover coral reef formations, marine biodiversity, beginner try-dives, boat trips, and essential booking checklists for Netrani Island scuba diving.",
-    description: "Complete guide to Netrani scuba diving. Explore the underwater coral reefs, marine life sightings, beginner requirements, best seasons, boat travel, and booking tips.",
+    description: "Guide to Netrani scuba diving: explore vibrant coral reefs, marine life sightings, beginner requirements, best seasons, boat transfers, and booking tips.",
     category: "Guides",
     tags: [
           "netrani scuba diving",
@@ -2553,7 +2553,7 @@ Explore our [Netrani Island scuba diving packages](/netrani-scuba-diving) or [co
   {
     slug: "murudeshwar-water-sports-guide",
     title: "Murudeshwar Water Sports: Explore Exciting Activities on the Karnataka Coast",
-    metaTitle: "Murudeshwar Water Sports: Explore Exciting Activities on the Coast",
+    metaTitle: "Murudeshwar Water Sports: Coastal Activities Guide",
     subtitle: "Looking for thrilling water sports in Murudeshwar? Discover scuba diving at Netrani Island, jet skiing, speed boats, banana rides, safety tips, and seasons.",
     description: "Complete guide to Murudeshwar water sports. Explore scuba diving at Netrani Island, jet skiing, speed boat rides, banana boats, costs, best seasons, and safety tips.",
     category: "Activities",
@@ -2963,7 +2963,7 @@ Make your Murudeshwar trip more memorable with an experience beneath the Arabian
   {
     slug: "scuba-diving-vs-snorkelling-netrani-island",
     title: "Scuba Diving vs Snorkelling at Netrani Island: Which Should You Choose?",
-    metaTitle: "Scuba Diving vs Snorkelling at Netrani Island | Netrani Scuba Dive",
+    metaTitle: "Scuba Diving vs Snorkelling at Netrani Island Guide",
     subtitle: "Unsure whether to choose scuba diving or snorkelling at Netrani Island? Compare equipment, depth, water skills, underwater views, and suitability for beginners.",
     description: "Compare scuba diving vs snorkelling at Netrani Island. Discover the differences in equipment, underwater immersion, swimming requirements, and package inclusions.",
     category: "Comparison",
@@ -3177,7 +3177,7 @@ You can explore our [Netrani Island scuba diving packages](/netrani-scuba-diving
   {
     slug: "netrani-island-scuba-diving-photos-and-videos",
     title: "Netrani Island Scuba Diving Photos and Videos: Explore the Underwater World",
-    metaTitle: "Netrani Island Scuba Diving Photos & Videos | Netrani Scuba Dive",
+    metaTitle: "Netrani Island Scuba Diving Photos & HD Videos",
     subtitle: "Explore high-definition underwater photos and action videos from Netrani Island. Discover coral reefs, marine wildlife, first-timer dive moments, and gallery highlights.",
     description: "Browse authentic Netrani Island scuba diving photos and videos. See coral reefs, exotic marine life, and diver action shots before booking your Murudeshwar dive.",
     category: "Gallery",
@@ -3363,7 +3363,7 @@ Your own underwater experience can become a collection of memories worth revisit
     title: "Netrani Scuba Diving Timings: Best Time to Plan Your Dive",
     metaTitle: "Netrani Scuba Diving Timings: Best Time to Plan Your Dive",
     subtitle: "Planning a scuba diving trip to Netrani Island? Discover daily operating windows (8:00 AM–3:00 PM), reporting times, boat crossing schedules, dive durations, and weather tips.",
-    description: "Complete guide to Netrani scuba diving timings. Learn daily operating windows (8:00 AM to 3:00 PM), boat departure schedules, underwater dive durations, and trip planning tips.",
+    description: "Complete guide to Netrani scuba diving timings: daily operating hours (8 AM to 3 PM), boat departure schedules, underwater durations, and planning tips.",
     category: "Timings",
     tags: [
           "netrani scuba diving timings",
@@ -3571,7 +3571,7 @@ If you are ready to plan your underwater experience, explore the [Netrani Island
   {
     slug: "can-non-swimmers-do-scuba-diving-in-murudeshwar",
     title: "Can Non-Swimmers Do Scuba Diving in Murudeshwar? Complete Beginner Guide",
-    metaTitle: "Can Non-Swimmers Do Scuba Diving in Murudeshwar? | Netrani Scuba Dive",
+    metaTitle: "Can Non-Swimmers Do Scuba Diving in Murudeshwar?",
     subtitle: "Do you want to scuba dive near Murudeshwar without knowing how to swim? Discover eligibility rules, safety briefings, beginner try-dives, and essential planning advice.",
     description: "Learn whether non-swimmers can do scuba diving in Murudeshwar and Netrani Island. Understand introductory dive requirements, water comfort, and safety precautions.",
     category: "Beginners",
@@ -3843,9 +3843,9 @@ Explore our [beginner-friendly scuba diving experience](/intro-scuba-diving) and
   {
     slug: "murudeshwar-to-netrani-island-distance-boat-journey",
     title: "Murudeshwar to Netrani Island: Distance, Boat Journey and Travel Guide",
-    metaTitle: "Murudeshwar to Netrani Island: Distance, Boat Journey & Travel Guide",
+    metaTitle: "Murudeshwar to Netrani Island: Distance & Boat Trip",
     subtitle: "Planning a boat trip from Murudeshwar to Netrani Island? Discover exact offshore distances, boat timings, travel stages, reporting locations, and sea safety tips.",
-    description: "Complete guide to travelling from Murudeshwar to Netrani Island. Find exact offshore distance (19.35 km), boat journey timings (1.5 hrs), reporting points, and diving tips.",
+    description: "Guide to travelling from Murudeshwar to Netrani Island: offshore distance (19 km), boat trip timings (1.5 hrs), beach reporting points, and travel advice.",
     category: "Travel",
     tags: [
           "murudeshwar to netrani island distance",
@@ -4035,9 +4035,9 @@ A well-planned trip helps you enjoy the journey and make informed decisions befo
   {
     slug: "best-time-scuba-diving-netrani-island",
     title: "Best Time for Scuba Diving in Netrani Island: Season, Weather & Tips",
-    metaTitle: "Best Time for Scuba Diving in Netrani Island: Season, Weather & Tips",
+    metaTitle: "Best Time for Scuba Diving in Netrani Island (Season)",
     subtitle: "Planning a scuba diving trip near Murudeshwar? Discover seasonal weather patterns, underwater visibility guidelines, and essential tips for planning your Netrani Island dive.",
-    description: "Explore the best time for scuba diving in Netrani Island. Learn seasonal weather patterns, monthly visibility guidelines, and essential planning advice before booking.",
+    description: "Discover the best time for scuba diving at Netrani Island. Learn seasonal weather, water visibility by month, and essential planning tips before you book.",
     category: "Season",
     tags: [
           "best time for scuba diving in netrani island",
@@ -4304,9 +4304,9 @@ Planning your Netrani Island trip? Explore our [Netrani Island scuba diving pack
   {
     slug: "murudeshwar-scuba-diving-packages",
     title: "Murudeshwar Scuba Diving Packages: 3 Options Compared for Beginners and Divers",
-    metaTitle: "Murudeshwar Scuba Diving Packages: 3 Options Compared for Beginners and Divers",
+    metaTitle: "Murudeshwar Scuba Diving Packages: 3 Options Compared",
     subtitle: "Planning a dive trip? Compare Murudeshwar scuba diving packages across duration, boat transfers, instructor support, inclusions, and pricing to find the right fit for your experience level.",
-    description: "Compare 3 Murudeshwar scuba diving packages for beginners and divers. Review Netrani Adventures, Netrani Scuba Dive, and Dive Netrani on prices, dive time, and inclusions.",
+    description: "Compare top Murudeshwar scuba diving packages for beginners and certified divers. Review prices, dive duration, gear, and boat transfers before booking.",
     category: "Packages",
     tags: [
       "murudeshwar scuba diving packages",
@@ -5543,7 +5543,7 @@ If you are ready to explore the underwater world around Netrani Island, check th
     title: "Murudeshwar Scuba Diving: The Complete First-Timer's Trip Guide (2026)",
     metaTitle: "Murudeshwar Scuba Diving: First-Timer's Trip Guide 2026",
     subtitle: "Never dived before? From reaching Murudeshwar to your very first breath underwater at Netrani Island - here's exactly how to plan a first-time scuba diving trip.",
-    description: "Planning your first scuba dive in Murudeshwar? A complete 2026 first-timer's guide - how to reach, best time, prices, dive-day steps, what to pack, and how to book Netrani Island.",
+    description: "Planning your first scuba dive in Murudeshwar? Complete 2026 guide covers travel, costs, dive-day steps, packing list, and how to book Netrani Island.",
     category: "Guides",
     tags: ["Murudeshwar", "Netrani Island", "Scuba Diving", "First-Timer", "Beginners", "2026 Guide", "Packages", "Non-Swimmers", "What to Pack"],
     readTime: "7 min read",
@@ -5691,7 +5691,7 @@ A: Coral reefs and a wide range of reef fish - butterflyfish, parrotfish, trigge
   {
     slug: "scuba-diving-murudeshwar-netrani-island-guide",
     title: "Scuba Diving in Murudeshwar: The Complete 2026 Guide to Netrani Island",
-    metaTitle: "Scuba Diving in Murudeshwar: The Complete 2026 Guide to Netrani Island",
+    metaTitle: "Scuba Diving in Murudeshwar: 2026 Netrani Island Guide",
     subtitle: "Everything you need to know - prices, best season, marine life, safety, non-swimmer guidance, and how to book your Netrani Island dive.",
     description: "Everything about scuba diving in Murudeshwar and Netrani Island - 2026 prices, best season, marine life, safety, and how to book. Beginners and non-swimmers welcome.",
     category: "Guides",
@@ -5846,9 +5846,9 @@ A: Comprehensive coral reefs and a wide range of reef fish - butterflyfish, parr
   {
     slug: "gandhada-gudi-netrani-scuba-diving-puneeth-rajkumar",
     title: "Gandhada Gudi, Netrani & the Underwater World of Karnataka: Where Puneeth Rajkumar Met the Sea",
-    metaTitle: "Gandhada Gudi & Netrani Scuba Diving | Puneeth Rajkumar's Underwater Journey",
+    metaTitle: "Gandhada Gudi & Netrani Scuba: Puneeth's Dive",
     subtitle: "Where Dr. Puneeth Rajkumar and filmmaker Amoghavarsha JS met the Arabian Sea and revealed Karnataka's breathtaking underwater realm.",
-    description: "Discover the connection between Puneeth Rajkumar's Gandhada Gudi, Amoghavarsha and Netrani Island. Explore the underwater world and experience Netrani scuba diving from Murudeshwar.",
+    description: "Explore Puneeth Rajkumar's Gandhada Gudi journey at Netrani Island with Amoghavarsha. Discover Karnataka's marine sanctuary and plan your Murudeshwar dive.",
     category: "Netrani Island",
     tags: ["Netrani Island", "Gandhada Gudi", "Puneeth Rajkumar", "Amoghavarsha", "Scuba Diving", "Murudeshwar"],
     readTime: "7 min read",
@@ -6130,6 +6130,7 @@ Please note the international diving safety rule regarding high-altitude travel 
   {
     slug: "scuba-diving-age-limit",
     title: "Scuba Diving Age Limit in India & Murudeshwar: Minimum Age Rules",
+    metaTitle: "Scuba Diving Age Limit in Murudeshwar: Rules & Guide",
     description: "Find out the minimum and maximum age limit, medical rules, and weight criteria for diving in Murudeshwar.",
     category: "Eligibility",
     tags: ["Eligibility", "Safety", "Medical", "Rules", "Murudeshwar"],
@@ -6251,6 +6252,7 @@ Here is exactly what happens during your dive session:
   {
     slug: "netrani-island-guide",
     title: "Netrani Island Scuba Guide: Distance, Best Time & Booking 2026",
+    metaTitle: "Netrani Island Scuba Guide: Distance, Time & Cost",
     description: "Complete guide to Netrani Island, also known as Pigeon Island. Location, marine life, and travel info.",
     category: "Guides",
     tags: ["Guides", "Netrani", "Island", "Murudeshwar", "Corals"],
@@ -6528,6 +6530,7 @@ For a more leisurely pace, combine the best of both destinations over a weekend:
   {
     slug: "scuba-diving-near-udupi",
     title: "Scuba Trip From Udupi & Manipal (2026): Cab, Bus & Group Plan",
+    metaTitle: "Scuba Trip from Udupi & Manipal (2026 Travel Guide)",
     description: "Complete guide on scuba trip from udupi & manipal (2026): cab, bus & group plan. Learn prices, timings, and rules for Murudeshwar scuba.",
     category: "Travel",
     tags: ["Travel", "Udupi", "Manipal", "Student Deals", "Road Trip"],
@@ -6584,6 +6587,7 @@ Murudeshwar is the #1 adventure weekend getaway for students from MAHE (Manipal 
   {
     slug: "murudeshwar-scuba-diving-from-bangalore",
     title: "Murudeshwar Scuba Diving from Bangalore: Distance & Route 2026",
+    metaTitle: "Murudeshwar Scuba Diving from Bangalore: Route & Tips",
     description: "Complete guide on murudeshwar scuba diving from bangalore: distance & route 2026. Learn prices, timings, and rules for Murudeshwar scuba.",
     category: "Travel",
     tags: ["Travel", "Bangalore", "Route", "Weekend Trip", "Itinerary"],
@@ -6907,6 +6911,7 @@ Diving at Netrani reminds us that nature's greatest wonders are often hidden jus
   {
     slug: "best-scuba-diving-netrani-island",
     title: "Best Scuba Diving at Netrani Island: Price, Time & Booking 2026",
+    metaTitle: "Best Scuba Diving at Netrani Island: Price & Timing",
     description: "Complete guide on best scuba diving at netrani island: price, time & booking 2026. Learn prices, timings, and rules for Murudeshwar scuba.",
     category: "Booking",
     tags: ["Booking", "Price", "Best Diving", "Netrani Island", "Packages"],
@@ -7152,6 +7157,7 @@ We have tailored our packages to cater to first-time beginners, non-swimmers, av
   {
     slug: "water-sports-murudeshwar",
     title: "Water Sports in Murudeshwar: Activity Comparison & Prices (2026)",
+    metaTitle: "Water Sports in Murudeshwar: Activity & Price Guide",
     description: "Complete guide on water sports in murudeshwar: activity comparison & prices (2026). Learn prices, timings, and rules for Murudeshwar scuba.",
     category: "Water Sports",
     tags: ["Water Sports", "Activities", "Prices", "Murudeshwar", "Adventure"],
@@ -7798,7 +7804,7 @@ Don't miss out on the action during your Murudeshwar trip. Contact us to reserve
   {
     slug: "murudeshwar-adventure-activities-things-to-do",
     title: "10 Best Murudeshwar Adventure Activities & Things to Do (2026)",
-    metaTitle: "10 Best Murudeshwar Adventure Activities & Things to Do (2026)",
+    metaTitle: "10 Best Murudeshwar Adventure Activities & Sports",
     subtitle: "Discover the ultimate Murudeshwar adventure activities! From scuba diving at Netrani Island to Honnavar kayaking, beach treks, and historic forts.",
     description: "Discover the ultimate Murudeshwar adventure activities! From scuba diving at Netrani Island to Honnavar kayaking, beach treks, and historic forts.",
     category: "Guides",
@@ -8573,7 +8579,7 @@ This makes it extremely convenient to walk into an office and secure your Murude
   {
     slug: "best-scuba-diving-in-murudeshwar-from-bangalore",
     title: "Best Scuba Diving in Murudeshwar from Bangalore: Netrani Island Guide",
-    metaTitle: "Best Scuba Diving in Murudeshwar from Bangalore: Netrani Island Guide",
+    metaTitle: "Best Murudeshwar Scuba Diving from Bangalore (Guide)",
     subtitle: "Planning a trip from Bangalore to the coast and looking for thebest scuba diving in Murudeshwar?",
     description: "Planning a trip from Bangalore to the coast and looking for thebest scuba diving in Murudeshwar?",
     category: "Travel & Routes",
@@ -9499,7 +9505,7 @@ For the complete overview, including the main attractions, diving options and pl
   {
     slug: "murudeshwar-scuba-dive-guide",
     title: "Murudeshwar Scuba Dive: Complete Guide to Scuba Diving in Murudeshwar",
-    metaTitle: "Murudeshwar Scuba Dive: Complete Guide to Scuba Diving in Murudeshwar",
+    metaTitle: "Murudeshwar Scuba Dive: Complete Visitor Guide",
     subtitle: "Planning a Murudeshwar scuba dive during your next trip to Karnataka?",
     description: "Planning a Murudeshwar scuba dive during your next trip to Karnataka?",
     category: "Guides",
@@ -10022,7 +10028,7 @@ Plan your dive, respect the marine environment and enjoy exploring the underwate
   {
     slug: "murudeshwar-scuba-diving-guide",
     title: "Murudeshwar Scuba Diving: Complete Guide to Netrani Island, Prices, Packages & More",
-    metaTitle: "Murudeshwar Scuba Diving: Complete Guide to Netrani Island, Prices, Packages & More",
+    metaTitle: "Murudeshwar Scuba Diving: Netrani Packages & Guide",
     subtitle: "Looking for an unforgettable underwater adventure on the Karnataka coast?Murudeshwar scuba divingis an exciting experience for travellers who want to explore th...",
     description: "Looking for an unforgettable underwater adventure on the Karnataka coast?Murudeshwar scuba divingis an exciting experience for travellers who want to explore th...",
     category: "Guides",
@@ -10549,7 +10555,7 @@ Plan yourMurudeshwar scuba divingexperience and discover what lies beneath the A
   {
     slug: "netrani-island-scuba-diving-booking-guide",
     title: "Netrani Island Scuba Diving Booking: Price, Packages & Complete Booking Guide",
-    metaTitle: "Netrani Island Scuba Diving Booking: Price, Packages & Complete Booking Guide",
+    metaTitle: "Netrani Island Scuba Booking: Price & Package Guide",
     subtitle: "Planning a Netrani Island scuba diving booking for your next adventure?",
     description: "Complete booking guide for Netrani Island scuba diving with package prices, operator inclusions, safety tips, and reservation advice.",
     category: "Booking & Tips",
@@ -11090,7 +11096,7 @@ For the broader booking information, visit ourScuba Diving Booking in Murudeshwa
   {
     slug: "netrani-island-scuba-diving-booking-how-to-book",
     title: "Netrani Island Scuba Diving Booking: Price, Packages & How to Book",
-    metaTitle: "Netrani Island Scuba Diving Booking: Price, Packages & How to Book",
+    metaTitle: "How to Book Netrani Island Scuba Diving: Packages",
     subtitle: "Wondering how to book your Netrani Island scuba diving trip?",
     description: "Step-by-step guide on how to book Netrani Island scuba diving packages, check available slots, compare prices, and prepare for your dive.",
     category: "Booking & Tips",
@@ -11641,7 +11647,7 @@ When you're ready to plan your dive, make sure you understand the booking detail
   {
     slug: "netrani-island-scuba-diving-booking-complete-guide",
     title: "Netrani Island Scuba Diving Booking: Complete Guide to Book Your Dive",
-    metaTitle: "Netrani Island Scuba Diving Booking: Complete Guide to Book Your Dive",
+    metaTitle: "Netrani Island Scuba Booking: Complete 2026 Guide",
     subtitle: "Planning aNetrani Island scuba diving bookingfor your next adventure trip?",
     description: "Planning aNetrani Island scuba diving bookingfor your next adventure trip?",
     category: "Booking & Tips",
@@ -13691,7 +13697,7 @@ Plan your trip, respect the marine environment and get ready to explore the unde
   {
     slug: "scuba-diving-in-murudeshwar-guide",
     title: "Scuba Diving in Murudeshwar: Complete Guide to Netrani Island Diving",
-    metaTitle: "Scuba Diving in Murudeshwar: Complete Guide to Netrani Island Diving",
+    metaTitle: "Scuba Diving in Murudeshwar: Netrani Island Guide",
     subtitle: "Planning a coastal adventure in Karnataka?Scuba diving in Murudeshwaris an exciting way to explore the Arabian Sea and experience the underwater world around Ne...",
     description: "Planning a coastal adventure in Karnataka?Scuba diving in Murudeshwaris an exciting way to explore the Arabian Sea and experience the underwater world around Ne...",
     category: "Guides",

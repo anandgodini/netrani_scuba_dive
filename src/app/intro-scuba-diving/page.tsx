@@ -11,9 +11,9 @@ import {
 } from "@/components/SlushElements";
 
 export const metadata: Metadata = {
-  title: "Beginner Scuba Diving with Netrani Scuba Dive: Intro Try Dive (₹1,999)",
+  title: "Beginner Scuba Diving at Netrani Island (₹1,999 Try Dive)",
   description:
-    "Experience beginner scuba diving at Netrani Island with Netrani Scuba Dive for ₹1,999. Ideal entry-level dive for beginners and non-swimmers with 1:1 certified instructor & free HD media.",
+    "Try beginner scuba diving at Netrani Island for ₹1,999. Ideal entry-level try dive for non-swimmers with 1:1 certified instructor guidance and free HD media.",
   keywords: [
     "Beginner scuba diving in Murudeshwar",
     "Netrani Scuba Dive",
@@ -30,9 +30,9 @@ export const metadata: Metadata = {
     canonical: "https://www.netraniscubadive.in/intro-scuba-diving",
   },
   openGraph: {
-    title: "Beginner Scuba Diving with Netrani Scuba Dive: Intro Try Dive (₹1,999)",
+    title: "Beginner Scuba Diving at Netrani Island (₹1,999 Try Dive)",
     description:
-      "Experience beginner scuba diving at Netrani Island with Netrani Scuba Dive for ₹1,999. Ideal entry-level dive for beginners and non-swimmers with 1:1 certified instructor & free HD media.",
+      "Try beginner scuba diving at Netrani Island for ₹1,999. Ideal entry-level try dive for non-swimmers with 1:1 certified instructor guidance and free HD media.",
     url: "https://www.netraniscubadive.in/intro-scuba-diving",
     siteName: "Netrani Scuba Dive",
     images: [

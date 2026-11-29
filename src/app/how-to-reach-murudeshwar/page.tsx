@@ -6,7 +6,7 @@ import {
 } from "@/components/SlushElements";
 
 export const metadata: Metadata = {
-  title: "How to Reach Murudeshwar for Netrani Scuba Dive: Directions, Map & Travel Info",
+  title: "How to Reach Murudeshwar for Netrani Scuba Diving",
   description:
     "Easiest ways to reach Murudeshwar for scuba diving with Netrani Scuba Dive. Travel guidelines from Bangalore, Mangalore, Gokarna, and Udupi by bus, train, or road.",
   keywords: [
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     canonical: "https://www.netraniscubadive.in/how-to-reach-murudeshwar",
   },
   openGraph: {
-    title: "How to Reach Murudeshwar for Netrani Scuba Dive: Directions, Map & Travel Info",
+    title: "How to Reach Murudeshwar for Netrani Scuba Diving",
     description:
       "Easiest ways to reach Murudeshwar for scuba diving with Netrani Scuba Dive. Travel guidelines from Bangalore, Mangalore, Gokarna, and Udupi by bus, train, or road.",
     url: "https://www.netraniscubadive.in/how-to-reach-murudeshwar",

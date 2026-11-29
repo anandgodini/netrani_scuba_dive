@@ -24,7 +24,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Netrani Scuba Dive | Premier Scuba Diving Packages & Netrani Island Booking",
   description:
-    "Explore scuba diving at Netrani Island with Netrani Scuba Dive. Transparent package pricing from ₹3,500, beginner & non-swimmer guidance, and free HD underwater photos.",
+    "Explore scuba diving at Netrani Island with Netrani Scuba Dive. Transparent packages from ₹3,500, beginner guidance, and complimentary HD underwater photos.",
   keywords: [
     "Netrani Scuba Dive",
     "Netrani Island scuba diving",

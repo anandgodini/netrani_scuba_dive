@@ -18,7 +18,7 @@ import BookingSection from "@/components/BookingSection";
 export const metadata: Metadata = {
   title: "Netrani Scuba Dive | Packages & Netrani Island Dive Booking",
   description:
-    "Experience scuba diving at Netrani Island with Netrani Scuba Dive. Transparent packages from ₹3,500, beginner & non-swimmer guidance, sanitized gear, and free HD underwater photos.",
+    "Experience scuba diving at Netrani Island with Netrani Scuba Dive. Packages from ₹3,500, beginner guidance, sanitized gear, and free HD underwater photos.",
   keywords: [
     "Netrani Scuba Dive",
     "Netrani Island scuba diving",

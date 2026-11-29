@@ -9,7 +9,7 @@ import {
 } from "@/components/SlushElements";
 
 export const metadata: Metadata = {
-  title: "Netrani Scuba Dive Guides (2026): Price, Timings, Age Limit & Booking",
+  title: "Netrani Scuba Dive Guides (2026): Price, Time & Booking",
   description:
     "Price, timings, booking, age limit, travel planning, and safety guides for Murudeshwar & Netrani scuba diving.",
   keywords: [

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Netrani Island Scuba Diving Underwater Gallery | Photos & Videos",
+  title: "Netrani Scuba Diving Gallery: Photos & Videos",
   description:
-    "Explore real underwater scuba diving photos and videos from Netrani Island, Murudeshwar with Netrani Scuba Dive. Vibrant coral reefs, exotic marine life & diver moments.",
+    "Explore real underwater scuba diving photos and videos from Netrani Island, Murudeshwar. See vibrant coral reefs, exotic marine life, and guided dive moments.",
   keywords: [
     "Netrani scuba diving gallery",
     "Netrani Island underwater photos",
@@ -16,9 +16,9 @@ export const metadata: Metadata = {
     canonical: "https://www.netraniscubadive.in/gallery",
   },
   openGraph: {
-    title: "Netrani Island Scuba Diving Underwater Gallery | Photos & Videos",
+    title: "Netrani Scuba Diving Gallery: Photos & Videos",
     description:
-      "Explore real underwater scuba diving photos and videos from Netrani Island, Murudeshwar with Netrani Scuba Dive. Vibrant coral reefs, exotic marine life & diver moments.",
+      "Explore real underwater scuba diving photos and videos from Netrani Island, Murudeshwar. See vibrant coral reefs, exotic marine life, and guided dive moments.",
     url: "https://www.netraniscubadive.in/gallery",
     siteName: "Netrani Scuba Dive",
     images: [

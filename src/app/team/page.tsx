@@ -8,7 +8,7 @@ import {
 } from "@/components/SlushElements";
 
 export const metadata: Metadata = {
-  title: "Meet the Team: PADI Certified Instructors & Guides | Netrani Scuba Dive",
+  title: "Our Team: PADI Certified Divemasters | Netrani Scuba",
   description:
     "Meet the experienced PADI certified scuba instructors, divemasters, and boat captains at Netrani Scuba Dive.",
   keywords: [
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     canonical: "https://www.netraniscubadive.in/team",
   },
   openGraph: {
-    title: "Meet the Team: PADI Certified Instructors & Guides | Netrani Scuba Dive",
+    title: "Our Team: PADI Certified Divemasters | Netrani Scuba",
     description:
       "Meet the experienced PADI certified scuba instructors, divemasters, and boat captains at Netrani Scuba Dive.",
     url: "https://www.netraniscubadive.in/team",

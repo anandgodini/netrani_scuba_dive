@@ -296,7 +296,9 @@ export default function ScubaDivingMurudeshwar() {
               <figure key={idx} className="netrani-thumbnail-card">
                 <Image
                   alt={preview.alt}
-                  loading="lazy"
+                  priority={idx === 0}
+                  loading={idx === 0 ? undefined : "lazy"}
+                  fetchPriority={idx === 0 ? "high" : undefined}
                   width={600}
                   height={338}
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"

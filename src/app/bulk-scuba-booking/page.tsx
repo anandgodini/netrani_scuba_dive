@@ -8,9 +8,9 @@ import {
 } from "@/components/SlushElements";
 
 export const metadata: Metadata = {
-  title: "Group & Bulk Scuba Diving with Netrani Scuba Dive: College & Corporate Packages",
+  title: "Group & Bulk Scuba Diving at Netrani Island (Packages)",
   description:
-    "Organizing a group dive trip to Netrani Island? Custom discounted packages, dedicated boat charters, and seamless logistics for groups of 10+ divers with Netrani Scuba Dive.",
+    "Organizing a group dive trip to Netrani Island? Custom packages, dedicated boat charters, and seamless logistics for groups of 10+ with Netrani Scuba Dive.",
   keywords: [
     "bulk scuba booking murudeshwar",
     "Netrani Scuba Dive group booking",
@@ -24,9 +24,9 @@ export const metadata: Metadata = {
     canonical: "https://www.netraniscubadive.in/bulk-scuba-booking",
   },
   openGraph: {
-    title: "Group & Bulk Scuba Diving with Netrani Scuba Dive: College & Corporate Packages",
+    title: "Group & Bulk Scuba Diving at Netrani Island (Packages)",
     description:
-      "Organizing a group dive trip to Netrani Island? Custom discounted packages, dedicated boat charters, and seamless logistics for groups of 10+ divers with Netrani Scuba Dive.",
+      "Organizing a group dive trip to Netrani Island? Custom packages, dedicated boat charters, and seamless logistics for groups of 10+ with Netrani Scuba Dive.",
     url: "https://www.netraniscubadive.in/bulk-scuba-booking",
     siteName: "Netrani Scuba Dive",
     images: [
