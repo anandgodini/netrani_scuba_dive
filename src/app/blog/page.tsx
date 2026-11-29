@@ -57,6 +57,21 @@ export default function BlogListing() {
 
   // Featured Priority Guides
   const featuredSlugs = [
+    "murudeshwar-scuba-dive-near-netrani-island",
+    "murudeshwar-scuba-dive-experience-guide",
+    "murudeshwar-scuba-dive-packages-guide",
+    "murudeshwar-scuba-dive-for-beginners",
+    "affordable-murudeshwar-scuba-dive",
+    "murudeshwar-scuba-dive-booking-guide",
+    "murudeshwar-scuba-dive-price-guide",
+    "how-to-choose-best-murudeshwar-scuba-dive",
+    "murudeshwar-scuba-dive-discover-underwater-world",
+    "discover-underwater-world-netrani-island",
+    "how-to-plan-netrani-island-scuba-diving",
+    "netrani-island-scuba-diving-adventure-guide",
+    "best-scuba-dive-in-netrani-island-explorer-guide",
+    "best-scuba-dive-in-murudeshwar-netrani-island",
+    "murdeshwar-scuba-dive-discover-netrani-island",
     "scuba-dive-in-murdeshwar-netrani-island",
     "netrani-karnataka-underwater-world",
     "netrani-scuba-diving-first-underwater-adventure",
