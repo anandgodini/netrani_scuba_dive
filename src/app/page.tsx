@@ -94,7 +94,7 @@ export default function Home() {
     {
       q: "Can individuals who cannot swim still experience scuba diving in Murudeshwar?",
       a: "Yes, absolutely. Non-swimmers can comfortably participate in both the Netrani Island Deep Reef Dive and the VIP Extended Experience. You wear a buoyancy control jacket (BCD) that keeps you effortlessly floating on the surface, and your personal certified instructor holds onto you underwater throughout the entire dive.",
-      link: "/blog/scuba-diving-murudeshwar-non-swimmers",
+      link: "/blog/can-non-swimmers-do-scuba-diving-in-murudeshwar",
       linkText: "Read Non-Swimmer Diving Guide ->",
     },
     {
@@ -1156,7 +1156,7 @@ export default function Home() {
 
             {/* Guide 8 */}
             <Link
-              href="/blog/scuba-diving-murudeshwar-non-swimmers"
+              href="/blog/can-non-swimmers-do-scuba-diving-in-murudeshwar"
               className="group bg-[#ffffff] text-black border border-black rounded-[28px] p-7 transition-transform hover:-translate-y-1"
             >
               <div className="flex items-center gap-3 mb-4">

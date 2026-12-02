@@ -122,7 +122,7 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/blog/scuba-diving-murudeshwar-non-swimmers" className="hover:text-black hover:underline transition-colors flex items-center justify-between">
+                <Link href="/blog/can-non-swimmers-do-scuba-diving-in-murudeshwar" className="hover:text-black hover:underline transition-colors flex items-center justify-between">
                   <span>Non-Swimmers Guide</span>
                   <span className="text-black/40">→</span>
                 </Link>
@@ -352,7 +352,7 @@ export default function Footer() {
               Price &amp; Cost Guide (2026)
             </Link>
             <Link
-              href="/blog/scuba-diving-murudeshwar-non-swimmers"
+              href="/blog/can-non-swimmers-do-scuba-diving-in-murudeshwar"
               className="px-4 py-2 rounded-full bg-[#d8efff] border border-black text-black hover:bg-[#ffd731] transition-all font-bold shadow-[2px_2px_0px_#000000]"
             >
               Non-Swimmers Diving Guide

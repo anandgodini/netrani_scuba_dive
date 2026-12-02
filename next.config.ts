@@ -86,6 +86,11 @@ const nextConfig: NextConfig = {
         destination: "/blog/murudeshwar-railway-station-to-temple-transit-guide",
         permanent: true,
       },
+      {
+        source: "/blog/scuba-diving-murudeshwar-non-swimmers",
+        destination: "/blog/can-non-swimmers-do-scuba-diving-in-murudeshwar",
+        permanent: true,
+      },
     ];
   },
 };

@@ -573,7 +573,7 @@ If you are planning your first underwater adventure, explore our detailed guides
 
 * [Introductory Scuba Diving for Beginners](/intro-scuba-diving)
 * [Netrani Scuba Diving Packages & Schedules](/netrani-scuba-diving)
-* [Scuba Diving for Non-Swimmers](/blog/scuba-diving-murudeshwar-non-swimmers)
+* [Scuba Diving for Non-Swimmers](/blog/can-non-swimmers-do-scuba-diving-in-murudeshwar)
 * [Contact and Booking Enquiries](/contact)
 
 Reach out to the team to check available dates, confirm medical eligibility, and choose the most comfortable package for your first dive.
@@ -1341,7 +1341,7 @@ Ask about:
 - The equipment and briefing provided.
 - What happens if you feel uncomfortable.
 
-Never hide your swimming ability or medical information. You can learn more about beginner requirements on our [scuba diving for non-swimmers page](/blog/scuba-diving-murudeshwar-non-swimmers).
+Never hide your swimming ability or medical information. You can learn more about beginner requirements on our [scuba diving for non-swimmers page](/blog/can-non-swimmers-do-scuba-diving-in-murudeshwar).
 
 ## 8. Choosing Netrani Scuba Diving Packages
 
@@ -1817,7 +1817,7 @@ If you cannot swim, contact the operator before making a payment and ask:
 
 Never hide your swimming ability or medical history. Your safety is more important than completing the activity.
 
-You can also read the beginner information on our [scuba diving for non-swimmers page](/blog/scuba-diving-murudeshwar-non-swimmers).
+You can also read the beginner information on our [scuba diving for non-swimmers page](/blog/can-non-swimmers-do-scuba-diving-in-murudeshwar).
 
 ![Boat journey and scuba diving near Murudeshwar Netrani Island|Travelers preparing for a boat trip and scuba dive near Murudeshwar](/images/murudeshwara/scuba_diving_near_murudeshwar.webp)
 
@@ -6909,6 +6909,18 @@ If you are ready to plan your underwater experience, explore the [Netrani Island
           {
                 "question": "Is Netrani Island suitable for beginner scuba diving?",
                 "answer": "Netrani Island is a popular scuba diving destination near Murudeshwar and has introductory diving options. Whether a particular beginner can participate depends on their eligibility, the selected programme and the conditions on the day."
+          },
+          {
+                "question": "How do non-swimmers stay afloat and move underwater without swimming?",
+                "answer": "During a supervised introductory dive, you wear a Buoyancy Control Device (BCD) jacket that can be inflated to keep you floating naturally at the surface. A dedicated certified dive instructor accompanies you one-on-one throughout the dive, managing your buoyancy, depth and movement underwater."
+          },
+          {
+                "question": "What happens if water gets into my mask or regulator mouthpiece?",
+                "answer": "Your dive briefing explains how to clear minor water from both pieces of equipment. Scuba regulators include a one-way purge valve to clear water from the mouthpiece, and a simple gentle exhale through the nose while tilting your head back helps clear small amounts of water from the mask."
+          },
+          {
+                "question": "What if I feel anxious after entering the water?",
+                "answer": "You start on the surface wearing an inflated BCD jacket next to the boat so you can practise breathing calmly through your regulator before descending. If you feel uncomfortable at any stage underwater, use the standard hand signal—such as pointing your thumb up—and your instructor will guide you calmly back to the surface."
           }
     ],
     content: `# Can Non-Swimmers Do Scuba Diving in Murudeshwar?
@@ -6928,6 +6940,14 @@ However, there is an important difference between being unable to swim and being
 Scuba diving requires you to breathe through a regulator, understand basic instructions and remain calm in an unfamiliar environment. You should be comfortable enough in the water to participate in the activity and meet the requirements of the specific programme.
 
 PADI's Discover Scuba Diving guidance says participants should feel comfortable in the water and be able to maintain themselves at the surface. This is why it is important to discuss your swimming ability honestly before booking.
+
+### How Buoyancy Equipment and 1:1 Instructor Support Work
+
+Unlike surface swimming—where you must kick and tread water continuously to stay afloat—introductory scuba diving uses specialised gear and direct supervision:
+
+* **Buoyancy Control Device (BCD):** You wear an inflatable jacket (BCD) that provides natural flotation on the surface when inflated, so you do not have to tread water.
+* **1:1 Instructor Guidance:** A dedicated certified instructor stays right beside you throughout the session, controlling your buoyancy, depth and direction underwater while you focus on slow, steady breathing.
+* **Entry-Level Depth Option:** If you want a gentler introduction before committing to a longer reef dive, our [Intro Scuba Try Dive](/intro-scuba-diving) (₹1,999) offers a 10–15 minute 1:1 guided session at a comfortable 5–8 metre depth.
 
 ## Is Scuba Diving Without Swimming the Same as Learning to Dive?
 
@@ -6997,11 +7017,17 @@ Make sure you understand how to signal that you want to pause or stop.
 
 ### 4. Guided Water Experience
 
-If you meet the requirements and the instructor approves participation, you can proceed with the introductory experience.
+If you meet the requirements and the instructor approves participation, you enter the water wearing your inflated BCD jacket next to the boat so your head stays comfortably above the surface. Your instructor helps you place the regulator mouthpiece and lets you practise breathing calmly at the surface before descending.
 
-The instructor will guide you according to the programme and conditions. Do not attempt to swim away, change depth or perform unfamiliar movements independently.
+Once you confirm you are ready with the "OK" hand signal, the instructor gradually adjusts your buoyancy for a slow, controlled descent while staying beside you throughout the dive. You do not need to swim vigorously; the instructor manages your depth and orientation while you relax and observe the reef. Do not attempt to swim away, change depth or perform unfamiliar movements independently.
 
 If you feel uncomfortable, communicate with your instructor immediately.
+
+### Common Non-Swimmer Concerns in the Water
+
+* **Water in the regulator:** Scuba regulators feature a one-way purge valve. Your briefing shows how pressing the purge button (or exhaling firmly) clears water out of the mouthpiece.
+* **Water inside the mask:** If a small amount of water enters your mask, your instructor teaches you a simple mask-clearing technique—looking slightly up and exhaling gently through your nose—to push water out.
+* **Feeling anxious or wanting to stop:** You are never pressured to stay underwater. Using the agreed hand signal (such as pointing your thumb up) tells your instructor to end the descent and guide you smoothly back to the surface where your BCD keeps you floating.
 
 ### 5. Completing the Experience
 
@@ -8543,7 +8569,7 @@ This makes **scuba diving in Murudeshwara for beginners** an option for travelle
 
 Another popular search is **scuba diving in Murudeshwara for non swimmers**.
 
-Swimming ability requirements can vary depending on the operator, package and diving conditions. Non-swimmers should always disclose their swimming experience before booking and follow the instructions provided by the dive professional. For more details, see our dedicated guide on [scuba diving for non-swimmers in Murudeshwar](/blog/scuba-diving-murudeshwar-non-swimmers).
+Swimming ability requirements can vary depending on the operator, package and diving conditions. Non-swimmers should always disclose their swimming experience before booking and follow the instructions provided by the dive professional. For more details, see our dedicated guide on [scuba diving for non-swimmers in Murudeshwar](/blog/can-non-swimmers-do-scuba-diving-in-murudeshwar).
 
 For introductory dives, participants are closely guided by trained professionals. However, scuba diving is still a water activity, so every participant must be comfortable following safety instructions.
 
@@ -8940,7 +8966,7 @@ Here's the full flow, so nothing feels unfamiliar when you arrive:
 
 ## Can You Dive if You Can't Swim?
 
-Yes - this is the question first-timers ask most, and the answer is a confident yes. For the intro dive, your instructor stays beside you the entire time, controlling your buoyancy and depth while you simply breathe and enjoy the reef. You don't need any swimming ability. Check our complete guide to [scuba diving for non-swimmers](/blog/scuba-diving-murudeshwar-non-swimmers) for more details.
+Yes - this is the question first-timers ask most, and the answer is a confident yes. For the intro dive, your instructor stays beside you the entire time, controlling your buoyancy and depth while you simply breathe and enjoy the reef. You don't need any swimming ability. Check our complete guide to [scuba diving for non-swimmers](/blog/can-non-swimmers-do-scuba-diving-in-murudeshwar) for more details.
 
 HEALTH NOTE: A short fitness screening is done before every dive. If you have asthma, a heart condition, recent surgery, or are pregnant, talk to the dive team in advance - for your safety, they may advise against diving. Avoid alcohol before diving, and don't fly within 18-24 hours after a dive.
 
@@ -9077,7 +9103,7 @@ You don't need to go deep to see the best of it - most of the action happens on 
 
 ## Can Non-Swimmers and Beginners Scuba Dive in Murudeshwar?
 
-Yes - and this is the question we hear most. You do not need to know how to swim to try [scuba diving for non-swimmers](/blog/scuba-diving-murudeshwar-non-swimmers) in Murudeshwar.
+Yes - and this is the question we hear most. You do not need to know how to swim to try [scuba diving for non-swimmers](/blog/can-non-swimmers-do-scuba-diving-in-murudeshwar) in Murudeshwar.
 
 Every intro dive is guided one-on-one by a certified instructor who stays with you the entire time. You breathe through the regulator, the instructor controls your buoyancy and depth, and you simply relax and take in the reef. Non-swimmers do the same dive as everyone else, just with closer support.
 
@@ -9496,59 +9522,6 @@ If some members of your group or family do not wish to dive, they do not need to
 * Round-trip scenic boat cruise to Netrani Island and back.
 * Life jackets and surface snorkeling gear to float on the calm surface of the reef.
 * Refreshments and the chance to witness the marine beauty of Netrani alongside their family members.
-    `
-  },
-  {
-    slug: "scuba-diving-murudeshwar-non-swimmers",
-    title: "Scuba Diving in Murudeshwar for Non‑Swimmers: Complete Guide",
-    description: "Can you do scuba diving without knowing how to swim? Learn how instructor-guided dives work for beginners.",
-    category: "Guides",
-    tags: ["Guides", "First-Time", "Non-Swimmers", "Murudeshwar", "Safety"],
-    readTime: "9 min read",
-    date: "18 Jan 2026",
-    coverImage: "/images/gallery/gallery-1.webp",
-    content: `
-# Scuba Diving for Non-Swimmers in Murudeshwar
-
-The most common question we get is: **"Can I do scuba diving if I don't know how to swim?"**
-
-The short answer is **YES!** More than 70% of our first-time guests do not know how to swim.
-
-## How Scuba Works for Non-Swimmers
-
-Scuba diving is very different from swimming. When you swim, you use energy to stay on the surface. In scuba:
-
-1. **Floating Jacket (BCD):** You wear a Buoyancy Control Device. By pressing a button, the instructor inflates it with air, letting you float effortlessly on the water surface.
-2. **1:1 Instructor Support:** You are never alone. A certified PADI dive professional stays with you, holding your harness throughout the entire dive. They handle your depth, direction, and equipment.
-3. **Breathing Gear:** You breathe through a regulator connected to a tank. You do not need to hold your breath or poke your head up.
-4. **Underwater Briefing:** Before entering deep water, you will practice breathing and mask clearing in shallow water next to the boat.
-
----
-
-## Easiest Package to Choose
-
-If you are a non-swimmer, we recommend the **Intro Scuba Try Dive (₹1,999)**. It keeps you at a comfortable depth of 5-8 metres, letting you see the reef and marine life without any pressure.
-
----
-
-## Step-by-Step Non-Swimmer Experience
-
-Here is exactly what happens during your dive session:
-
-* **Step 1: Gear Fitting on the Boat:** Our team fits you with a snug neoprene wetsuit, an adjustable dive mask, and your buoyant BCD harness.
-* **Step 2: Surface Acclimatization:** You enter the water wearing a fully inflated jacket that keeps your head safely above the water line. Your instructor holds your hand, helps you put the regulator mouthpiece in, and lets you practice breathing on the surface for 3 to 5 minutes until you feel 100% comfortable.
-* **Step 3: Gradual Descent:** Once you give the "OK" hand signal, your instructor slowly vents a small amount of air from the jacket. You descend gently—inch by inch—alongside the instructor.
-* **Step 4: Effortless Gliding:** You don't even need to kick your legs vigorously! Your instructor propels and steers you smoothly through the coral garden while you look at the vibrant marine life.
-* **Step 5: Underwater Photos & Videos:** The instructor points out colorful fish, coral formations, and records high-definition videos of your dive.
-* **Step 6: Gentle Ascent:** At the end of the session, the instructor brings you back to the surface and inflates your jacket, leaving you floating effortlessly before helping you up the boat ladder.
-
----
-
-## Common Non-Swimmer Fears & How We Handle Them
-
-* **"What if I swallow sea water?"** The scuba regulator has a one-way purge valve. Even if water gets inside, pressing the purge button clears it instantly.
-* **"What if my mask fogs up?"** We apply baby shampoo anti-fog treatment to all masks before the dive. If water enters your mask, a simple head tilt and gentle nose blow clears it underwater.
-* **"What if I feel claustrophobic or scared?"** You can signal "Up" with your thumb at any second. Your instructor will immediately float you to the calm sea surface in less than 5 seconds.
     `
   },
   {

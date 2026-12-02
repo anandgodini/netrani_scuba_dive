@@ -949,7 +949,7 @@ export default function ScubaDivingMurudeshwar() {
               </p>
               <p className="service-lede service-lede--spaced">
                 Want a beginner-first explanation? Read{" "}
-                <Link href="/blog/scuba-diving-murudeshwar-non-swimmers">non-swimmer scuba guide</Link>. Planning
+                <Link href="/blog/can-non-swimmers-do-scuba-diving-in-murudeshwar">non-swimmer scuba guide</Link>. Planning
                 your stay? See{" "}
                 <Link href="/contact">
                   where to stay for early scuba reporting
@@ -1174,7 +1174,7 @@ export default function ScubaDivingMurudeshwar() {
                   </p>
                   <p className="service-lede service-lede--spaced">
                     If you want a detailed walkthrough of what happens from the moment you reach the harbour until you
-                    get back, read <Link href="/blog/scuba-diving-murudeshwar-non-swimmers">non-swimmer scuba guide</Link>
+                    get back, read <Link href="/blog/can-non-swimmers-do-scuba-diving-in-murudeshwar">non-swimmer scuba guide</Link>
                     . It covers the practical questions people ask: fear of water, breathing, masks, and what to do if
                     you feel anxious.
                   </p>
@@ -1223,7 +1223,7 @@ export default function ScubaDivingMurudeshwar() {
               </ul>
               <p className="service-note mt-4">
                 Want the full beginner explanation? Read{" "}
-                <Link href="/blog/scuba-diving-murudeshwar-non-swimmers">non-swimmer scuba safety guide</Link>.
+                <Link href="/blog/can-non-swimmers-do-scuba-diving-in-murudeshwar">non-swimmer scuba safety guide</Link>.
               </p>
             </div>
           </div>
