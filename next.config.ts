@@ -91,6 +91,36 @@ const nextConfig: NextConfig = {
         destination: "/blog/can-non-swimmers-do-scuba-diving-in-murudeshwar",
         permanent: true,
       },
+      {
+        source: "/blog/murudeshwar-scuba-diving-guide",
+        destination: "/blog/murudeshwar-scuba-diving-complete-guide-netrani-island",
+        permanent: true,
+      },
+      {
+        source: "/blog/murudeshwar-scuba-dive-guide",
+        destination: "/blog/murudeshwar-scuba-diving-complete-guide-netrani-island",
+        permanent: true,
+      },
+      {
+        source: "/blog/scuba-diving-murudeshwar-guide",
+        destination: "/blog/murudeshwar-scuba-diving-complete-guide-netrani-island",
+        permanent: true,
+      },
+      {
+        source: "/blog/scuba-diving-in-murudeshwar-guide",
+        destination: "/blog/murudeshwar-scuba-diving-complete-guide-netrani-island",
+        permanent: true,
+      },
+      {
+        source: "/blog/scuba-murudeshwar-guide",
+        destination: "/blog/murudeshwar-scuba-diving-complete-guide-netrani-island",
+        permanent: true,
+      },
+      {
+        source: "/blog/deep-blue-karnataka",
+        destination: "/blog/murudeshwar-scuba-diving-complete-guide-netrani-island",
+        permanent: true,
+      },
     ];
   },
 };
