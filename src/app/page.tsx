@@ -106,8 +106,8 @@ export default function Home() {
     {
       q: "Why is Netrani Island considered Karnataka's premier scuba diving destination?",
       a: "Netrani Island (also known as Pigeon Island) is a protected coral reef sanctuary located 19 km off Murudeshwar. Its crystal-clear waters and thriving marine ecosystem—home to butterflyfish, parrotfish, moray eels, stingrays, and sea turtles—make it the premier scuba diving destination in Karnataka.",
-      link: "/blog/best-scuba-diving-netrani-island",
-      linkText: "Compare Coastal Dive Sites ->",
+      link: "/blog/best-scuba-diving-in-murudeshwara",
+      linkText: "Explore Best Scuba Guide ->",
     },
     {
       q: "How can I connect with your direct Murudeshwar dive coordinators?",
