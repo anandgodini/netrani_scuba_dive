@@ -106,7 +106,6 @@ export default function BlogListing() {
     "best-time-scuba-diving-murudeshwar",
     "scuba-diving-timings",
     "how-to-reach-murudeshwar",
-    "scuba-diving-booking-murudeshwar",
     "scuba-diving-packages-murudeshwar",
   ];
 

@@ -136,6 +136,26 @@ const nextConfig: NextConfig = {
         destination: "/blog/netrani-island-scuba-diving",
         permanent: true,
       },
+      {
+        source: "/blog/scuba-diving-booking-murudeshwar",
+        destination: "/blog/murudeshwar-scuba-dive-booking-guide",
+        permanent: true,
+      },
+      {
+        source: "/blog/netrani-island-scuba-diving-booking-guide",
+        destination: "/blog/murudeshwar-scuba-dive-booking-guide",
+        permanent: true,
+      },
+      {
+        source: "/blog/netrani-island-scuba-diving-booking-how-to-book",
+        destination: "/blog/murudeshwar-scuba-dive-booking-guide",
+        permanent: true,
+      },
+      {
+        source: "/blog/netrani-island-scuba-diving-booking-complete-guide",
+        destination: "/blog/murudeshwar-scuba-dive-booking-guide",
+        permanent: true,
+      },
     ];
   },
 };
