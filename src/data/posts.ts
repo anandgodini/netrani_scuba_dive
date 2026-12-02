@@ -113,7 +113,7 @@ If travelling from Bangalore, Mangalore, Goa, or Pune, consider these planning t
 * **Allow Ample Itinerary Time:** Set aside 5 to 6 hours for the dive trip and leave flexibility for weather-related postponements.
 * **Observe the No-Fly Window:** Never schedule a flight or high-altitude travel for at least **18 to 24 hours** after your dive.
 
-For in-depth transit logistics, consult our detailed [Murudeshwar to Netrani Island Guide](/murudeshwar-to-netrani-island).
+For in-depth transit logistics, consult our detailed [Murudeshwar to Netrani Island Guide](/blog/murudeshwar-to-netrani-island).
 
 ## 6. What Should You Carry?
 
@@ -145,8 +145,8 @@ Before selecting an operator for your **Murudeshwar scuba dive near Netrani Isla
 
 * Explore our complete [Netrani Scuba Diving Packages](/netrani-scuba-diving).
 * Learn about beginner discovery sessions on our [Introductory Scuba Diving](/intro-scuba-diving) page.
-* Check daily schedules on our [Scuba Diving Timings Page](/scuba-diving-timings).
-* Plan your route with our [Murudeshwar to Netrani Island Guide](/murudeshwar-to-netrani-island).
+* Check daily schedules on our [Scuba Diving Timings Page](/blog/scuba-diving-timings).
+* Plan your route with our [Murudeshwar to Netrani Island Guide](/blog/murudeshwar-to-netrani-island).
 * Connect directly with our team through the [Contact Page](/contact) for personalized recommendations and booking.
 
 ## Frequently Asked Questions
@@ -286,8 +286,8 @@ To make the most of your day, keep these simple recommendations in mind:
 
 * Learn about our comprehensive [Netrani Scuba Diving Packages](/netrani-scuba-diving).
 * Read our guide to [Introductory Scuba Diving for Beginners](/intro-scuba-diving).
-* Check out our daily [Scuba Diving Timings & Schedules](/scuba-diving-timings).
-* View real underwater images on our [Photos and Videos Page](/murudeshwar-scuba-diving-photos-videos).
+* Check out our daily [Scuba Diving Timings & Schedules](/blog/scuba-diving-timings).
+* View real underwater images on our [Photos and Videos Page](/blog/murudeshwar-scuba-diving-photos-videos).
 * Connect directly through our [Contact Page](/contact) to check slot availability.
 
 ## Frequently Asked Questions
@@ -573,7 +573,7 @@ If you are planning your first underwater adventure, explore our detailed guides
 
 * [Introductory Scuba Diving for Beginners](/intro-scuba-diving)
 * [Netrani Scuba Diving Packages & Schedules](/netrani-scuba-diving)
-* [Scuba Diving for Non-Swimmers](/scuba-diving-murudeshwar-non-swimmers)
+* [Scuba Diving for Non-Swimmers](/blog/scuba-diving-murudeshwar-non-swimmers)
 * [Contact and Booking Enquiries](/contact)
 
 Reach out to the team to check available dates, confirm medical eligibility, and choose the most comfortable package for your first dive.
