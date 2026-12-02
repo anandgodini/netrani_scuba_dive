@@ -486,8 +486,8 @@ export default function ScubaDivingMurudeshwar() {
               </nav>
               <p className="section__description">
                 Need a deeper package comparison after checking the price range here? Read{" "}
-                <Link href="/blog/scuba-diving-packages-murudeshwar">scuba package comparison</Link>. Need island
-                travel basics? Read <Link href="/blog/netrani-island-guide">Netrani Island timings</Link>.
+                <Link href="/blog/scuba-diving-packages-murudeshwar">scuba package comparison</Link>. Need daily boat
+                schedule details? Read <Link href="/blog/scuba-diving-timings">Netrani Island timings</Link>.
               </p>
             </div>
           </div>
@@ -542,8 +542,8 @@ export default function ScubaDivingMurudeshwar() {
                 against every west-coast dive site.
               </p>
               <p className="service-lede service-lede--spaced">
-                If you want a travel-planning view (boat timings, season notes, and how the island trip works), read{" "}
-                <Link href="/blog/netrani-island-guide">Netrani Island timings and boat guide</Link>. If your
+                If you want a boat-day schedule view (reporting hours, boat departure timings, and trip duration), read{" "}
+                <Link href="/blog/scuba-diving-timings">Netrani Island timings and boat guide</Link>. If your
                 focus is only the diving itself, the detailed dive-site guide is{" "}
                 <Link href="/blog/scuba-diving-murudeshwar-netrani-island-guide">Netrani dive-site visibility guide</Link>.
               </p>
@@ -943,9 +943,9 @@ export default function ScubaDivingMurudeshwar() {
           <div className="service-card">
             <div className="service-card__body">
               <p className="service-lede service-lede--flush">
-                New to the island? Read our{" "}
-                <Link href="/blog/netrani-island-guide">Netrani Island timings guide</Link> for boat timings,
-                season tips, and travel planning.
+                Planning your boat schedule? Read our{" "}
+                <Link href="/blog/scuba-diving-timings">Netrani Island timings guide</Link> for reporting hours,
+                boat departures, and return timings.
               </p>
               <p className="service-lede service-lede--spaced">
                 Want a beginner-first explanation? Read{" "}

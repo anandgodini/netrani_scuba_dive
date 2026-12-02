@@ -881,7 +881,7 @@ export default async function BlogPostPage({ params }: PageProps) {
           <div className="grid md:grid-cols-3 gap-6">
             {/* Card 1 */}
             <Link
-              href="/blog/netrani-island-guide"
+              href="/blog/netrani-island-scuba-diving"
               className="group bg-white text-black border border-black rounded-[28px] p-8 hover:bg-[#dceeff] transition-colors flex flex-col justify-between"
             >
               <div>

@@ -121,6 +121,21 @@ const nextConfig: NextConfig = {
         destination: "/blog/murudeshwar-scuba-diving-complete-guide-netrani-island",
         permanent: true,
       },
+      {
+        source: "/blog/netrani-scuba-diving-complete-guide",
+        destination: "/blog/netrani-island-scuba-diving",
+        permanent: true,
+      },
+      {
+        source: "/blog/netrani-scuba-dive-experience-guide",
+        destination: "/blog/netrani-island-scuba-diving",
+        permanent: true,
+      },
+      {
+        source: "/blog/netrani-island-guide",
+        destination: "/blog/netrani-island-scuba-diving",
+        permanent: true,
+      },
     ];
   },
 };

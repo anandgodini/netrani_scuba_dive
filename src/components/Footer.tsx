@@ -86,7 +86,7 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/blog/netrani-island-guide" className="hover:text-black hover:underline transition-colors flex items-center justify-between">
+                <Link href="/blog/netrani-island-scuba-diving" className="hover:text-black hover:underline transition-colors flex items-center justify-between">
                   <span>About Netrani Island</span>
                   <span className="text-black/40">→</span>
                 </Link>
@@ -376,7 +376,7 @@ export default function Footer() {
               Age Limit &amp; Medical Rules
             </Link>
             <Link
-              href="/blog/netrani-island-guide"
+              href="/blog/netrani-island-scuba-diving"
               className="px-4 py-2 rounded-full bg-[#d8efff] border border-black text-black hover:bg-[#e9ccff] transition-all font-bold shadow-[2px_2px_0px_#000000]"
             >
               Netrani Island Guide
