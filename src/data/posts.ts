@@ -5772,216 +5772,6 @@ For actual photographs from Netrani Scuba Dive trips, visit our [Netrani scuba d
 Your own underwater experience can become a collection of memories worth revisiting long after the trip.`
   },
   {
-    slug: "netrani-scuba-diving-timings-schedule-guide",
-    title: "Netrani Scuba Diving Timings: Best Time to Plan Your Dive",
-    metaTitle: "Netrani Scuba Diving Timings: Best Time to Plan Your Dive",
-    subtitle: "Planning a scuba diving trip to Netrani Island? Discover daily operating windows (8:00 AM–3:00 PM), reporting times, boat crossing schedules, dive durations, and weather tips.",
-    description: "Complete guide to Netrani scuba diving timings: daily operating hours (8 AM to 3 PM), boat departure schedules, underwater durations, and planning tips.",
-    category: "Timings",
-    tags: [
-          "netrani scuba diving timings",
-          "netrani island diving schedule",
-          "murudeshwar scuba diving timings",
-          "netrani boat timings",
-          "scuba diving reporting time murudeshwar",
-          "netrani island trip schedule",
-          "best time for scuba diving in netrani"
-    ],
-    readTime: "8 min read",
-    date: "13 Nov 2026",
-    coverImage: "/images/group-expedition.jpg",
-    faq: [
-          {
-                "question": "What are the Netrani scuba diving timings?",
-                "answer": "Netrani Scuba Dive publishes an overall operating window of 8:00 AM to 3:00 PM during its October to May season. The exact reporting, boarding and return times should be confirmed for your booking date."
-          },
-          {
-                "question": "What time does the boat leave for Netrani Island?",
-                "answer": "The exact boat departure time can depend on the operator's daily arrangements. Confirm your boarding and departure time directly with the booking team before travelling."
-          },
-          {
-                "question": "How long does the Netrani Island boat journey take?",
-                "answer": "Karnataka Tourism gives an approximate journey of 1.5 hours from Murudeshwar. Actual crossing time may vary depending on the vessel and sea conditions."
-          },
-          {
-                "question": "How long does the actual scuba diving session last?",
-                "answer": "The underwater duration depends on the package. The current website lists approximately 10–15 minutes for the Intro Scuba Try Dive and 30–40 minutes for the Full Netrani Dive. These durations are separate from the boat journey and overall trip."
-          },
-          {
-                "question": "Can weather change the Netrani scuba diving schedule?",
-                "answer": "Yes. Wind, waves, rainfall and sea conditions can affect the departure schedule and whether a trip operates. Contact the operator for the latest update before leaving for Murudeshwar Beach."
-          }
-    ],
-    content: `# Netrani Scuba Diving Timings: Best Time to Plan Your Dive
-
-Planning a scuba diving trip to Netrani Island from Murudeshwar? Knowing the **Netrani scuba diving timings** in advance helps you organise your travel, reach the reporting point on time and enjoy the experience without rushing.
-
-The published operating window for Netrani Scuba Dive is **8:00 AM to 3:00 PM** during the October to May diving season. However, this is the overall operating window, not a guaranteed boat departure time or an exact underwater dive slot. Reporting, boarding, boat travel and individual dive sessions happen at different stages of the trip. Confirm the schedule for your chosen date with the booking team before travelling.
-
-This guide explains the usual planning process, the difference between boat and diving timings, how weather can affect the schedule and what first-time visitors should know.
-
-## What Are the Scuba Diving Timings Near Netrani Island?
-
-Netrani Island is located offshore from Murudeshwar, Karnataka. Visitors generally travel by an arranged boat from the Murudeshwar area to experience scuba diving in the surrounding waters.
-
-Netrani Scuba Dive publishes the following overall operating information:
-
-| Schedule detail | Published information |
-| :--- | :--- |
-| Overall dive operating window | 8:00 AM–3:00 PM |
-| Operating days | Daily, during the operating season |
-| Diving season | October to May |
-| Monsoon period | June to September, operations pause |
-| Exact reporting time | Confirm for your booking |
-| Exact boat departure | Confirm for your booking |
-| Expected return time | Confirm for your booking |
-
-These details help you understand the general operating window. They should not be treated as confirmation that every guest boards at 8:00 AM or returns at exactly 3:00 PM.
-
-The actual Netrani scuba diving schedule can depend on the operator's daily arrangements, boat operations and sea conditions. Always follow the time shared in your booking confirmation.
-
-## What Time Does the Netrani Island Diving Trip Start?
-
-Netrani Island trips are planned around a morning sea excursion, but the reporting time and boat departure time are not necessarily the same.
-
-Your day generally involves the following stages:
-
-### 1. Reporting and check-in
-
-Guests first report to the operator's designated meeting location. This allows time for booking verification, required declarations, preparation and instructions.
-
-Netrani Scuba Dive lists its reporting desk on Temple Main Road near Murudeshwar Beach. The exact time you should arrive is confirmed directly with the team for your booking date.
-
-### 2. Boat boarding and departure
-
-After check-in and preparation, guests follow the crew's boarding instructions. The boat then travels from the Murudeshwar area towards Netrani Island.
-
-The exact boarding and departure time is confirmed upon booking by the operator. Do not assume that the boat leaves at the start of the published operating window.
-
-### 3. Arrival and diving activities
-
-After reaching the diving area, guests receive the activity instructions and prepare for their respective sessions. Depending on the package and daily arrangements, participants may enter the water in different turns.
-
-Your personal underwater session is only one part of the complete trip. The boat may remain at the site while other guests participate.
-
-## Understanding the Boat Journey and Diving Schedule
-
-When planning scuba diving timings in Murudeshwar, it is useful to understand four separate time details.
-
-| Timing | What it means | What to confirm |
-| :--- | :--- | :--- |
-| Reporting time | When you must reach the operator's meeting point | Your check-in time |
-| Boat departure | When the boat leaves the shore | Boarding and sailing time |
-| Boat journey duration | Time spent travelling between Murudeshwar and the diving area | Expected crossing time for the day's vessel |
-| Underwater dive time | Time you personally spend underwater | Duration included in your selected package |
-| Total trip duration | The complete outing, including check-in, boat travel, activity and return | Expected shore arrival |
-
-### How long is the boat journey?
-
-Karnataka Tourism describes the boat journey from Murudeshwar to Netrani Island as approximately 1.5 hours. This is a general estimate. Actual travel time can vary according to the vessel, route and sea conditions.
-
-Your operator can provide the most relevant estimate for the boat being used on your selected date.
-
-### How long do you stay underwater?
-
-Underwater time is different from the boat journey and the total excursion.
-
-The current package pages list different underwater durations:
-
-* **Intro Scuba Try Dive:** approximately 10–15 minutes.
-* **Full Netrani Dive:** approximately 30–40 minutes.
-
-These are package descriptions, not guaranteed start times. The actual session can depend on the activity, participant comfort and operational conditions.
-
-If you are comparing options, review the [Netrani Island scuba diving packages](/netrani-scuba-diving) and confirm the package details before booking.
-
-## How Long Should You Plan for Your Scuba Diving Trip?
-
-Treat your Netrani Island diving trip as a substantial part of the day rather than a short beach activity.
-
-Your overall time commitment includes:
-
-* Travelling to the reporting location in Murudeshwar.
-* Booking verification and preparation.
-* Boat boarding and the outward sea journey.
-* Activity briefing and individual diving turns.
-* Waiting time while other participants complete their sessions, where applicable.
-* The return boat journey and disembarkation.
-
-The operator's published schedule gives an overall window of 8:00 AM to 3:00 PM. Plan your day around that window, but confirm the expected reporting and return times for your booking.
-
-Avoid arranging a tight onward train, bus or other connection immediately after the estimated return. A sea excursion can be affected by conditions that are outside the operator's control.
-
-If you are travelling from another city, consider arriving in Murudeshwar the previous evening. You can read our guide on [how to reach Murudeshwar](/how-to-reach-murudeshwar) to plan your train, road or onward airport transfer.
-
-## Does Weather Affect Netrani Scuba Diving Timings?
-
-Yes. Weather and sea conditions are important factors in planning a boat trip to Netrani Island.
-
-The route crosses open water, so conditions may change between the time you make your booking and the day of your trip. Strong winds, rough seas, heavy rainfall or relevant weather advisories may affect boat operations.
-
-This can mean:
-
-* A delay in the planned departure.
-* A change in the day's operating schedule.
-* A decision to postpone or cancel the trip if conditions are unsuitable.
-
-Karnataka Tourism recommends planning Netrani diving outside the monsoon season, generally November to May. Your operator publishes its diving season as October to May and pauses operations during the monsoon period from June to September.
-
-Even during the operating season, a particular date's trip depends on actual conditions. A published schedule does not guarantee that a boat will sail regardless of weather.
-
-## Tips for Planning Your Scuba Diving Trip from Murudeshwar
-
-A few practical steps can make your trip easier to manage:
-
-### 1. Confirm your reporting time
-Ask the booking team for the exact reporting time and location. Do not rely only on an old timetable or an estimated departure mentioned in another travel article.
-
-### 2. Arrive in Murudeshwar with a buffer
-If you are travelling by train or bus, allow time for local transport and unexpected delays. Reaching the town the previous evening can make an early activity day more relaxed.
-
-### 3. Check your package details
-First-time divers and experienced divers may have different activity requirements. Read the package description carefully and ask what is included.
-
-If you are new to scuba diving, explore the [beginner-friendly scuba diving experience](/intro-scuba-diving) to understand the introductory option.
-
-### 4. Prepare your essentials
-Carry swimwear, a towel, a change of clothes, sunscreen and any personal medication you may need. Keep your belongings organised and ask the operator about luggage arrangements.
-
-### 5. Follow the latest sea-condition updates
-Check with the booking team before leaving for the reporting point. If the schedule changes, follow the updated instructions rather than relying on the original estimated time.
-
-### 6. Keep your return plans flexible
-Do not assume that the boat will return at an exact minute. Leave a reasonable buffer before onward travel or other fixed appointments.
-
-## How to Enquire About Scuba Diving Slots?
-
-The easiest way to plan your Netrani Island diving trip is to contact the operator with your preferred date and group details.
-
-Before confirming, ask:
-
-* Is diving operating on my selected date?
-* What is the exact reporting time?
-* Where should I report?
-* What time is the boat expected to depart?
-* How long is the expected boat journey?
-* What underwater duration is included in my chosen package?
-* What is the estimated return time?
-* How will I be informed if weather affects the trip?
-
-You can review the available [Netrani Island scuba diving packages](/netrani-scuba-diving) and then [contact our team for available diving timings](/contact).
-
-Sharing your travel date and number of participants will help the team respond to your schedule enquiry.
-
-## Plan Your Netrani Diving Day
-
-Understanding the Netrani scuba diving timings helps you plan your journey, but remember that the reporting time, boat departure, underwater session and total trip duration are four different things.
-
-Netrani Scuba Dive publishes an overall operating window of 8:00 AM to 3:00 PM during the October to May season. The exact schedule for your date should be confirmed with the booking team, especially if you are travelling from outside Murudeshwar.
-
-If you are ready to plan your underwater experience, explore the [Netrani Island scuba diving packages](/netrani-scuba-diving) and contact the team to confirm the available timings. A little planning before departure can help make your Netrani Island diving day more comfortable and enjoyable.`
-  },
-  {
     slug: "can-non-swimmers-do-scuba-diving-in-murudeshwar",
     title: "Can Non-Swimmers Do Scuba Diving in Murudeshwar? Complete Beginner Guide",
     metaTitle: "Can Non-Swimmers Do Scuba Diving in Murudeshwar?",
@@ -8351,63 +8141,172 @@ We believe in complete pricing transparency. When you book with Netrani Scuba Di
   },
   {
     slug: "scuba-diving-timings",
-    title: "Murudeshwar Scuba Timings (2026): Netrani Boat Schedule",
+    title: "Murudeshwar Scuba Timings: Netrani Boat Schedule",
+    metaTitle: "Murudeshwar & Netrani Scuba Diving Timings Guide",
     description: "Daily reporting times, Netrani Island boat departure schedules, dive durations, and return times.",
     category: "Timings",
     tags: ["Timings", "Planning", "Schedule", "Murudeshwar", "Netrani Island"],
-    readTime: "6 min read",
+    readTime: "8 min read",
     date: "12 Jan 2026",
     coverImage: "/images/group-divers.png",
-    content: `
-# Murudeshwar Scuba Diving Timings & Schedule
+    faq: [
+      {
+        question: "What are the Netrani scuba diving timings?",
+        answer: "Netrani Scuba Dive publishes an overall operating window of 8:00 AM to 3:00 PM during its October to May season, subject to operator confirmation and sea conditions. Exact reporting, boarding, and return times are confirmed directly for your booking date."
+      },
+      {
+        question: "What time does the boat leave for Netrani Island?",
+        answer: "Boat departures run in morning slots, with exact boarding and departure times depending on daily operator schedules and sea conditions. Confirm your reporting and departure time directly with the booking team before travelling."
+      },
+      {
+        question: "How long does the Netrani Island boat journey take?",
+        answer: "The offshore crossing from Murudeshwar to Netrani Island is approximately 60–75 minutes each way, depending on the vessel used and daily Arabian Sea conditions."
+      },
+      {
+        question: "How long does the actual scuba diving session last?",
+        answer: "Underwater dive time depends on the selected package—approximately 10–15 minutes for the Intro Scuba Try Dive and 30–40 minutes for the Full Netrani Dive. Underwater duration is separate from boat travel and total trip time."
+      },
+      {
+        question: "Can weather change the Netrani scuba diving schedule?",
+        answer: "Yes. Wind, waves, rainfall, and maritime advisories can delay departures or alter operations. Confirm current sea conditions with the operator before heading to Murudeshwar Beach."
+      },
+      {
+        question: "How long should I wait before flying after scuba diving?",
+        answer: "Following Divers Alert Network (DAN) minimum guidelines, wait at least 12 hours after a single no-decompression dive and at least 18 hours after multiple dives in one day or multiple days of diving. These minimums do not guarantee safety—longer surface intervals reduce decompression risk further."
+      }
+    ],
+    content: `Planning a scuba diving trip to Netrani Island from Murudeshwar? Knowing the **Netrani scuba diving timings** beforehand helps you coordinate transport, arrive calmly at the reporting point, and leave realistic time buffers around your boat excursion.
 
-Planning your day is crucial when diving at Netrani Island since the boat ride is a full-day sea excursion. Here is the complete timeline of a standard dive day.
+During the **October to May** diving season, Netrani Scuba Dive operates within a published seasonal window of **8:00 AM to 3:00 PM** (subject to weather, sea conditions, and daily operator confirmation). Crucially, this window represents overall operating hours rather than a single fixed boat departure time or individual dive slot. Reporting, boarding, the sea crossing, dive rotations, and the return trip occur across distinct stages—confirm your exact slot details directly with the team after booking.
 
-## Daily Schedule Overview
+## What Are the Scuba Diving Timings Near Netrani Island?
 
-The diving trips run daily from **October to May**, subject to weather conditions.
+Netrani Island sits roughly 19 km offshore from Murudeshwar, Karnataka, so excursions run as organised boat trips rather than shore dives.
 
-* **7:30 AM — Reporting & Registration:** Arrive at the reporting office near Murudeshwar Temple. Complete medical forms, verify booking details, and receive your briefing.
-* **8:30 AM — Boat Boarding:** Board the dive boats from Murudeshwar beach. Keep your bags in the dry area of the boat.
-* **9:00 AM - 10:00 AM — Travel to Netrani:** The boat crossing to Netrani Island takes about 1 hour. Enjoy the views of the coastline and Murudeshwar's Shiva Statue.
-* **10:30 AM - 1:30 PM — Dive Rotation & Snorkeling:** The boat anchors at Netrani reef. Instructors guide guests one-by-one. When you are not diving, you can snorkel or rest.
-* **1:45 PM — Return Journey:** The boat departs Netrani for Murudeshwar shore.
-* **2:45 PM - 3:00 PM — Back on Shore:** Arrive at Murudeshwar beach and receive your underwater photos and videos.
+| Schedule Detail | Planning Information |
+| :--- | :--- |
+| Overall dive operating window | 8:00 AM–3:00 PM (subject to operator confirmation) |
+| Operating days | Daily during active season, weather permitting |
+| Diving season | October to May |
+| Monsoon period | June to September (operations paused for rough seas) |
+| Exact reporting time | Confirmed by the operator upon booking |
+| Exact boat departure | Confirmed by the operator upon booking |
+| Expected return time | Confirmed by the operator based on boat rotations |
 
----
+Treat this operating window as a day-planning framework rather than assuming every guest boards at 8:00 AM or steps back ashore at an exact minute. Always follow the specific reporting instructions sent in your booking confirmation.
 
-## Important Booking Tips
+## Stages of a Netrani Island Diving Day
 
-* **Arrive Early:** The sea is calmest in the morning. Being on time ensures a smoother boat ride.
-* **Monsoon Closure:** Diving is completely closed from **June to September** due to heavy rain and rough seas.
-* **Advance Slots:** Weekend slots sell out fast. We recommend booking at least 3-5 days in advance.
+Because reporting time and boat departure time are separate milestones, knowing the flow helps prevent rushed arrivals:
 
----
+### 1. Reporting and Check-In
+Guests first check in at the designated reporting desk—located on Temple Main Road near Murudeshwar Beach—at the exact reporting time confirmed for their booking. This allows time for booking verification, medical forms, and briefing preparations before heading toward the boats.
+
+### 2. Boat Boarding and Departure
+Once check-in formalities finish, the crew guides participants aboard for morning departures. Actual boarding and sailing times depend on the day's schedule, group rotations, and harbour clearances.
+
+### 3. Reef Arrival and Dive Rotations
+After anchoring near Netrani Island, instructors deliver safety briefings and equipment orientation before guiding participants in turns. Your personal underwater session represents only part of the time spent moored offshore while other guests dive or snorkel.
+
+## Understanding the Four Separate Timings
+
+When planning **scuba diving timings in Murudeshwar**, separate four distinct time blocks so onward connections do not collide with boat operations:
+
+| Timing Component | What It Covers | What to Confirm |
+| :--- | :--- | :--- |
+| Reporting time | When you must check in at the reporting desk | Exact check-in slot for your date |
+| Boat departure | When the boat sails from Murudeshwar | Boarding and departure window |
+| Boat journey duration | Open-water crossing each way | Approximate crossing time for the day's vessel |
+| Underwater dive time | Personal bottom time beneath the surface | Duration included in your chosen package |
+| Total trip duration | Full excursion from check-in to return shore arrival | Expected return buffer |
+
+### How Long Is the Boat Journey?
+Operator trip information lists the offshore crossing from Murudeshwar to Netrani Island at approximately **60–75 minutes each way**. Actual transit duration depends on the boat type, sea state, swell direction, and weather conditions on the day.
+
+### How Long Do You Stay Underwater?
+Underwater duration depends on your chosen package and is separate from sea transit:
+* **Intro Scuba Try Dive:** Approximately **10–15 minutes** underwater (see our [Intro Scuba Diving package](/intro-scuba-diving)).
+* **Full Netrani Dive:** Approximately **30–40 minutes** underwater (explore [Netrani Island scuba diving packages](/netrani-scuba-diving)).
+
+Package inclusions—including whether underwater photos, videos, refreshments, or surface snorkelling gear are bundled—depend on the specific tier selected, so confirm exact package details before booking.
 
 ## Why Morning Departures Matter
 
-The Arabian Sea around Murudeshwar follows predictable wind and wave cycles. Early morning hours offer:
+Coastal diving operations prioritise morning slots for practical operational reasons:
+* **Generally calmer early-day sea conditions:** Morning breezes are often lighter than afternoon sea winds, making the offshore boat crossing smoother when weather cooperates.
+* **Bright overhead daylight:** Morning sun angles help illuminate shallow reef zones when water clarity permits.
 
-* **Flattest Sea Surface:** Thermal winds are minimal before 11:00 AM, resulting in a gentle, pleasant boat crossing.
-* **Maximum Sunlight Penetration:** The morning sun angles illuminate the coral gardens at Netrani, giving you vibrant underwater photos with natural color fidelity.
-* **Calmest Marine Wildlife:** Reef fish and sea turtles are most actively grazing in the morning hours before midday heat.
+Marine life sightings and underwater clarity still depend naturally on season, currents, and weather on any given day and cannot be guaranteed.
 
----
+## How Long Should You Plan for Your Trip?
 
-## Synchronizing Travel with Dive Timings
+Plan your Netrani dive as a full morning-to-afternoon coastal outing rather than a brief stop:
+* Travel to the Temple Main Road reporting point in Murudeshwar
+* Check-in verification and briefing preparations
+* Outbound sea crossing and return boat trip
+* Activity rotations and boat wait times
+* Post-dive disembarkation and travel buffers
 
-* **Overnight Train from Bangalore:** The *Panchaganga Express* (16595) arrives at Murudeshwar railway station around 7:10 AM, allowing you to head directly to the dive center for registration.
-* **Buses from Bangalore / Mangalore / Goa:** Most sleeper buses drop passengers at Murudeshwar National Highway bypass between 6:30 AM and 7:30 AM. Auto-rickshaws take only 5 minutes to reach the temple beach.
-* **Evening Plans:** Because you return to shore by 3:00 PM, you will have plenty of time to freshen up, visit the Murudeshwar Temple, take the lift to the 18th floor of the Raja Gopura, and witness the sunset over the Arabian Sea.
+Because open-water boat operations vary with wind, swell, and group rotations, avoid booking tight onward trains, buses, or fixed appointments immediately afterward.
 
----
+### Planning Outstation Arrivals & Post-Dive Travel
+If travelling overnight by train to Murudeshwar Railway Station or by intercity bus along NH 66, build in an arrival cushion—or consider reaching Murudeshwar the evening before so an early reporting window stays stress-free. Review transit routes in our [how to reach Murudeshwar guide](/how-to-reach-murudeshwar). Once you return ashore in the afternoon, you can usually schedule flexible coastal sightseeing such as Murudeshwar Temple or beach walks later in the day.
 
-## Post-Dive Rest and Flying Rules
+## Does Weather Affect Netrani Scuba Diving Timings?
 
-Please note the international diving safety rule regarding high-altitude travel and commercial flights:
+Yes. Because the route crosses open Arabian Sea waters, changing wind, swell height, rainfall, or coastal advisories between booking and departure can cause:
+* Delayed boat departures or revised morning schedules
+* Postponement or cancellation if sea conditions fall outside safe limits (see our [Terms & Conditions](/terms) for weather rescheduling and refund rules)
 
-* **Introductory Single Dive:** Allow a minimum surface interval of **12 to 18 hours** before flying in an airplane or traveling to high-altitude hill stations (above 1,000 ft).
-* **Multiple Dives:** If you complete two or more consecutive dives, wait **24 hours** before boarding a flight.
+While seasonal operations generally span **October to May** and pause during the **June to September** monsoon, real-time sea status always takes precedence over a general seasonal calendar.
+
+## Post-Dive Rest and Flying After Diving Guidelines
+
+If your coastal trip involves flying out of Mangaluru or Goa airports—or ascending into Western Ghats hill stations—follow conservative surface-interval rules after diving:
+
+* **Single No-Decompression Dive:** Divers Alert Network (DAN) recommends a minimum **12-hour** surface interval before flying.
+* **Multiple Dives:** DAN recommends a minimum **18-hour** surface interval after completing multiple dives in a single day or across multiple days of diving.
+
+These DAN guidelines are minimum surface intervals, **not guarantees of safety**—longer wait intervals reduce decompression sickness risk further. Always follow your dive computer, your dive professional's instructions, and qualified medical guidance before flying or travelling to high altitude.
+
+## Practical Timing Tips Before You Travel
+
+1. **Confirm your reporting slot directly:** Rely on your booking confirmation rather than old estimates in general travel blogs; weekend and peak-season slots often fill early.
+2. **Arrive in Murudeshwar with a buffer:** Reaching town the previous evening avoids rushed morning arrivals after overnight transit.
+3. **Verify package & media terms:** Confirm included gear, underwater duration, and whether underwater photos/videos come with your selected tier (check [Intro Scuba](/intro-scuba-diving) or [Netrani Dive Packages](/netrani-scuba-diving)).
+4. **Watch morning weather updates:** Stay reachable by phone/WhatsApp in case sea conditions require schedule adjustments.
+5. **Keep return plans and flight gaps flexible:** Respect DAN surface intervals and allow buffer time before onward travel.
+
+## How to Enquire About Available Diving Slots
+
+Ask the booking team these schedule questions before confirming payment:
+* Is diving operating on my preferred date?
+* What exact time and location must I report for check-in?
+* What is the expected boat departure window and approximate crossing duration?
+* Which underwater duration and media/gear inclusions apply to my package?
+* What is the estimated return window and weather notification process?
+
+Explore available options on our [Netrani Island scuba diving packages](/netrani-scuba-diving) page and [contact our team for confirmed slot timings](/contact) with your travel date and group size.
+
+## Frequently Asked Questions
+
+### 1. What are the Netrani scuba diving timings?
+Netrani Scuba Dive publishes an overall operating window of 8:00 AM to 3:00 PM during its October to May season, subject to operator confirmation and sea conditions. Exact reporting, boarding, and return times are confirmed directly for your booking date.
+
+### 2. What time does the boat leave for Netrani Island?
+Boat departures run in morning slots, with exact boarding and departure times depending on daily operator schedules and sea conditions. Confirm your reporting and departure time directly with the booking team before travelling.
+
+### 3. How long does the Netrani Island boat journey take?
+The offshore crossing from Murudeshwar to Netrani Island is approximately 60–75 minutes each way, depending on the vessel used and daily Arabian Sea conditions.
+
+### 4. How long does the actual scuba diving session last?
+Underwater dive time depends on the selected package—approximately 10–15 minutes for the Intro Scuba Try Dive and 30–40 minutes for the Full Netrani Dive. Underwater duration is separate from boat travel and total trip time.
+
+### 5. Can weather change the Netrani scuba diving schedule?
+Yes. Wind, waves, rainfall, and maritime advisories can delay departures or alter operations. Confirm current sea conditions with the operator before heading to Murudeshwar Beach.
+
+### 6. How long should I wait before flying after scuba diving?
+Following Divers Alert Network (DAN) minimum guidelines, wait at least 12 hours after a single no-decompression dive and at least 18 hours after multiple dives in one day or multiple days of diving. These minimums do not guarantee safety—longer surface intervals reduce decompression risk further.
     `
   },
   {

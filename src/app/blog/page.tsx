@@ -89,7 +89,6 @@ export default function BlogListing() {
     "murudeshwar-water-sports-guide",
     "scuba-diving-vs-snorkelling-netrani-island",
     "netrani-island-scuba-diving-photos-and-videos",
-    "netrani-scuba-diving-timings-schedule-guide",
     "can-non-swimmers-do-scuba-diving-in-murudeshwar",
     "murudeshwar-to-netrani-island-distance-boat-journey",
     "best-time-scuba-diving-netrani-island",

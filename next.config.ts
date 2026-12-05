@@ -181,6 +181,11 @@ const nextConfig: NextConfig = {
         destination: "/blog/best-scuba-diving-in-murudeshwara",
         permanent: true,
       },
+      {
+        source: "/blog/netrani-scuba-diving-timings-schedule-guide",
+        destination: "/blog/scuba-diving-timings",
+        permanent: true,
+      },
     ];
   },
 };
