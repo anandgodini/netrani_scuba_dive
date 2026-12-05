@@ -191,6 +191,21 @@ const nextConfig: NextConfig = {
         destination: "/blog/best-time-scuba-diving-murudeshwar",
         permanent: true,
       },
+      {
+        source: "/blog/murudeshwar-scuba-dive-packages-guide",
+        destination: "/blog/murudeshwar-scuba-diving-packages",
+        permanent: true,
+      },
+      {
+        source: "/blog/murudeshwar-scuba-diving-packages-prices",
+        destination: "/blog/murudeshwar-scuba-diving-packages",
+        permanent: true,
+      },
+      {
+        source: "/blog/scuba-diving-packages-murudeshwar",
+        destination: "/blog/murudeshwar-scuba-diving-packages",
+        permanent: true,
+      },
     ];
   },
 };

@@ -155,7 +155,15 @@
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
         "opens": "07:00",
         "closes": "17:00"
       }
@@ -165,7 +173,11 @@
         "@type": "ContactPoint",
         "telephone": "+917829975777",
         "contactType": "booking",
-        "availableLanguage": ["en", "hi", "kn"]
+        "availableLanguage": [
+          "en",
+          "hi",
+          "kn"
+        ]
       }
     ]
   },
@@ -513,26 +525,86 @@
     }
   ],
   "tocLinks": [
-    { "label": "Booking proof", "href": "#booking-proof" },
-    { "label": "Why book", "href": "#why-book" },
-    { "label": "Complete guide", "href": "#guide" },
-    { "label": "How it works", "href": "#how-it-works" },
-    { "label": "Prices", "href": "#prices" },
-    { "label": "Cost breakdown", "href": "#cost-breakdown" },
-    { "label": "Package", "href": "#package" },
-    { "label": "Day plan", "href": "#schedule" },
-    { "label": "Safety and eligibility", "href": "#safety" },
-    { "label": "Meeting point", "href": "#meeting-point" },
-    { "label": "Packages", "href": "#packages" },
-    { "label": "Compare booking", "href": "#compare-booking" },
-    { "label": "Non-swimmers", "href": "#non-swimmers" },
-    { "label": "Best time", "href": "#best-time" },
-    { "label": "What to carry", "href": "#what-to-carry" },
-    { "label": "Where to stay", "href": "#stay" },
-    { "label": "Trip plan", "href": "#itinerary" },
-    { "label": "FAQ", "href": "#faq" },
-    { "label": "Booking examples", "href": "#testimonials" },
-    { "label": "Book now", "href": "#book" }
+    {
+      "label": "Booking proof",
+      "href": "#booking-proof"
+    },
+    {
+      "label": "Why book",
+      "href": "#why-book"
+    },
+    {
+      "label": "Complete guide",
+      "href": "#guide"
+    },
+    {
+      "label": "How it works",
+      "href": "#how-it-works"
+    },
+    {
+      "label": "Prices",
+      "href": "#prices"
+    },
+    {
+      "label": "Cost breakdown",
+      "href": "#cost-breakdown"
+    },
+    {
+      "label": "Package",
+      "href": "#package"
+    },
+    {
+      "label": "Day plan",
+      "href": "#schedule"
+    },
+    {
+      "label": "Safety and eligibility",
+      "href": "#safety"
+    },
+    {
+      "label": "Meeting point",
+      "href": "#meeting-point"
+    },
+    {
+      "label": "Packages",
+      "href": "#packages"
+    },
+    {
+      "label": "Compare booking",
+      "href": "#compare-booking"
+    },
+    {
+      "label": "Non-swimmers",
+      "href": "#non-swimmers"
+    },
+    {
+      "label": "Best time",
+      "href": "#best-time"
+    },
+    {
+      "label": "What to carry",
+      "href": "#what-to-carry"
+    },
+    {
+      "label": "Where to stay",
+      "href": "#stay"
+    },
+    {
+      "label": "Trip plan",
+      "href": "#itinerary"
+    },
+    {
+      "label": "FAQ",
+      "href": "#faq"
+    },
+    {
+      "label": "Booking examples",
+      "href": "#testimonials"
+    },
+    {
+      "label": "Book now",
+      "href": "#book"
+    }
   ],
   "whyNetraniStats": [
     {
@@ -597,7 +669,7 @@
       "desc": "Non-swimmer safety steps, instructor support, and beginner confidence tips."
     },
     {
-      "href": "/blog/scuba-diving-packages-murudeshwar",
+      "href": "/blog/murudeshwar-scuba-diving-packages",
       "img": "/images/netrani-scuba-cover.png",
       "alt": "Murudeshwar scuba diving packages",
       "icon": "ri-price-tag-3-line",
@@ -728,25 +800,67 @@
     }
   ],
   "scheduleSteps": [
-    { "title": "Reporting", "text": "at the time and meeting point stated by your operator" },
-    { "title": "Boat ride", "text": "to Netrani Island (Pigeon Island)" },
-    { "title": "Training", "text": "and shallow-water practice with instructor" },
-    { "title": "Guided dive", "text": "(time varies by conditions and package)" },
-    { "title": "Return", "text": "at the operator's condition-dependent estimate" }
+    {
+      "title": "Reporting",
+      "text": "at the time and meeting point stated by your operator"
+    },
+    {
+      "title": "Boat ride",
+      "text": "to Netrani Island (Pigeon Island)"
+    },
+    {
+      "title": "Training",
+      "text": "and shallow-water practice with instructor"
+    },
+    {
+      "title": "Guided dive",
+      "text": "(time varies by conditions and package)"
+    },
+    {
+      "title": "Return",
+      "text": "at the operator's condition-dependent estimate"
+    }
   ],
   "packingList": {
     "carry": [
-      { "icon": "ri-t-shirt-2-line", "text": "Swimwear or quick-dry clothes" },
-      { "icon": "ri-drop-line", "text": "Towel and a change of clothes" },
-      { "icon": "ri-sun-line", "text": "Sunscreen and cap (boat ride)" },
-      { "icon": "ri-id-card-line", "text": "Valid ID proof" },
-      { "icon": "ri-medicine-bottle-line", "text": "Personal medicines (if any)" }
+      {
+        "icon": "ri-t-shirt-2-line",
+        "text": "Swimwear or quick-dry clothes"
+      },
+      {
+        "icon": "ri-drop-line",
+        "text": "Towel and a change of clothes"
+      },
+      {
+        "icon": "ri-sun-line",
+        "text": "Sunscreen and cap (boat ride)"
+      },
+      {
+        "icon": "ri-id-card-line",
+        "text": "Valid ID proof"
+      },
+      {
+        "icon": "ri-medicine-bottle-line",
+        "text": "Personal medicines (if any)"
+      }
     ],
     "avoid": [
-      { "icon": "ri-restaurant-2-line", "text": "Very heavy meals right before the dive" },
-      { "icon": "ri-goblet-line", "text": "Alcohol the night before" },
-      { "icon": "ri-timer-line", "text": "Late reporting (harbour timings are strict)" },
-      { "icon": "ri-alert-line", "text": "Ignoring the safety briefing" }
+      {
+        "icon": "ri-restaurant-2-line",
+        "text": "Very heavy meals right before the dive"
+      },
+      {
+        "icon": "ri-goblet-line",
+        "text": "Alcohol the night before"
+      },
+      {
+        "icon": "ri-timer-line",
+        "text": "Late reporting (harbour timings are strict)"
+      },
+      {
+        "icon": "ri-alert-line",
+        "text": "Ignoring the safety briefing"
+      }
     ]
   }
 }

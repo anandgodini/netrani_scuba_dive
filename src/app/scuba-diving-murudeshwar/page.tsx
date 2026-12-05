@@ -121,7 +121,7 @@ export default function ScubaDivingMurudeshwar() {
               assume the boat, food, equipment, dive, media or transfer is covered until it appears in your written quote.
               Use this page to compare a current slot, operator and eligibility requirements. For a detailed price
               comparison, jump to{" "}
-              <Link href="/blog/scuba-diving-packages-murudeshwar">Murudeshwar scuba packages</Link>.
+              <Link href="/blog/murudeshwar-scuba-diving-packages">Murudeshwar scuba packages</Link>.
             </p>
             <div className="service-hero__actions">
               <a
@@ -486,7 +486,7 @@ export default function ScubaDivingMurudeshwar() {
               </nav>
               <p className="section__description">
                 Need a deeper package comparison after checking the price range here? Read{" "}
-                <Link href="/blog/scuba-diving-packages-murudeshwar">scuba package comparison</Link>. Need daily boat
+                <Link href="/blog/murudeshwar-scuba-diving-packages">scuba package comparison</Link>. Need daily boat
                 schedule details? Read <Link href="/blog/scuba-diving-timings">Netrani Island timings</Link>.
               </p>
             </div>
@@ -603,7 +603,7 @@ export default function ScubaDivingMurudeshwar() {
               </ul>
               <p className="service-lede service-lede--spaced">
                 For a detailed packages breakdown, read{" "}
-                <Link href="/blog/scuba-diving-packages-murudeshwar">Netrani scuba package comparison</Link>. If you are
+                <Link href="/blog/murudeshwar-scuba-diving-packages">Netrani scuba package comparison</Link>. If you are
                 planning a full trip, our bundle guide is{" "}
                 <Link href="/contact">stay + taxi + scuba complete package</Link>
                 .
@@ -910,7 +910,7 @@ export default function ScubaDivingMurudeshwar() {
               </p>
               <p className="service-lede service-lede--spaced">
                 For a detailed package comparison, the best cluster guide is{" "}
-                <Link href="/blog/scuba-diving-packages-murudeshwar">scuba package comparison</Link>. If you want the
+                <Link href="/blog/murudeshwar-scuba-diving-packages">scuba package comparison</Link>. If you want the
                 best value for a full trip, choose a bundle plan via{" "}
                 <Link href="/contact">
                   complete package (stay + taxi + scuba)
@@ -1056,7 +1056,7 @@ export default function ScubaDivingMurudeshwar() {
               </p>
               <p className="service-lede service-lede--spaced">
                 Detailed package comparisons are covered in our guide:{" "}
-                <Link href="/blog/scuba-diving-packages-murudeshwar">Murudeshwar scuba diving packages</Link>. If you
+                <Link href="/blog/murudeshwar-scuba-diving-packages">Murudeshwar scuba diving packages</Link>. If you
                 want a quick recommendation for your date and group size, message us on WhatsApp and we will shortlist
                 the right option.
               </p>
