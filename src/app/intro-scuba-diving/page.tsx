@@ -575,7 +575,14 @@ export default function IntroScubaDiving() {
                 Murudeshwar Scuba Guides &amp; Travel Advice
               </h2>
               <p className="text-neutral-700 max-w-2xl text-sm md:text-base leading-relaxed font-medium">
-                Authoritative local resources providing verified answers on <strong className="text-black font-bold">package prices</strong>, <strong className="text-black font-bold">age eligibility</strong>, <strong className="text-black font-bold">boat schedules</strong>, travel routes, and underwater safety for your 2026 trip.
+                Authoritative local resources providing verified answers on <strong className="text-black font-bold">package prices</strong>, <strong className="text-black font-bold">age eligibility</strong>, <strong className="text-black font-bold">boat schedules</strong>, travel routes, and underwater safety for your 2026 trip. Want the big picture beyond a first try dive? Read our{" "}
+                <Link
+                  href="/blog/murudeshwar-scuba-diving-complete-guide-netrani-island"
+                  className="underline font-bold text-black hover:text-[#fb4903] transition-colors"
+                >
+                  full guide to scuba diving in Murudeshwar and Netrani Island
+                </Link>
+                .
               </p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

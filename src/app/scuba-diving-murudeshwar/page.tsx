@@ -519,7 +519,12 @@ export default function ScubaDivingMurudeshwar() {
                 <strong>Murudeshwar scuba diving</strong>, or <strong>Netrani Island scuba diving</strong>, focus on three
                 things first: <strong>operator quality</strong>, <strong>inclusions</strong>, and{" "}
                 <strong>season/sea conditions</strong>. A good scuba experience is not only about the lowest price. It is
-                about a calm plan, clear communication, and responsible decision-making on the day.
+                about a calm plan, clear communication, and responsible decision-making on the day. For an end-to-end
+                trip overview covering logistics, reef conditions, and preparation, read our{" "}
+                <Link href="/blog/murudeshwar-scuba-diving-complete-guide-netrani-island">
+                  Murudeshwar and Netrani diving guide
+                </Link>
+                .
               </p>
               <h3 className="section__title netrani-h2">What exactly is Discover Scuba Diving (DSD)?</h3>
               <p className="service-lede service-lede--flush">

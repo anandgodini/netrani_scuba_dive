@@ -494,7 +494,14 @@ export default function NetraniScubaDiving() {
                 Our Netrani Island Scuba Diving package is crafted for adventure seekers, couples, families, and first-time explorers who desire a complete underwater journey. From licensed boat transit and international-standard gear to personalized 1-on-1 instructor support throughout your dive, every detail is organized to ensure comfort, enjoyment, and complete peace of mind.
               </p>
               <p>
-                Whether you wish to glide alongside schools of butterflyfish and triggerfish or experience the tranquil sensation of neutral buoyancy beneath the surface, this full excursion delivers generous underwater time and crystal-clear memories.
+                Whether you wish to glide alongside schools of butterflyfish and triggerfish or experience the tranquil sensation of neutral buoyancy beneath the surface, this full excursion delivers generous underwater time and crystal-clear memories. For deeper trip-planning context across seasons, permits, and reef sites, read our{" "}
+                <Link
+                  href="/blog/murudeshwar-scuba-diving-complete-guide-netrani-island"
+                  className="underline font-bold text-black hover:text-[#fb4903] transition-colors"
+                >
+                  in-depth Netrani Island and Murudeshwar dive guide
+                </Link>
+                .
               </p>
             </div>
             <div className="grid sm:grid-cols-2 gap-4 pt-4 text-xs font-bold max-w-4xl">

@@ -981,7 +981,14 @@ export default function Home() {
               Murudeshwar Scuba Guides &amp; Travel Advice
             </h2>
             <p className="text-black/80 max-w-2xl mx-auto text-sm md:text-base leading-relaxed font-medium pt-2">
-              Authoritative local resources providing verified answers on <strong className="text-black font-bold">package prices</strong>, <strong className="text-black font-bold">age eligibility</strong>, <strong className="text-black font-bold">boat schedules</strong>, travel routes, and underwater safety for your 2026 trip.
+              Authoritative local resources providing verified answers on <strong className="text-black font-bold">package prices</strong>, <strong className="text-black font-bold">age eligibility</strong>, <strong className="text-black font-bold">boat schedules</strong>, travel routes, and underwater safety for your 2026 trip. Start with our{" "}
+              <Link
+                href="/blog/murudeshwar-scuba-diving-complete-guide-netrani-island"
+                className="underline font-bold text-black hover:text-[#fb4903] transition-colors"
+              >
+                complete Murudeshwar &amp; Netrani Island scuba diving guide
+              </Link>{" "}
+              or browse a focused topic below.
             </p>
           </div>
 
