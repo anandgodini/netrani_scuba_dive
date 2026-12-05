@@ -136,7 +136,7 @@ export default function Home() {
     {
       q: "What should I wear and pack for the Netrani Island boat trip?",
       a: "Pack comfortable swimwear or quick-drying t-shirt and shorts, a dry towel, a fresh change of clothes, sunglasses, sunscreen, and a waterproof bag for your smartphone. We provide clean neoprene wetsuits, dive masks, fins, and all certified scuba apparatus.",
-      link: "/blog/beginner-scuba-diving-guide",
+      link: "/blog/murudeshwar-scuba-diving-first-timer-guide",
       linkText: "See Beginner Packing Checklist ->",
     },
     {
@@ -1132,7 +1132,7 @@ export default function Home() {
 
             {/* Guide 7 */}
             <Link
-              href="/blog/beginner-scuba-diving-guide"
+              href="/blog/murudeshwar-scuba-diving-first-timer-guide"
               className="group bg-[#ffffff] text-black border border-black rounded-[28px] p-7 transition-transform hover:-translate-y-1"
             >
               <div className="flex items-center gap-3 mb-4">

@@ -388,7 +388,7 @@ export default function Footer() {
               Bangalore to Murudeshwar Trip
             </Link>
             <Link
-              href="/blog/beginner-scuba-diving-guide"
+              href="/blog/murudeshwar-scuba-diving-first-timer-guide"
               className="px-4 py-2 rounded-full bg-[#d8efff] border border-black text-black hover:bg-[#ffd731] transition-all font-bold shadow-[2px_2px_0px_#000000]"
             >
               First-Time Diver Checklist

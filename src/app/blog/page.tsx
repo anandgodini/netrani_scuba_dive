@@ -59,7 +59,6 @@ export default function BlogListing() {
   const featuredSlugs = [
     "murudeshwar-scuba-dive-near-netrani-island",
     "murudeshwar-scuba-dive-experience-guide",
-    "murudeshwar-scuba-dive-for-beginners",
     "affordable-murudeshwar-scuba-dive",
     "murudeshwar-scuba-dive-booking-guide",
     "murudeshwar-scuba-dive-price-guide",
@@ -74,7 +73,6 @@ export default function BlogListing() {
     "netrani-scuba-diving-first-underwater-adventure",
     "netrani-scuba-dive-beyond-the-first-dive",
     "netrani-scuba-dive",
-    "netrani-scuba-dive-first-time-guide",
     "netrani-scuba-dive-underwater-world",
     "netrani-scuba-dive-explore-underwater-beauty",
     "netrani-island-scuba-diving",

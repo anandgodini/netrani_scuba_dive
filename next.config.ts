@@ -206,6 +206,21 @@ const nextConfig: NextConfig = {
         destination: "/blog/murudeshwar-scuba-diving-packages",
         permanent: true,
       },
+      {
+        source: "/blog/beginner-scuba-diving-guide",
+        destination: "/blog/murudeshwar-scuba-diving-first-timer-guide",
+        permanent: true,
+      },
+      {
+        source: "/blog/netrani-scuba-dive-first-time-guide",
+        destination: "/blog/murudeshwar-scuba-diving-first-timer-guide",
+        permanent: true,
+      },
+      {
+        source: "/blog/murudeshwar-scuba-dive-for-beginners",
+        destination: "/blog/murudeshwar-scuba-diving-first-timer-guide",
+        permanent: true,
+      },
     ];
   },
 };
