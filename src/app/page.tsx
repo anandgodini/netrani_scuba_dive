@@ -1000,7 +1000,7 @@ export default function Home() {
                 </span>
               </div>
               <h3 className="text-base font-bold text-black mb-2 tracking-tight group-hover:underline uppercase">
-                Netrani Scuba Rates &amp; Cost Breakdown (2026)
+                Netrani Scuba Rates &amp; Cost Breakdown
               </h3>
               <p className="text-black/75 text-xs leading-relaxed mb-4 font-medium">
                 Transparent breakdown of Murudeshwar scuba diving fees, gear rentals, and package inclusions.

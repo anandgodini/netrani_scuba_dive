@@ -206,7 +206,7 @@ export default function IntroScubaDiving() {
 
   const guides = [
     {
-      title: "Netrani Scuba Rates & Cost Breakdown (2026)",
+      title: "Netrani Scuba Rates & Cost Breakdown",
       desc: "Transparent breakdown of Murudeshwar scuba diving fees, gear rentals, and package inclusions.",
       href: "/blog/murudeshwar-scuba-diving-price-cost",
       label: "Rate Breakdown",

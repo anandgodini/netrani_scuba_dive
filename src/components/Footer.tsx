@@ -349,7 +349,7 @@ export default function Footer() {
               href="/blog/murudeshwar-scuba-diving-price-cost"
               className="px-4 py-2 rounded-full bg-[#d8efff] border border-black text-black hover:bg-[#55db9c] transition-all font-bold shadow-[2px_2px_0px_#000000]"
             >
-              Price &amp; Cost Guide (2026)
+              Price &amp; Cost Guide
             </Link>
             <Link
               href="/blog/can-non-swimmers-do-scuba-diving-in-murudeshwar"

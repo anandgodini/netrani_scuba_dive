@@ -221,6 +221,16 @@ const nextConfig: NextConfig = {
         destination: "/blog/murudeshwar-scuba-diving-first-timer-guide",
         permanent: true,
       },
+      {
+        source: "/blog/murudeshwar-scuba-dive-price-guide",
+        destination: "/blog/murudeshwar-scuba-diving-price-cost",
+        permanent: true,
+      },
+      {
+        source: "/blog/affordable-murudeshwar-scuba-dive",
+        destination: "/blog/murudeshwar-scuba-diving-price-cost",
+        permanent: true,
+      },
     ];
   },
 };

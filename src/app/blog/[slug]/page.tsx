@@ -911,10 +911,10 @@ export default async function BlogPostPage({ params }: PageProps) {
                   Pricing &amp; Cost
                 </span>
                 <h3 className="text-base font-bold text-black transition-colors mt-3 leading-snug tracking-tight group-hover:underline">
-                  Complete Guide to Netrani Scuba Diving Prices &amp; Packages (2026)
+                  Murudeshwar Scuba Diving Price &amp; Cost Guide
                 </h3>
                 <p className="text-neutral-700 text-xs leading-relaxed mt-2 line-clamp-3 font-medium">
-                  Compare ₹1,999 Intro and ₹3,500 Netrani packages, equipment inclusions, and how to get group booking discounts.
+                  Compare Intro Try Dive (₹1,999), Full Netrani Dive (₹3,500), VIP option (₹4,500), and Non-Diver Pass (₹1,500) inclusions and budget tips.
                 </p>
               </div>
               <span className="text-xs font-bold text-black mt-6 inline-flex items-center gap-1.5 pt-3 border-t border-black/20">
