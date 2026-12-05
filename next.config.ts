@@ -186,6 +186,11 @@ const nextConfig: NextConfig = {
         destination: "/blog/scuba-diving-timings",
         permanent: true,
       },
+      {
+        source: "/blog/best-time-scuba-diving-netrani-island",
+        destination: "/blog/best-time-scuba-diving-murudeshwar",
+        permanent: true,
+      },
     ];
   },
 };
