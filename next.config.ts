@@ -236,6 +236,11 @@ const nextConfig: NextConfig = {
         destination: "/blog/netrani-island-scuba-diving-photos-and-videos",
         permanent: true,
       },
+      {
+        source: "/blog/murudeshwar-to-netrani-island",
+        destination: "/blog/murudeshwar-to-netrani-island-distance-boat-journey",
+        permanent: true,
+      },
     ];
   },
 };

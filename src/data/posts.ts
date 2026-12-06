@@ -113,7 +113,7 @@ If travelling from Bangalore, Mangalore, Goa, or Pune, consider these planning t
 * **Allow Ample Itinerary Time:** Set aside 5 to 6 hours for the dive trip and leave flexibility for weather-related postponements.
 * **Observe the No-Fly Window:** Never schedule a flight or high-altitude travel for at least **18 to 24 hours** after your dive.
 
-For in-depth transit logistics, consult our detailed [Murudeshwar to Netrani Island Guide](/blog/murudeshwar-to-netrani-island).
+For in-depth transit logistics, consult our detailed [Murudeshwar to Netrani Island Distance & Boat Guide](/blog/murudeshwar-to-netrani-island-distance-boat-journey).
 
 ## 6. What Should You Carry?
 
@@ -146,7 +146,7 @@ Before selecting an operator for your **Murudeshwar scuba dive near Netrani Isla
 * Explore our complete [Netrani Scuba Diving Packages](/netrani-scuba-diving).
 * Learn about beginner discovery sessions on our [Introductory Scuba Diving](/intro-scuba-diving) page.
 * Check daily schedules on our [Scuba Diving Timings Page](/blog/scuba-diving-timings).
-* Plan your route with our [Murudeshwar to Netrani Island Guide](/blog/murudeshwar-to-netrani-island).
+* Plan your route with our [Murudeshwar to Netrani Island Distance & Boat Guide](/blog/murudeshwar-to-netrani-island-distance-boat-journey).
 * Connect directly with our team through the [Contact Page](/contact) for personalized recommendations and booking.
 
 ## Frequently Asked Questions
@@ -1366,7 +1366,7 @@ Here is a general outline of how a Netrani diving trip may work:
 - **Step 6: Enjoy the diving experience:** Follow your diving professional's instructions and observe the marine environment without disturbing it.
 - **Step 7: Return to the mainland:** Allow enough time for the boat journey and any onward travel arrangements.
 
-For additional travel information, visit our [Murudeshwar to Netrani Island guide](/blog/murudeshwar-to-netrani-island).
+For additional travel information, visit our [Murudeshwar to Netrani Island distance and boat guide](/blog/murudeshwar-to-netrani-island-distance-boat-journey).
 
 ## 7. What Is the Best Time for Scuba Diving in Netrani Island?
 
@@ -5280,7 +5280,7 @@ Explore our [beginner-friendly scuba diving experience](/intro-scuba-diving) and
     title: "Murudeshwar to Netrani Island: Distance, Boat Journey and Travel Guide",
     metaTitle: "Murudeshwar to Netrani Island: Distance & Boat Trip",
     subtitle: "Planning a boat trip from Murudeshwar to Netrani Island? Discover exact offshore distances, boat timings, travel stages, reporting locations, and sea safety tips.",
-    description: "Guide to travelling from Murudeshwar to Netrani Island: offshore distance (19 km), boat trip timings (1.5 hrs), beach reporting points, and travel advice.",
+    description: "Guide to travelling from Murudeshwar to Netrani Island: ~19.35 km (10.5 nautical miles) offshore distance, 60–75 min boat crossing, Temple Main Road reporting, and island rules.",
     category: "Travel",
     tags: [
           "murudeshwar to netrani island distance",
@@ -5316,156 +5316,92 @@ Explore our [beginner-friendly scuba diving experience](/intro-scuba-diving) and
                 "answer": "Visitors can book scuba diving activities in the waters around Netrani Island through an activity operator. Public landing on the island is prohibited, so the trip should be planned as an organised sea excursion rather than an independent island visit."
           }
     ],
-    content: `# Murudeshwar to Netrani Island: Distance, Boat Journey and Complete Travel Guide
+    content: `Planning a boat trip from Murudeshwar to Netrani Island? Netrani lies offshore in the Arabian Sea, approximately **19.35 km (around 10.5 nautical miles)** from Murudeshwar Beach. Because there is no road bridge or regular public ferry, visitors travel aboard operator-arranged boats from Murudeshwar for guided scuba diving and sea excursions around the island's surrounding waters.
 
-Planning a trip from Murudeshwar to Netrani Island? Netrani is an offshore island in the Arabian Sea, around 19.35 km from Murudeshwar Beach. Visitors generally travel by an operator-arranged boat from the Murudeshwar area to experience the island’s surrounding waters, particularly scuba diving and snorkelling.
-
-The journey is an important part of the experience, but it needs a little planning. You should know where to report, what to expect on the boat, what to carry and why the final departure instructions should be confirmed with your activity operator.
-
-This guide explains how to reach Netrani Island from Murudeshwar and prepare for your sea trip.
+This guide covers the offshore distance, typical **60–75 minute** sea crossing each way, how check-in works at Temple Main Road, island landing restrictions, boat inclusion rules, and practical trip preparation.
 
 ## Where Is Netrani Island Located?
 
-Netrani Island, also known as Pigeon Island, is located in the Arabian Sea off the coast of Karnataka. It lies near Murudeshwar in Uttara Kannada district and is known for the marine environment around its rocky coastline.
+Netrani Island, also called Pigeon Island, sits in the Arabian Sea off Murudeshwar in Karnataka's Uttara Kannada district. Known for rocky underwater ridges and coral reef habitats, it is uninhabited and protected.
 
-Unlike a beach destination connected by road, Netrani is an offshore island. Visitors cannot drive there. The journey involves reaching Murudeshwar first and then travelling by boat towards the island.
-
-The island is uninhabited. Karnataka Tourism also notes that public landing on the island is prohibited because it is a restricted area. Therefore, plan your visit as a guided sea excursion to the surrounding waters rather than as an ordinary island beach visit.
-
-For many travellers, the main reason to make this journey is Netrani Island scuba diving. The surrounding waters are a recognised destination for underwater activities, including introductory dives and snorkelling.
+**Public landing on Netrani Island is prohibited** because it is a restricted area, as noted by Karnataka Tourism. Treat your trip strictly as an organised sea excursion in the waters surrounding the island rather than a conventional beach landing or independent shore visit.
 
 ## Distance Between Murudeshwar and Netrani Island
 
-The distance from Murudeshwar Beach to Netrani Island is approximately 19.35 km. This is the geographical offshore distance recorded in India's Coastal and Oceanic Island Database. It is not a road distance.
+Based on India's Coastal and Oceanic Island Database, Netrani Island is roughly **19.35 km (about 10.5 nautical miles)** offshore from Murudeshwar Beach. That figure is an open-water sea distance rather than a road route.
 
-| Journey detail | Approximate information |
+| Journey Detail | Confirmed Planning Information |
 | :--- | :--- |
-| Murudeshwar Beach to Netrani Island | 19.35 km |
-| Type of distance | Offshore geographical distance |
-| Main transport | Operator-arranged boat |
-| Boat journey estimate | Around 1.5 hours, according to Karnataka Tourism |
-| Road access to the island | Not available |
+| **Offshore Distance** | ~19.35 km (approx. 10.5 nautical miles) |
+| **Route Type** | Open-water Arabian Sea crossing (no road access) |
+| **Typical Boat Crossing** | Typically 60–75 minutes each way, subject to sea conditions (Karnataka Tourism notes ~1.5 hours as a general estimate) |
+| **Reporting Location** | Temple Main Road, Murudeshwar Beach, Karnataka 581350 (exact boarding point confirmed on booking) |
+| **Island Access Policy** | Uninhabited restricted zone; public landing prohibited |
 
-The actual boat route and travel time can vary. The vessel, boarding arrangements, sea state and weather conditions can all affect the journey. Treat published journey estimates as planning guidance, not a guaranteed arrival time.
-
-It is also useful to distinguish the distance to the island from the distance to your reporting location. If you are staying near Murudeshwar Temple, the railway station or another part of town, you may need a separate local transfer before boarding.
+Actual boat duration varies with vessel speed, tides, wind, and wave height. Keep local transit to your Murudeshwar check-in point separate from the sea crossing itself.
 
 ## How to Reach Netrani Island from Murudeshwar
 
-The journey has two main stages: reaching Murudeshwar and joining your confirmed boat trip.
-
 ### Step 1: Travel to Murudeshwar
+First reach mainland Murudeshwar via Konkan Railway (Murudeshwar Station, MRDW), National Highway 66 buses or cars, or coastal airports in Mangaluru or Goa. For full rail, road, highway junction, and local transfer guidance, see our [how to reach Murudeshwar guide](/how-to-reach-murudeshwar).
 
-Murudeshwar is accessible by train and road. Travellers can plan their journey using the option that best suits their starting city and arrival time.
+### Step 2: Check In at Temple Main Road
+Do not assume boats board directly outside your hotel, the railway station, or a fixed public jetty. Netrani Scuba Dive's published reporting desk is located at:
 
-* **By train:** Murudeshwar Railway Station is on the Konkan Railway route. From the station, arrange a local transfer to your confirmed reporting location.
-* **By road:** Murudeshwar is connected by National Highway 66. Buses and private vehicles are common options for reaching the town.
-* **By air:** Mangaluru International Airport is one of the airports travellers can consider. You will need onward road or rail transport to Murudeshwar.
-
-If you are travelling from another city, read our guide on [how to reach Murudeshwar](/how-to-reach-murudeshwar) before finalising your travel plan.
-
-### Step 2: Confirm Your Reporting Location
-
-Do not assume that the boat departs directly from your hotel, the railway station or the temple entrance.
-
-The Netrani Scuba Dive website lists its reporting desk at:
 > **Temple Main Road, Murudeshwar Beach, Karnataka 581350**
 
-This is the reporting location published by the operator. Your booking confirmation should provide the relevant instructions for check-in and boarding. Confirm the exact meeting point, reporting time and any local transfer requirements directly with the team.
+Arrive according to the reporting time and instructions confirmed on your booking. Because harbour routines and vessel boarding points can shift with daily coastal conditions, always verify your exact meeting location directly with the dive desk beforehand.
 
 ### Step 3: Board the Arranged Boat
-
-After reporting, follow the operator's check-in and boarding instructions. The boat journey takes you away from the Murudeshwar coastline towards the waters around Netrani Island.
-
-There is no road connection to the island. Do not plan the trip as an independent drive or assume that a regular public ferry is available. Arrange your visit through a verified activity operator and confirm the transport included in your booking.
+After completing check-in, screening paperwork, and crew orientation, participants board the operator-arranged vessel. Before heading offshore, confirm whether daily morning slots and reporting times have changed—check our [Murudeshwar scuba diving timings guide](/blog/scuba-diving-timings) for how reporting windows, crossing time, and dive rotations fit into the day.
 
 ## Understanding the Boat Journey to Netrani Island
 
-The Netrani Island boat journey is an open-water trip across the Arabian Sea. You leave the Murudeshwar coastline and travel offshore towards the island's surrounding waters.
+The crossing typically takes **60–75 minutes each way**, subject to Arabian Sea swell, wind, and the day's vessel schedule (Karnataka Tourism similarly lists an approximate 1.5-hour planning estimate).
 
-Karnataka Tourism gives an approximate boat journey of 1.5 hours from Murudeshwar. Actual crossing time may differ according to the day's sea conditions, vessel and operational arrangements. Your operator is the best source for the latest reporting instructions and expected journey time.
+As the boat leaves Murudeshwar Beach and crosses open water, passengers often enjoy scenic coastal views back toward the shoreline and the landmark 123-foot Lord Shiva statue silhouetted along the coast. While passing marine wildlife or coastal birds may occasionally be sighted at sea, wildlife sightings are natural and never guaranteed on any specific trip.
 
-### What happens before departure?
+### Weather & Sea-Condition Changes
+Because the route crosses open sea, wind speed, heavy swell, rainfall, and coastal advisories directly govern departures. Trips may be delayed, adjusted, or cancelled if sea state falls outside safe operating limits. Review published cancellation and rescheduling rules on our [Terms & Conditions](/terms) page, and avoid booking tight onward trains or flights directly after an estimated return time.
 
-Your operator should communicate the reporting and boarding process. Depending on the activity and the day's arrangements, this may include:
+## Boat Transfers, Scuba Packages & Non-Diver Passes
 
-* Checking your booking details.
-* Receiving instructions from the crew.
-* Completing any required activity briefing or screening.
-* Organising equipment for the booked activity.
-* Boarding when the crew gives permission.
+Round-trip boat transfers between Murudeshwar and Netrani Island are **included with our scuba diving packages**, so scuba participants do not need to arrange or pay for a separate ferry ticket:
 
-Arrive at the time specified in your confirmation. Do not rely on an old online schedule or assume that the same departure time applies every day.
+* Looking for a shorter beginner session? Explore our [beginner-friendly introductory dive](/intro-scuba-diving).
+* Comparing longer underwater reef dives and full inclusions? View our [Netrani Island scuba diving packages](/netrani-scuba-diving).
 
-### Can the boat journey be affected by weather?
+**Non-Diver Companion Options:** Friends or family members who do not wish to scuba dive can enquire about the **₹1,500 Non-Diver Boat Pass**. Non-diving passenger eligibility (including age suitability), boat seat availability, and exact pass inclusions—including whether any gear or water activity applies—are not automatically guaranteed and **must be confirmed directly with the operator before booking**.
 
-Yes. The route crosses open water, so sea conditions matter. Wind, waves, rainfall and other weather factors can affect departure decisions and the journey itself.
+## Practical Tips Before Your Boat Trip
 
-A planned trip may be delayed, changed or not operated if conditions are unsuitable. Confirm the latest status with your operator rather than making a long onward travel connection based on an assumed return time.
+* **Verify operating status & reporting instructions:** Confirm sea conditions and your exact reporting window before travelling. During the monsoon (June to September), offshore dive operations pause and typically run from October to May, weather permitting.
+* **Leave travel & flight buffers:** Allow generous post-dive buffers rather than booking immediate onward connections, and follow DAN flying-after-diving wait intervals outlined in our [scuba diving timings guide](/blog/scuba-diving-timings).
+* **Pack practical essentials:** Carry a valid photo ID if requested, swimwear and a dry change of clothes, towel, sunscreen, sunglasses, drinking water, a waterproof phone pouch, any personal medication, and motion-sickness medication if appropriate after checking with a pharmacist or doctor.
+* **Travel light & listen to the crew:** Leave unnecessary valuables ashore and always follow crew and instructor directions before boarding or entering the water.
 
-## What to Expect During the Netrani Island Trip
+## Plan Your Netrani Island Trip
 
-The trip is more than a transfer between two points. You get an opportunity to experience the Arabian Sea and the coastal landscape around Murudeshwar.
+Reaching Netrani Island involves travelling first to Murudeshwar, reporting at our **Temple Main Road, Murudeshwar Beach** desk as confirmed on your booking, and taking the **19.35 km (~10.5 nautical miles)** offshore boat trip (**60–75 minutes** each way, weather permitting).
 
-The exact experience depends on your booking. Some visitors travel for scuba diving, while others may be interested in snorkelling or a sea excursion where offered by the operator.
+Review published weather terms on [Terms & Conditions](/terms) and [contact our booking team](/contact) to verify available boat dates, reporting instructions, and package or non-diver pass inclusions.
 
-Keep in mind that Netrani is not a conventional island picnic destination. Public landing is prohibited, so visitors should follow the operator's instructions and the applicable access restrictions. Do not plan to walk around the island or step ashore unless the relevant authorities and operator explicitly permit it.
+## Frequently Asked Questions
 
-For a smoother trip, keep your belongings organised and listen to the boat crew. Follow instructions when moving around the vessel and while entering or leaving the water for an activity.
+### How far is Netrani Island from Murudeshwar?
+Netrani Island is approximately 19.35 km from Murudeshwar Beach, based on the geographical distance recorded in India's Coastal and Oceanic Island Database. This is an offshore distance, not a road route.
 
-## Can You Experience Scuba Diving at Netrani Island?
+### How can I reach Netrani Island from Murudeshwar?
+First travel to Murudeshwar by train, road or onward transport from an airport. Then report to the location confirmed by your boat or activity operator and travel by an arranged boat towards Netrani Island.
 
-Yes. Netrani Island is a well-known scuba diving destination in Karnataka. The boat trip from Murudeshwar gives visitors access to the surrounding diving waters.
+### Where does the Netrani Island boat journey start?
+The boat trip is arranged from the Murudeshwar area. Netrani Scuba Dive lists its reporting desk on Temple Main Road near Murudeshwar Beach. Confirm the exact boarding point and instructions with the operator for your booking.
 
-If you are planning to dive, choose a package that matches your experience and comfort level. First-time divers can explore an introductory option, while visitors seeking a longer dive can review the available full-dive package.
+### How long does the boat journey to Netrani Island take?
+Karnataka Tourism gives an approximate journey time of 1.5 hours from Murudeshwar. The actual time can vary with sea conditions and operating arrangements, so confirm the expected schedule before travelling.
 
-You can check the details of our [Netrani Island scuba diving packages](/netrani-scuba-diving) before enquiring. Review the listed inclusions and confirm the current arrangements with the booking team.
-
-### Is scuba diving suitable for beginners?
-
-A first-time visitor does not necessarily need previous scuba diving experience to enquire about an introductory dive. However, participation is subject to the activity's requirements, medical screening, water comfort and the operator's assessment.
-
-If this is your first underwater experience, read about our [beginner-friendly scuba diving experience](/intro-scuba-diving). Ask the team about the briefing, equipment, instructor support and what the activity involves before confirming your booking.
-
-Do not assume that every person is eligible for every dive. Share relevant medical information honestly and follow the instructions provided by the dive professionals.
-
-## Best Tips Before Planning Your Netrani Island Trip
-
-A little preparation can make your Murudeshwar to Netrani Island trip easier to manage.
-
-### 1. Confirm the trip before travelling
-Check whether your preferred date is operating and ask for the latest reporting instructions. Boat operations depend on sea and weather conditions.
-
-### 2. Keep enough time in your itinerary
-Do not plan a tight connection immediately after the expected return. Allow time for the boat journey, activity, disembarkation and your onward transfer.
-
-### 3. Carry practical essentials
-Consider carrying:
-* A valid photo ID, if requested by the operator.
-* Sunscreen and a hat for sun exposure.
-* Drinking water, subject to the operator's guidance.
-* Swimwear and a change of clothes if you are participating in a water activity.
-* Any personal medication you may need.
-* Motion-sickness medication if appropriate for you. Check with a healthcare professional or pharmacist if you are unsure whether it is suitable.
-
-Keep valuables and unnecessary luggage to a minimum. Ask the operator what can safely be carried on the boat.
-
-### 4. Follow crew and instructor instructions
-Listen carefully during the boarding and activity briefings. Follow directions from the boat crew and, if diving, your instructor. Never enter the water without permission.
-
-### 5. Check the seasonal operating period
-Sea activities may not operate throughout the year. Your operator's website lists its diving season as October to May and says operations pause during the monsoon period. Confirm the current operating status for your travel dates before making non-refundable travel arrangements.
-
-### 6. Ask questions before booking
-Confirm the reporting location, expected boat journey, activity inclusions, equipment arrangements, return estimate and weather-related changes. Clear answers help you plan realistically.
-
-## Plan Your Netrani Island Boat Trip
-
-Planning your journey from Murudeshwar to Netrani Island starts with understanding the offshore distance, arranging transport to Murudeshwar and confirming the correct reporting and boarding instructions. The island is around 19.35 km from Murudeshwar Beach, and the boat journey is subject to the day's sea conditions and operational arrangements.
-
-If scuba diving is your main reason for visiting, review the activity details and ask your operator about the current trip plan before booking. Explore the [Netrani Island scuba diving packages](/netrani-scuba-diving) and [contact our team for booking details](/contact) to confirm the reporting point, boat arrangements and availability for your preferred date.
-
-A well-planned trip helps you enjoy the journey and make informed decisions before heading out into the Arabian Sea.`
+### Can tourists visit Netrani Island for scuba diving?
+Visitors can book scuba diving activities in the waters around Netrani Island through an activity operator. Public landing on the island is prohibited, so the trip should be planned as an organised sea excursion rather than an independent island visit.`
   },
   {
     slug: "murudeshwar-scuba-diving-packages",
@@ -6448,7 +6384,7 @@ Scuba diving requires structured training briefings, properly inspected gear, ho
 
 ## How to Reach Netrani Island and Plan Your Timing
 
-Netrani Island sits roughly 19 kilometres offshore and is reachable only via boat trips departing from the Murudeshwar coast. Plan route logistics with [how to reach Murudeshwar](/how-to-reach-murudeshwar) and [Murudeshwar to Netrani Island boat travel](/blog/murudeshwar-to-netrani-island), and check daily operating slots on our [scuba diving timings guide](/blog/scuba-diving-timings).
+Netrani Island sits roughly 19 kilometres offshore and is reachable only via boat trips departing from the Murudeshwar coast. Plan route logistics with [how to reach Murudeshwar](/how-to-reach-murudeshwar) and [Murudeshwar to Netrani Island boat travel](/blog/murudeshwar-to-netrani-island-distance-boat-journey), and check daily operating slots on our [scuba diving timings guide](/blog/scuba-diving-timings).
 
 ![Dive boat departing Murudeshwar beach|Custom dive boats transport divers 19 km across the Arabian Sea to Netrani Island.](/images/blog/murudeshwar-dive-boat-departure.jpg)
 
@@ -8253,54 +8189,6 @@ When you descend beneath the waves at Netrani:
 Many people arrive in Murudeshwar feeling nervous about the open ocean or intimidated by the thought of breathing underwater. But the moment they trust their instructor and take those first breaths below the surface, fear transforms into pure joy and self-confidence.
 
 Diving at Netrani reminds us that nature's greatest wonders are often hidden just beneath the surface—waiting for those who have the courage to dive in.
-    `
-  },
-  {
-    slug: "murudeshwar-to-netrani-island",
-    title: "Murudeshwar to Netrani Island: Boat Price, Distance & Time",
-    description: "Complete guide on murudeshwar to netrani island: boat price, distance & time. Learn prices, timings, and rules for Murudeshwar scuba.",
-    category: "Boating",
-    tags: ["Boating", "Distance", "Route", "Netrani Island", "Travel"],
-    readTime: "7 min read",
-    date: "01 Feb 2026",
-    coverImage: "/images/group-divers.png",
-    content: `
-# Murudeshwar to Netrani Island: Boat Price, Distance & Time
-
-Welcome to our comprehensive guide on **Murudeshwar to Netrani Island: Boat Price, Distance & Time**.
-
-If you are planning a scuba diving trip to **Netrani Island, Murudeshwar**, this article provides essential insights into this topic.
-
-## Key Information
-
-* **Direct Operator Support:** Call [+91 78299 75777](tel:+917829975777) for instant confirmation.
-* **Timing:** Morning reporting from 8 AM daily.
-* **Season:** October to May. Closed during monsoon.
-
----
-
-## Distance & Geography of the Route
-
-* **Distance:** Netrani Island is located approximately **19 kilometers (10.5 nautical miles)** off the Murudeshwar coastline in the open waters of the Arabian Sea.
-* **Boat Ride Duration:** 60 to 75 minutes each way, depending on sea conditions and vessel speed.
-* **Departure Point:** Murudeshwar Beach harbour area, just north of the temple promontory.
-
----
-
-## The Boat Journey Experience
-
-The voyage from Murudeshwar to Netrani is an adventure in itself:
-
-* **Iconic Shoreline Panoramas:** As the boat departs the beach, you are treated to a magnificent view of the 249-foot Raja Gopura and the 123-foot Lord Shiva statue standing tall against the horizon.
-* **Dolphin & Marine Sightings:** It is very common to spot pods of Indo-Pacific humpback dolphins playfully surfacing alongside the boat during the crossing!
-* **Approaching the Island:** Netrani appears as a dramatic, rugged rock rising out of the deep blue sea, circled by white-bellied sea eagles soaring overhead.
-
----
-
-## Boat Pricing & Ticket Information
-
-* **Included in Scuba Packages:** The round-trip boat transfer is 100% included in all our scuba diving packages (₹1,999 Intro / ₹3,500 Full Dive).
-* **Spectator / Snorkeling Ticket:** For non-divers accompanying family or friends, spectator seats are available at **₹1,500 per person**, which includes boat transport, safety life vest, and surface snorkeling gear.
     `
   },
   {
