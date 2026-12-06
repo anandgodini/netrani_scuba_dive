@@ -7569,6 +7569,26 @@ To avoid disappointment at morning reporting, check every item below before conf
 ## Does Meeting the Age Limit Guarantee Participation?
 
 **No.** Being between 10 and 59 years old only means you meet the minimum and maximum operator age criteria. Final permission to dive is never guaranteed in advance by phone or online payment—it depends on completing truthful medical screening, valid parental consent for minors, proper gear fit, basic calm water comfort during the briefing, safe sea conditions, and final approval from the dive team on the day. If you have questions about an upcoming trip, reach our Murudeshwar dive desk at **+91 74063 29777** or via our [contact page](/contact).
+
+## Frequently Asked Questions
+
+### What is the minimum age for scuba diving in Murudeshwar?
+The minimum age to scuba dive with this operator is 10 years. Meeting the minimum age does not guarantee participation on its own—minors also require written parental or guardian consent, pre-dive medical screening clearance, calm water comfort, and operator approval.
+
+### Can someone aged exactly 59 participate in scuba diving?
+Yes. Under the confirmed 10–59 years operator eligibility range, participants aged 59 remain eligible to apply for scuba diving, subject to completing the pre-dive medical fitness screening, physician clearance if required, suitable equipment fit, and final operator approval.
+
+### Can someone aged 60 or above do scuba diving here?
+No. Under this operator's confirmed age policy, anyone aged 60 or above is not permitted to scuba dive, even if medically fit. Guests aged 60 or above should contact the operator directly to check non-diving boat passenger eligibility and availability (Non-Diver Boat Pass options, when applicable, start at ₹1,500).
+
+### Is parental consent required for children and teenagers?
+Yes. Because participants aged 10 to 17 are minors, a parent or legal guardian must provide written consent by signing the liability release and medical screening paperwork before the minor enters the water. Families should confirm with the operator whether an accompanying adult needs to travel aboard the same boat.
+
+### Does medical screening apply to all ages or only older adults?
+Medical screening applies to every participant regardless of age, from 10-year-old beginners to 59-year-old adults. Every diver (or a parent/guardian on behalf of a minor) must complete the Diver Medical Participant Questionnaire, and any 'Yes' answer requires signed written approval from a qualified physician before diving.
+
+### Can non-swimmers participate if they meet the 10–59 age limit?
+Non-swimmer eligibility depends on the specific guided introductory programme, personal water comfort, medical screening, and instructor assessment on the day. Non-swimmers should disclose their comfort level before booking rather than assuming automatic clearance.
     `
   },
   {
