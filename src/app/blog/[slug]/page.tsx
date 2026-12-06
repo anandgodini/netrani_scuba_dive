@@ -424,7 +424,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                 Experience Netrani Scuba Diving from Murudeshwar
               </p>
               <p className="text-neutral-700 text-xs md:text-sm font-medium">
-                PADI certified instructors, 1:1 guidance, boat transport &amp; free underwater HD photos/videos.
+                Guided scuba experiences, boat trips and underwater photos/videos included with our packages.
               </p>
             </div>
             <Link
@@ -606,7 +606,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                 Netrani Scuba Dive Editorial
               </p>
               <p className="text-[11px] text-neutral-700 font-medium">
-                PADI Certified Ocean Guides &amp; Explorers • Netrani Island, Karnataka
+                Murudeshwar Dive Team • Netrani Island, Karnataka
               </p>
             </div>
           </div>
@@ -714,20 +714,20 @@ export default async function BlogPostPage({ params }: PageProps) {
               <div className="border border-black bg-[#dceeff] text-black p-8 md:p-12 my-10 rounded-[28px] relative overflow-hidden">
                 <div className="relative z-10 space-y-4">
                   <span className="inline-block px-3.5 py-1 bg-white text-black font-bold text-xs uppercase tracking-[0.032em] border border-black rounded-full">
-                    Live the Legacy
+                    Plan Your Dive
                   </span>
                   <h3 className="font-lateral text-3xl md:text-4xl font-extrabold text-black uppercase tracking-tight leading-[0.85]">
-                    Inspired by Gandhada Gudi? Experience Netrani For Yourself.
+                    Ready to Plan Your Netrani Island Scuba Trip?
                   </h3>
                   <p className="text-neutral-800 text-sm md:text-base leading-relaxed font-medium">
-                    Step off the shore of Murudeshwar into the turquoise waters of Netrani Island. Our certified PADI divemasters provide dedicated 1:1 supervision for beginners, non-swimmers, and experienced adventurers alike.
+                    Review Netrani Island scuba packages, boat schedules, and age or medical eligibility requirements with our Murudeshwar dive team before booking.
                   </p>
                   <div className="pt-2 flex flex-wrap gap-4">
                     <Link
-                      href="https://www.netraniscubadive.in/?utm_source=chatgpt.com"
+                      href="/netrani-scuba-diving"
                       className="slush-btn-black text-xs uppercase tracking-[0.032em] px-8 py-4 inline-flex items-center gap-2"
                     >
-                      <span>Explore Netrani Scuba Diving</span>
+                      <span>Explore Netrani Packages</span>
                       <span className="w-2 h-2 rounded-full bg-[#55db9c]"></span>
                     </Link>
                     <a
@@ -775,7 +775,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                     href="/team"
                     className="px-4 py-2 bg-white text-black border border-black hover:bg-[#ffd731] rounded-full transition-colors font-bold"
                   >
-                    Meet Our PADI Dive Team
+                    Meet Our Dive Team
                   </Link>
                 </div>
               </div>
@@ -793,7 +793,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                     Netrani Island Scuba Packages
                   </h3>
                   <p className="text-neutral-700 text-xs leading-relaxed mt-1 font-medium">
-                    Book direct with Murudeshwar’s premier PADI dive team. 100% transparent pricing.
+                    Get direct booking support for Murudeshwar and Netrani Island scuba trips.
                   </p>
                 </div>
 

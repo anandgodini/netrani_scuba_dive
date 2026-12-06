@@ -8133,58 +8133,142 @@ When you dive with Netrani Scuba Dive, you do NOT have to pay extra for your mem
   },
   {
     slug: "murudeshwar-scuba-diving-safety",
-    title: "Scuba Diving Safety in Murudeshwar: Rules & Tips (2026)",
-    description: "Complete guide on scuba diving safety in murudeshwar: rules & tips (2026). Learn prices, timings, and rules for Murudeshwar scuba.",
+    title: "Scuba Diving Safety in Murudeshwar",
+    metaTitle: "Scuba Diving Safety in Murudeshwar: Protocols & Rules",
+    subtitle: "Planning a scuba dive near Netrani Island? Review honest risk management, the 10–59 age limit, Diver Medical Participant Questionnaire screening, equipment functions, weather policies, and DAN guidelines.",
+    description: "Review scuba diving safety rules for Murudeshwar and Netrani Island, including medical screening, age eligibility, equipment checks, weather and DAN guidance.",
     category: "Safety",
-    tags: ["Safety", "Rules", "Protocols", "PADI", "Murudeshwar"],
-    readTime: "7 min read",
+    tags: ["Scuba Diving Safety", "Murudeshwar", "Netrani Island", "Medical Screening", "DAN Guidelines", "Dive Rules"],
+    readTime: "9 min read",
     date: "01 Feb 2026",
     coverImage: "/images/deep-dive.png",
+    faq: [
+      {
+        question: "Is scuba diving in Murudeshwar safe for beginners?",
+        answer: "Scuba diving is an adventure activity with real risks and cannot be described as completely risk-free. For eligible beginners aged 10–59, risk is managed through medical screening, briefings, suitable equipment, supervision, conservative weather decisions, and calm participant cooperation."
+      },
+      {
+        question: "What medical screening is required before scuba diving?",
+        answer: "Every participant regardless of age must complete the applicable Diver Medical Participant Questionnaire before diving. A positive response to any screening item may require evaluation and signed written clearance from a qualified physician before entering the water."
+      },
+      {
+        question: "What should I do if I feel anxious or my ears hurt underwater?",
+        answer: "Stop descending immediately, breathe slowly without holding your breath, and use your pre-dive hand signals to alert your instructor. Gentle early equalisation relieves normal pressure, and if anxiety or ear discomfort persists, signal to ascend and end the dive calmly."
+      },
+      {
+        question: "Can I drink alcohol or take medication before scuba diving?",
+        answer: "No—never dive after drinking alcohol or while hungover, as it impairs judgment and increases dehydration. Disclose any prescription or over-the-counter medications beforehand and seek a doctor's advice; some decongestants can wear off mid-dive and contribute to reverse-block problems."
+      },
+      {
+        question: "What happens if sea or weather conditions are unsuitable?",
+        answer: "Offshore trips near Netrani Island depend on daily Arabian Sea wind and swell, so dives may be delayed, changed, or cancelled when conditions are unsuitable. Review our published Terms & Conditions page and confirm active weather policies directly with the operator before booking."
+      },
+      {
+        question: "How long should I wait before flying after scuba diving?",
+        answer: "Divers Alert Network (DAN) guidelines suggest waiting at least 12 hours after a single no-decompression dive and at least 18 hours after multiple dives in one day or multiple days of diving. These are minimum recommendations rather than guarantees, and longer intervals increase your safety margin."
+      }
+    ],
     content: `
-# Scuba Diving Safety in Murudeshwar: Rules & Tips (2026)
+Scuba diving off Murudeshwar allows visitors to explore reef environments around Netrani Island, yet like any underwater sport it remains an **adventure activity with real risks**. Good safety practice never assumes diving is risk-free; it relies on medical screening, structured briefings, suitable gear, active supervision, participant awareness, and sound sea-condition decisions.
 
-Welcome to our comprehensive guide on **Scuba Diving Safety in Murudeshwar: Rules & Tips (2026)**.
+Review these core protocols before booking via [our Netrani scuba diving packages](/netrani-scuba-diving) or reading our [complete guide to Murudeshwar scuba diving](/blog/murudeshwar-scuba-diving-complete-guide-netrani-island).
 
-If you are planning a scuba diving trip to **Netrani Island, Murudeshwar**, this article provides essential insights into this topic.
+## Is Scuba Diving in Murudeshwar Safe?
 
-## Key Information
+A realistic safety answer distinguishes **managing risk** from eliminating risk entirely. When guests breathe compressed gas underwater on offshore boats, safety depends on both operator judgment and your own honesty and preparation.
 
-* **Direct Operator Support:** Call [+91 78299 75777](tel:+917829975777) for instant confirmation.
-* **Timing:** Morning reporting from 8 AM daily.
-* **Season:** October to May. Closed during monsoon.
+Ask any provider practical questions before booking: how briefings cover regulator breathing and signals, how supervision works in open water, how gear fit is verified, and when rough weather postpones trips. Reach our team at **+91 74063 29777** or via [our contact page](/contact) before travelling if you have eligibility questions.
 
----
+## Age Eligibility and Medical Screening
 
-## Our Multi-Layered Safety Standards
+Clear eligibility boundaries protect guests before boarding. Under our confirmed operator policy:
 
-At Netrani Scuba Dive, safety is the foundation of every dive we conduct. We operate under stringent international PADI safety standards:
+* **Minimum age:** **10 years** (children 9 and under cannot dive).
+* **Maximum eligible age:** **59 years**.
+* **Guests aged 60 or above:** **Not permitted to scuba dive with this operator, even if medically fit.**
 
-### 1. Mandatory Pre-Dive Briefing
-Before entering the water, every participant receives a 15-minute practical orientation covering:
-* Breathing through the demand-valve regulator.
-* Equalizing ear canal pressure using the Valsalva technique.
-* Universal underwater hand communication signals.
-* Water entry and exit procedures.
+Alongside the confirmed **10–59 years** policy, every participant regardless of age must complete the applicable **Diver Medical Participant Questionnaire**, which checks cardiovascular, respiratory, neurological, ear/sinus, surgical, and pregnancy-related factors. A positive response to any screening item may require individual evaluation and signed written clearance from a qualified physician before diving. The appropriate next step depends on the response and medical assessment; instructors cannot diagnose conditions or replace a doctor's clearance. See our [scuba diving age limit and medical guide](/blog/scuba-diving-age-limit) for full minor consent and screening details.
 
-### 2. 1:1 Instructor-to-Guest Ratio for Beginners
-* Non-swimmers and first-time try divers are accompanied by a dedicated certified divemaster who physically holds the participant's harness and controls depth, buoyancy, and navigation at all times.
+## Pre-Dive Briefing, Supervision and Diver Responsibilities
 
-### 3. Medical Screening & Self-Declaration
-* Every diver completes a standard medical history questionnaire. Individuals with active asthma, recent major surgeries, cardiovascular disorders, or pregnant women are not permitted to dive for their personal safety.
+Underwater safety is a two-way partnership between the supervising dive professional and each diver:
 
-### 4. On-Board Emergency Oxygen & First Aid
-* All dive vessels are equipped with medical-grade pure oxygen resuscitation units, comprehensive trauma first aid kits, and emergency communication gear.
+* **Follow the pre-dive briefing:** Pay close attention to equipment orientation, entry/exit steps, mask clearing, and regulator breathing instructions.
+* **Use basic hand signals:** Confirm you recognise signals for **OK**, **Problem / Discomfort**, **Slow down**, and **Go up (surface)** before entering the water.
+* **Breathe continuously—never hold your breath:** Breathe slowly and steadily at all times; holding your breath on compressed air while ascending risks lung overexpansion injury.
+* **Equalise gently and early:** Equalise gently and frequently during descent, before discomfort builds. Never force equalisation; stop descending if you cannot clear your ears.
+* **Signal early:** Communicate anxiety, ear pain, or mask issues immediately rather than pushing through silently.
+* **Stop if uncomfortable:** You should never continue a dive if you feel uncomfortable or unable to follow instructions.
 
-### 5. Coast Guard & Port Weather Clearances
-* We maintain daily contact with the Indian Coast Guard and port meteorology authorities. If wind speeds or sea swells exceed safe thresholds, trips are immediately rescheduled or refunded 100%.
+For beginner and buoyancy orientation details, read our [first-time scuba diving guide](/blog/murudeshwar-scuba-diving-first-timer-guide) and [non-swimmer scuba diving guide](/blog/can-non-swimmers-do-scuba-diving-in-murudeshwar).
 
----
+## Equipment Checks and Their Safety Functions
 
-## Key Safety Rules for Divers
+Knowing what each scuba item does helps beginners verify comfort before entering the water:
 
-* **Never Hold Your Breath:** Continuous, slow, rhythmic breathing is the golden rule of scuba diving.
-* **Equalize Early and Often:** Gently pop your ears every 1-2 feet of descent before you feel any pressure discomfort.
-* **Do Not Touch Marine Life:** Keep your hands off coral reefs, moray eels, and sea turtles to protect both yourself and the fragile underwater habitat.
+* **Regulator:** Supplies breathing gas from the cylinder at ambient pressure matching your depth.
+* **Buoyancy Control Device (BCD):** Manages surface flotation and underwater buoyancy.
+* **Submersible Pressure Gauge (SPG):** Monitors remaining cylinder air pressure throughout the dive.
+* **Mask and fins:** Require a proper seal and comfortable fit checked before water entry.
+* **Backup air source:** Secondary breathing hardware designed to provide an alternate air option during a dive.
+
+Complete a pre-dive equipment check to confirm the air valve is open, gauges read normally, and straps fit securely before entering the water.
+
+## Alcohol, Medication and Hydration
+
+What you consume before diving affects underwater fitness. Following **Divers Alert Network (DAN)** safety guidance:
+
+* **No alcohol or hangovers:** Do not dive after drinking alcohol or while hungover; alcohol impairs judgment, slows reactions, and increases dehydration.
+* **Disclose medications and seek medical advice:** Prescription and over-the-counter drugs can behave differently under pressure. Some decongestants can wear off underwater and contribute to painful **reverse-block** issues during ascent. Disclose medications upfront and consult a physician rather than self-medicating.
+* **Normal hydration:** Drink water normally around coastal boat trips to avoid heat fatigue, though hydration alone does not prevent decompression sickness.
+
+## Sea Conditions and Weather Decisions
+
+Netrani Island lies offshore in the Arabian Sea, where wind, swells, and currents shift seasonally and daily. Boats may be delayed, changed, or cancelled whenever sea conditions are unsuitable for safe boarding or supervision.
+
+Build flexible travel buffers around our [Murudeshwar scuba diving timings guide](/blog/scuba-diving-timings), and review published weather-cancellation terms on our [Terms & Conditions](/terms) page before booking.
+
+## Emergency Preparedness
+
+General emergency awareness starts with paying attention to deck crew during boat boarding, ladder exits, and surface briefings, plus communicating discomfort underwater right away. When comparing providers, ask directly about emergency response and shore-return procedures rather than assuming setups—call **+91 74063 29777** or message via [our contact page](/contact) with questions beforehand.
+
+## Flying After Diving
+
+Residual nitrogen absorbed underwater can expand during aircraft cabin pressurisation if you fly too soon. Following **[Divers Alert Network (DAN) Flying After Diving guidelines](https://world.dan.org/health-medicine/health-resources/diseases-conditions/flying-after-diving/)**:
+
+* Wait at least **12 hours** after a single no-decompression dive.
+* Wait at least **18 hours** after multiple dives in one day or multiple days of diving.
+
+These are **minimum general recommendations, not risk-free guarantees**; longer surface intervals add a greater safety margin.
+
+## Marine-Life Protection
+
+Safe reef conduct protects both divers and marine habitats:
+
+* **Never touch coral or marine animals:** Living corals break easily, and reef organisms can sting or bite defensively.
+* **Keep a respectful distance:** Observe wildlife calmly without crowding.
+* **Never chase, feed, or disturb animals:** Keep marine behaviour natural.
+* **Control buoyancy and fins:** Avoid kicking silt or brushing rocky reef ledges.
+
+## Frequently Asked Questions
+
+### Is scuba diving in Murudeshwar safe for beginners?
+Scuba diving is an adventure activity with real risks and cannot be described as completely risk-free. For eligible beginners aged 10–59, risk is managed through medical screening, briefings, suitable equipment, supervision, conservative weather decisions, and calm participant cooperation.
+
+### What medical screening is required before scuba diving?
+Every participant regardless of age must complete the applicable Diver Medical Participant Questionnaire before diving. A positive response to any screening item may require evaluation and signed written clearance from a qualified physician before entering the water.
+
+### What should I do if I feel anxious or my ears hurt underwater?
+Stop descending immediately, breathe slowly without holding your breath, and use your pre-dive hand signals to alert your instructor. Gentle early equalisation relieves normal pressure, and if anxiety or ear discomfort persists, signal to ascend and end the dive calmly.
+
+### Can I drink alcohol or take medication before scuba diving?
+No—never dive after drinking alcohol or while hungover, as it impairs judgment and increases dehydration. Disclose any prescription or over-the-counter medications beforehand and seek a doctor's advice; some decongestants can wear off mid-dive and contribute to reverse-block problems.
+
+### What happens if sea or weather conditions are unsuitable?
+Offshore trips near Netrani Island depend on daily Arabian Sea wind and swell, so dives may be delayed, changed, or cancelled when conditions are unsuitable. Review our published Terms & Conditions page and confirm active weather policies directly with the operator before booking.
+
+### How long should I wait before flying after scuba diving?
+Divers Alert Network (DAN) guidelines suggest waiting at least 12 hours after a single no-decompression dive and at least 18 hours after multiple dives in one day or multiple days of diving. These are minimum recommendations rather than guarantees, and longer intervals increase your safety margin.
     `
   },
   {

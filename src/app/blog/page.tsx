@@ -98,6 +98,7 @@ export default function BlogListing() {
     "how-to-reach-murudeshwar",
     "murudeshwar-scuba-diving-price-cost",
     "scuba-diving-age-limit",
+    "murudeshwar-scuba-diving-safety",
   ];
 
   const priorityGuides = posts.filter((p) => featuredSlugs.includes(p.slug));
