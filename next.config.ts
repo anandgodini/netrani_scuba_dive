@@ -231,6 +231,11 @@ const nextConfig: NextConfig = {
         destination: "/blog/murudeshwar-scuba-diving-price-cost",
         permanent: true,
       },
+      {
+        source: "/blog/murudeshwar-scuba-diving-photos-videos",
+        destination: "/blog/netrani-island-scuba-diving-photos-and-videos",
+        permanent: true,
+      },
     ];
   },
 };

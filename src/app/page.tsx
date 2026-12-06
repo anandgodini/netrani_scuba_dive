@@ -112,8 +112,8 @@ export default function Home() {
     {
       q: "How can I connect with your direct Murudeshwar dive coordinators?",
       a: "You can reach our Netrani Scuba Dive booking desk directly at +91 74063 29777 or message us on WhatsApp (+91 74063 29777). Our coordinators are local divers who provide immediate slot confirmations, boat reporting locations, and live sea condition reports.",
-      link: "/blog/murudeshwar-scuba-diving-photos-videos",
-      linkText: "View Live Photos & Videos ->",
+      link: "/contact",
+      linkText: "Contact Dive Coordinators ->",
     },
     {
       q: "What is the best way to travel to Murudeshwar from Bangalore or Mangalore?",
@@ -154,7 +154,7 @@ export default function Home() {
     {
       q: "Are underwater photos and videos included in the package price?",
       a: "Yes. High-definition underwater photos and action video clips captured by your instructor are included free of charge with both the ₹3,500 Netrani Deep Dive and ₹4,500 VIP Extended Experience. Media files are transferred directly to your mobile phone or shared via private cloud link on the same day.",
-      link: "/blog/murudeshwar-scuba-diving-photos-videos",
+      link: "/blog/netrani-island-scuba-diving-photos-and-videos",
       linkText: "Learn About Underwater Media ->",
     },
     {

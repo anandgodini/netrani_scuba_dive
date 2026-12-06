@@ -287,7 +287,7 @@ To make the most of your day, keep these simple recommendations in mind:
 * Learn about our comprehensive [Netrani Scuba Diving Packages](/netrani-scuba-diving).
 * Read our guide to [Introductory Scuba Diving for Beginners](/intro-scuba-diving).
 * Check out our daily [Scuba Diving Timings & Schedules](/blog/scuba-diving-timings).
-* View real underwater images on our [Photos and Videos Page](/blog/murudeshwar-scuba-diving-photos-videos).
+* View real underwater images on our [Netrani Scuba Diving Photos and Videos Guide](/blog/netrani-island-scuba-diving-photos-and-videos).
 * Connect directly through our [Contact Page](/contact) to check slot availability.
 
 ## Frequently Asked Questions
@@ -890,7 +890,7 @@ Explore these pages to learn more:
 - [Netrani Scuba Dive Homepage](/)
 - [Netrani Island Scuba Diving](/netrani-scuba-diving)
 - [Introductory Scuba Diving](/intro-scuba-diving)
-- [Scuba Diving Photos and Videos](/blog/murudeshwar-scuba-diving-photos-videos)
+- [Scuba Diving Photos and Videos](/blog/netrani-island-scuba-diving-photos-and-videos)
 - [Contact and Booking Enquiries](/contact)
 
 For the latest package prices, availability and inclusions, contact the team directly before making your travel arrangements.
@@ -1441,7 +1441,7 @@ Some useful pages to explore include:
 - [Netrani Island Scuba Diving](/netrani-scuba-diving) – Learn more about the diving experience and package information.
 - [Introductory Scuba Diving](/intro-scuba-diving) – Explore information for eligible beginners.
 - [Bulk Scuba Booking](/bulk-scuba-booking) – Find information for group enquiries.
-- [Scuba Diving Photos and Videos](/blog/murudeshwar-scuba-diving-photos-videos) – Explore the underwater photography topic.
+- [Scuba Diving Photos and Videos](/blog/netrani-island-scuba-diving-photos-and-videos) – Explore the underwater photography topic.
 - [Contact Netrani Scuba Dive](/contact) – Enquire about dates and booking arrangements.
 
 Before booking, contact the team to confirm current prices, availability, package inclusions, eligibility requirements and sea conditions.
@@ -1811,7 +1811,7 @@ Explore these useful pages before making your decision:
 
 - [Netrani Island Scuba Diving Packages](/netrani-scuba-diving)
 - [Introductory Scuba Diving](/intro-scuba-diving)
-- [Scuba Diving Photos and Videos](/blog/murudeshwar-scuba-diving-photos-videos)
+- [Scuba Diving Photos and Videos](/blog/netrani-island-scuba-diving-photos-and-videos)
 - [Contact and Booking Enquiries](/contact)
 
 Confirm the current prices, availability, inclusions and safety requirements directly with the team before booking.
@@ -4895,7 +4895,7 @@ You can explore our [Netrani Island scuba diving packages](/netrani-scuba-diving
           },
           {
                 "question": "Are underwater videos available for Netrani scuba diving?",
-                "answer": "The Netrani Scuba Dive website states that complimentary HD underwater photographs and action video clips are included with its dive packages. You can check the gallery and package pages for the latest published media information."
+                "answer": "Complimentary HD underwater photographs and action video clips are included with Netrani scuba diving packages such as the Intro Try Dive, Full Netrani Dive and VIP Dive, whereas the ₹1,500 Non-Diver Boat Pass does not include underwater scuba media. Check the package pages and confirm sharing details with our team before booking."
           },
           {
                 "question": "What marine life can I see while scuba diving at Netrani Island?",
@@ -4910,148 +4910,72 @@ You can explore our [Netrani Island scuba diving packages](/netrani-scuba-diving
                 "answer": "First-time divers can enquire about an introductory dive. Participation depends on the activity requirements, medical screening, water comfort and the operator's assessment. Review the introductory package details before planning your trip."
           }
     ],
-    content: `# Netrani Island Scuba Diving Photos and Videos: Explore the Underwater World
+    content: `What does scuba diving at Netrani Island actually look like? From coral reef formations to divers exploring beneath the Arabian Sea off Murudeshwar, real photographs and action clips show what to expect before you book your trip.
 
-What does scuba diving at Netrani Island actually look like? From colourful reef formations to divers exploring the underwater landscape, photographs and videos offer a glimpse of the experience before you make the trip yourself.
-
-Netrani Island, off the coast of Murudeshwar in Karnataka, is a popular destination for exploring the Arabian Sea underwater. If you are searching for Netrani scuba diving photos and videos, you can explore real underwater captures in our [Netrani scuba diving photo gallery](/gallery).
-
-The gallery gives visitors a closer look at the reef environment, marine life and divers in action. In this guide, we explain what you may see underwater, where to find actual photographs and how to plan your own diving experience.
+This guide highlights what appears in Netrani Island underwater photos and videos, how scuba package media works, practical tips to look comfortable on camera safely, and what to confirm before diving.
 
 ## Discover the Underwater World of Netrani Island
 
-Netrani Island, also known as Pigeon Island, is located in the Arabian Sea near Murudeshwar. Its surrounding waters are known for rocky underwater formations, coral reef habitats and a variety of marine life.
+Netrani Island, also known as Pigeon Island, sits in the Arabian Sea off the coast of Murudeshwar in Karnataka. Its surrounding waters feature rocky underwater topography, coral reef habitats and a varied reef ecosystem.
 
-Unlike photographs taken from the beach, underwater scuba diving pictures show a different side of this coastal destination. They capture the underwater environment that visitors explore during a guided dive.
+Depending on natural sea conditions, underwater footage from Netrani typically captures:
 
-Depending on the conditions, divers may see:
+* **Coral reefs and rock formations:** Hard and soft coral structures, crevices and rocky ledges shaped by coastal currents.
+* **Reef fish and marine life:** Schools of small reef fish alongside species such as butterflyfish, triggerfish and parrotfish, though sightings of any specific animal are never guaranteed because marine life moves freely.
+* **Divers in action:** First-time and experienced participants descending, swimming calmly beside an instructor and observing the reef in scuba gear.
 
-* Coral formations and reef structures.
-* Schools of small reef fish.
-* Colourful fish moving around rocky areas.
-* Underwater rock formations and reef edges.
-* Other marine organisms living around the reef.
+Water clarity, sunlight, depth and camera framing vary naturally from one day to the next, so every dive produces a distinct set of memories.
 
-The appearance of the underwater landscape changes with natural conditions. Water clarity, sunlight, depth and the position of marine life can all affect what appears in a photograph or video.
+## Explore Netrani Island Scuba Diving Photos and Videos
 
-That is why actual photographs from different diving trips are useful for understanding the variety of scenes around Netrani Island.
+Instead of relying on generic stock imagery, you can browse authentic captures from Netrani trips in our [Netrani scuba diving photo gallery](/gallery).
 
-## What Can You See During a Netrani Scuba Diving Experience?
+Photographs show details such as coral textures, reef colouration and diver posture, while short action video clips convey movement through the water and the atmosphere around the dive site. Together, they help first-time visitors picture what guided scuba diving looks like beyond the beach and boat ride.
 
-One of the most interesting parts of exploring Netrani underwater is observing the reef environment at close range.
+## Underwater Media Inclusions by Package
 
-### Coral reefs and underwater formations
+Complimentary HD underwater photographs and action video clips are included with our scuba diving packages — including the Intro Try Dive, Full Netrani Dive and VIP Dive — so scuba participants can keep a visual record of their dive without adding a separate media fee.
 
-Coral reef areas create habitats for different marine organisms. Underwater photographs can show the shapes, textures and colours of these formations, along with the fish that move around them.
+However, boat-only passenger tickets such as the **₹1,500 Non-Diver Boat Pass** cover boat transport only and do not include underwater scuba photography or video capture.
 
-The reef may look different depending on the dive location, lighting and visibility on the day.
+Because camera output depends on underwater visibility, lighting and sea conditions, specific framing or footage cannot be guaranteed on every dive. Before booking, confirm with our Murudeshwar dive team which media inclusions apply to your chosen scuba package and how files are shared after the trip.
 
-### Reef fish and marine life
+## Beginner Tips for Natural Underwater Photos and Videos
 
-Netrani's waters support a variety of marine life. Divers may encounter reef fish such as butterflyfish, triggerfish and parrotfish, along with other marine organisms.
+You do not need modelling experience or prior photography training to look natural underwater. A few simple, safety-first habits make a noticeable difference:
 
-Larger animals may occasionally be reported in the wider area, but no particular species can be guaranteed during an individual dive. Marine life moves freely, and sightings depend on natural conditions.
+* **Check mask fit and comfort beforehand:** Adjust your mask strap and seal carefully during the surface briefing. A well-fitting, fog-free mask keeps water out and allows your eyes to show clearly on camera.
+* **Stay calm with a relaxed facial expression:** Let your lips seal gently around the regulator mouthpiece rather than clenching your jaw tightly. A calm expression looks far better in stills and video.
+* **Continue breathing normally — never hold your breath:** Never pause or hold your breath to pose for a photo or avoid bubbles. Continuous, slow breathing is essential for scuba safety, and gentle streams of bubbles look natural in underwater video.
+* **Hold a steady, streamlined posture:** Keep your arms relaxed near your chest or harness rather than waving or grabbing equipment, and avoid sudden kicking near the seabed.
+* **Look naturally toward the reef without touching wildlife:** Candid angles looking toward coral formations or passing fish often look stronger than staring straight at the lens. Never touch coral, chase fish or disturb marine life for a photograph.
 
-### Divers exploring underwater
-
-Photographs of divers provide a useful idea of what the experience looks like. You can see how a diver uses scuba equipment, explores the reef and follows an instructor underwater.
-
-For someone considering a first dive, these pictures can make the activity easier to understand before arriving in Murudeshwar.
-
-## Explore Netrani Island Scuba Diving Photos
-
-Our gallery brings together underwater photographs from Netrani Island diving trips. Instead of relying only on generic stock images, visitors can browse the photographs published on the Netrani Scuba Dive website.
-
-The gallery includes visual categories such as:
-
-* **Divers in action:** Photographs of divers exploring the underwater environment.
-* **Coral reefs:** Views of reef formations and underwater landscapes.
-* **Marine life:** Images representing the aquatic environment around Netrani.
-* **First-time diving moments:** Photographs showing participants during their underwater experience.
-
-If you want to see what the dive environment looks like before booking, take a moment to [explore our scuba diving photos and videos](/gallery).
-
-Browse the photographs to get a visual impression of the destination, the underwater surroundings and the diving experience offered by the operator.
-
-## Watch Underwater Scuba Diving Videos
-
-Photographs capture individual moments, while videos can show movement and the atmosphere of an underwater dive.
-
-Murudeshwar scuba diving videos may show divers moving through the water, exploring reef areas and observing fish. They can also help first-time visitors understand how an underwater experience looks beyond a single photograph.
-
-The Netrani Scuba Dive website states that **HD underwater photographs and action video clips are included with its dive packages**. The media is intended to help participants keep a visual memory of their experience.
-
-The actual footage will naturally differ from one dive to another. Underwater visibility, lighting, marine life movement and the position of the camera all influence the final result.
-
-For the latest available photographs and gallery content, visit the [Netrani underwater gallery](/gallery).
-
-## What Makes the Netrani Island Underwater Experience Special?
-
-Netrani offers a different experience from ordinary beach sightseeing. The main attraction is the opportunity to explore the marine environment beneath the Arabian Sea.
-
-A few features make the destination interesting for underwater photography and diving.
-
-### A reef environment to explore
-The underwater landscape includes reef formations and rocky structures that create an interesting setting for photographs. These features also provide habitats for marine organisms.
-
-### A different view of coastal Karnataka
-Most visitors experience Murudeshwar from the shore, beach or temple area. A boat trip to Netrani provides an opportunity to explore the coastal region from the sea and experience its underwater environment.
-
-### Memories from your own dive
-Looking at photographs online is one way to understand the experience. Taking part in a guided dive gives you the opportunity to see the underwater environment yourself.
-
-Your photographs and video clips can help you remember the activity after returning to shore.
-
-## Where to Find Real Netrani Scuba Diving Photos and Videos
-
-The best place to start is the official Netrani Scuba Dive Gallery.
-
-The [Netrani scuba diving photo gallery](/gallery) features photographs of reef formations, divers, marine life and underwater exploration around Netrani Island.
-
-Use the gallery to:
-
-* Explore photographs from the underwater environment.
-* See how divers look while exploring the reef.
-* Get a visual impression of the diving surroundings.
-* Understand the kind of moments underwater photography can capture.
-* Decide whether you would like to experience scuba diving yourself.
-
-The gallery is especially useful if you are researching the destination before making a booking. It helps you see actual images published by the business rather than depending entirely on general travel photographs.
-
-## Planning Your Own Scuba Diving Experience
-
-After exploring Netrani underwater photos and videos, you may want to experience the destination yourself.
-
-Scuba diving trips to Netrani Island are organised from the Murudeshwar area. Your trip generally involves reporting to the operator, receiving the necessary instructions, travelling by boat and participating in the booked underwater activity.
-
-### Choosing a suitable dive package
-
-If you are planning your first underwater experience, consider an introductory option. The [beginner-friendly scuba diving experience](/intro-scuba-diving) is designed for people who want to try scuba diving without committing to a longer dive.
-
-Visitors looking for more underwater time can review the available [Netrani Island scuba diving packages](/netrani-scuba-diving).
-
-Read the package details carefully and confirm the current inclusions, activity requirements and availability before booking.
-
-### What should you know before diving?
-
-Before your trip:
-
-* Confirm the reporting instructions and schedule with the operator.
-* Share relevant medical information honestly during screening.
-* Follow the instructor's briefing and underwater instructions.
-* Avoid touching coral or disturbing marine life.
-* Do not chase fish or other animals for photographs.
-* Understand that visibility and wildlife sightings can vary.
-
-Responsible underwater behaviour helps protect the marine environment and allows you to enjoy the experience without disturbing the reef.
+For full safety rules on breathing, medical screening and reef conduct, read our [Murudeshwar scuba diving safety guide](/blog/murudeshwar-scuba-diving-safety).
 
 ## Plan Your Netrani Scuba Experience
 
-Exploring Netrani scuba diving photos and videos is a great way to understand what awaits beneath the Arabian Sea near Murudeshwar. From reef formations and underwater landscapes to divers exploring marine habitats, photographs and videos provide a glimpse of this coastal adventure.
+Scuba diving trips depart from the Murudeshwar area and run subject to daily sea and weather conditions. Before confirming your slot:
 
-For actual photographs from Netrani Scuba Dive trips, visit our [Netrani scuba diving photo gallery](/gallery). Browse the underwater images, explore the experience and, if you would like to see the reef for yourself, review the available [Netrani Island scuba diving packages](/netrani-scuba-diving) or [contact our booking team](/contact).
+* Compare the [beginner-friendly introductory dive](/intro-scuba-diving) with the full [Netrani Island scuba diving packages](/netrani-scuba-diving).
+* Confirm your package's media-sharing method, delivery expectations and reporting schedule with our team before booking.
+* Browse real underwater scenes in the [Netrani scuba diving gallery](/gallery) or [contact our booking team](/contact) with questions.
 
-Your own underwater experience can become a collection of memories worth revisiting long after the trip.`
+## Frequently Asked Questions
+
+### Where can I see Netrani Island scuba diving photos?
+You can view underwater photographs of Netrani Island on the official Netrani Scuba Dive Gallery page at /gallery. The gallery includes images of divers, coral reef formations and the underwater environment.
+
+### Are underwater videos available for Netrani scuba diving?
+Complimentary HD underwater photographs and action video clips are included with Netrani scuba diving packages such as the Intro Try Dive, Full Netrani Dive and VIP Dive, whereas the ₹1,500 Non-Diver Boat Pass does not include underwater scuba media. Check the package pages and confirm sharing details with our team before booking.
+
+### What marine life can I see while scuba diving at Netrani Island?
+Depending on the dive site and conditions, divers may encounter reef fish, coral formations and other marine organisms. Sightings of particular species are not guaranteed because marine life moves naturally.
+
+### Are Netrani underwater photos the same on every trip?
+No. Photographs can look different depending on underwater visibility, lighting, depth, camera position and the marine life present during the dive. Every trip can offer a different visual experience.
+
+### Can beginners take part in scuba diving at Netrani Island?
+First-time divers can enquire about an introductory dive. Participation depends on the activity requirements, medical screening, water comfort and the operator's assessment. Review the introductory package details before planning your trip.`
   },
   {
     slug: "can-non-swimmers-do-scuba-diving-in-murudeshwar",
@@ -6485,7 +6409,7 @@ Observing natural reef life is a highlight of **Netrani scuba diving** (see our 
 ![Tropical coral reef fish at Netrani Island|Reef fish and coral formations observed around Netrani Island.](/images/blog/netrani-coral-reef-fish.jpg)
 
 ### Underwater Photography Tips
-If your selected package includes photography or action video, a few simple habits improve results without compromising safety (read more in our [scuba diving photos and videos guide](/blog/murudeshwar-scuba-diving-photos-videos)):
+If your selected package includes photography or action video, a few simple habits improve results without compromising safety (read more in our [scuba diving photos and videos guide](/blog/netrani-island-scuba-diving-photos-and-videos)):
 * **Keep movements slow and steady:** Avoid sudden fin kicks that stir up sand or startle fish.
 * **Use natural light and scale:** Framing a diver beside rock formations often shows the underwater landscape better than extreme close-ups.
 * **Wait patiently:** Never chase fish or touch corals for a photograph; let marine life swim naturally into view.
@@ -8079,56 +8003,6 @@ Here is what you must look for when choosing a genuine, direct dive operator:
 * **Direct Booking:** You communicate directly with the operational dive desk (+91 78299 75777), eliminating broker markups.
 * **100% 1-on-1 Guidance:** Every beginner has a dedicated instructor holding them underwater throughout the dive.
 * **Complimentary HD Photo & Video Pack:** Captured with professional action cameras and transferred directly to your mobile device upon returning to shore.
-    `
-  },
-  {
-    slug: "murudeshwar-scuba-diving-photos-videos",
-    title: "Murudeshwar Scuba Photos & Videos: Complete Guide (2026)",
-    description: "Complete guide on murudeshwar scuba photos & videos: complete guide (2026). Learn prices, timings, and rules for Murudeshwar scuba.",
-    category: "Media",
-    tags: ["Media", "Photos", "Videos", "GoPro", "Underwater"],
-    readTime: "6 min read",
-    date: "01 Feb 2026",
-    coverImage: "/images/gallery/aquaride-4.jpg",
-    content: `
-# Murudeshwar Scuba Photos & Videos: Complete Guide (2026)
-
-Welcome to our comprehensive guide on **Murudeshwar Scuba Photos & Videos: Complete Guide (2026)**.
-
-If you are planning a scuba diving trip to **Netrani Island, Murudeshwar**, this article provides essential insights into this topic.
-
-## Key Information
-
-* **Direct Operator Support:** Call [+91 78299 75777](tel:+917829975777) for instant confirmation.
-* **Timing:** Morning reporting from 8 AM daily.
-* **Season:** October to May. Closed during monsoon.
-
----
-
-## Free HD Underwater Media: What is Included?
-
-When you dive with Netrani Scuba Dive, you do NOT have to pay extra for your memories. All packages include a complimentary underwater media pack:
-
-* **Underwater High-Definition Video Clips:** Recorded in 1080p / 4K capturing your descent, swimming alongside coral reefs, and interacting with marine life.
-* **Underwater Action Stills & Portraits:** Crisp photos of you floating weightlessly underwater in your full scuba gear.
-* **Surface & Boat Shots:** Candid pictures of you and your companions on the boat ride toward Netrani Island.
-
----
-
-## Tips for Looking Great in Underwater Scuba Photos
-
-* **1. Keep Your Mask Clear:** Breathe through your nose gently before the photo to ensure zero condensation inside your mask so your eyes show clearly.
-* **2. Relax Your Facial Muscles:** Keep your lips comfortably sealed around the regulator mouthpiece without clenching too hard. Smile with your eyes!
-* **3. Avoid Holding Your Breath:** Continue breathing normally. Let small streams of bubbles float past naturally—they look fantastic in action shots!
-* **4. Streamline Your Body:** Keep your arms relaxed near your chest or harness, and keep your legs slightly bent. This creates a natural, effortless posture in the frame.
-* **5. Look at the Coral and Fish:** Some of the most stunning photos are candid shots of you admiring a clownfish, sea turtle, or table coral rather than staring directly at the lens.
-
----
-
-## How Media Files Are Delivered to Your Phone
-
-* **Instant On-Shore Transfer:** Once the boat docks at Murudeshwar beach around 2:45 PM – 3:00 PM, visit the media desk.
-* **Direct Transfer / Google Drive Link:** Bring your smartphone or memory card for direct high-speed card reader transfer, or receive a private high-speed cloud link via WhatsApp within a few hours.
     `
   },
   {
