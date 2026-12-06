@@ -7445,71 +7445,130 @@ Following Divers Alert Network (DAN) minimum guidelines, wait at least 12 hours 
   },
   {
     slug: "scuba-diving-age-limit",
-    title: "Scuba Diving Age Limit in India & Murudeshwar: Minimum Age Rules",
-    metaTitle: "Scuba Diving Age Limit in Murudeshwar: Rules & Guide",
-    description: "Find out the minimum and maximum age limit, medical rules, and weight criteria for diving in Murudeshwar.",
+    title: "Scuba Diving Age Limit in Murudeshwar",
+    metaTitle: "Scuba Diving Age Limit in Murudeshwar (10–59 Years)",
+    subtitle: "Planning a scuba dive at Netrani Island? Check the confirmed 10–59 years operator age policy, why guests aged 60+ cannot dive, parental consent for minors, and mandatory medical screening for every participant.",
+    description: "Learn the confirmed 10–59 years scuba diving age limit in Murudeshwar, why guests aged 60+ cannot dive, parental consent for minors, and medical screening rules.",
     category: "Eligibility",
-    tags: ["Eligibility", "Safety", "Medical", "Rules", "Murudeshwar"],
-    readTime: "7 min read",
+    tags: ["Scuba Diving Age Limit", "Minimum Age", "Medical Screening", "Parental Consent", "Murudeshwar", "Netrani Island"],
+    readTime: "8 min read",
     date: "15 Jan 2026",
     coverImage: "/images/deep-dive.png",
+    faq: [
+      {
+        question: "What is the minimum age for scuba diving in Murudeshwar?",
+        answer: "The minimum age to scuba dive with this operator is 10 years. Meeting the minimum age does not guarantee participation on its own—minors also require written parental or guardian consent, pre-dive medical screening clearance, calm water comfort, and operator approval."
+      },
+      {
+        question: "Can someone aged exactly 59 participate in scuba diving?",
+        answer: "Yes. Under the confirmed 10–59 years operator eligibility range, participants aged 59 remain eligible to apply for scuba diving, subject to completing the pre-dive medical fitness screening, physician clearance if required, suitable equipment fit, and final operator approval."
+      },
+      {
+        question: "Can someone aged 60 or above do scuba diving here?",
+        answer: "No. Under this operator's confirmed age policy, anyone aged 60 or above is not permitted to scuba dive, even if medically fit. Guests aged 60 or above should contact the operator directly to check non-diving boat passenger eligibility and availability (Non-Diver Boat Pass options, when applicable, start at ₹1,500)."
+      },
+      {
+        question: "Is parental consent required for children and teenagers?",
+        answer: "Yes. Because participants aged 10 to 17 are minors, a parent or legal guardian must provide written consent by signing the liability release and medical screening paperwork before the minor enters the water. Families should confirm with the operator whether an accompanying adult needs to travel aboard the same boat."
+      },
+      {
+        question: "Does medical screening apply to all ages or only older adults?",
+        answer: "Medical screening applies to every participant regardless of age, from 10-year-old beginners to 59-year-old adults. Every diver (or a parent/guardian on behalf of a minor) must complete the Diver Medical Participant Questionnaire, and any 'Yes' answer requires signed written approval from a qualified physician before diving."
+      },
+      {
+        question: "Can non-swimmers participate if they meet the 10–59 age limit?",
+        answer: "Non-swimmer eligibility depends on the specific guided introductory programme, personal water comfort, medical screening, and instructor assessment on the day. Non-swimmers should disclose their comfort level before booking rather than assuming automatic clearance."
+      }
+    ],
     content: `
-# Scuba Diving Age Limit & Medical Rules
+Before booking a scuba diving trip from Murudeshwar to Netrani Island, every group or family should verify age eligibility and health screening criteria first. Under our confirmed local operator policy, **participants must be between 10 and 59 years old** to scuba dive.
 
-Safety is our number one priority. Before booking, please review the age limits and health requirements for scuba diving at Netrani Island.
+While general international recreational diving agencies define broad global baselines, individual dive operators set strict local eligibility limits based on offshore boat access, sea conditions, and crew safety protocols. Below is a clear breakdown of who can dive, who requires extra documentation, and what alternatives exist for family members outside the 10–59 age range.
 
-## Age Limit Rules
+## Minimum and Maximum Age Limits: 10–59 Years
 
-* **Minimum Age: 10 Years**
-  * Children aged 10 and above are permitted to participate in the Intro Try Dive and PADI certification courses.
-  * Children under 10 are welcome on the boat as passengers and can do surface snorkeling if comfortable.
-* **Maximum Age: 60 Years**
-  * Healthy adults up to 60 can dive.
-  * Anyone above 50 must fill out a self-declaration health form, and those with pre-existing conditions need a doctor's clearance.
+Our confirmed scuba diving age limits for Murudeshwar and Netrani Island trips are:
 
----
+* **Minimum age:** **10 years** (children aged 9 and below cannot participate in scuba diving).
+* **Maximum eligible age:** **59 years** (guests aged 10 through 59 are within the eligible age window).
+* **Age 60 and above:** **Not permitted to scuba dive** under operator policy.
 
-## Medical Health Restrictions
+Meeting the 10–59 age window is a baseline prerequisite, not an automatic ticket into the water. Final participation always depends on pre-dive medical screening, proper equipment fit, participant comfort during briefing, ocean conditions, and the assigned instructor's assessment.
 
-You **cannot** participate in scuba diving if you have any of the following conditions:
+## Why Guests Aged 60 and Above Are Not Permitted
 
-* **Asthma or Respiratory Issues:** Active asthma requiring inhalers is a strict restriction.
-* **Heart Disease:** High blood pressure (uncontrolled) or heart ailments.
-* **Pregnancy:** Pregnant women are not permitted to dive for safety reasons.
-* **Recent Surgeries:** Must be fully recovered (at least 6 months post-op).
-* **Epilepsy or Seizures:** Any history of fits or fainting spells.
+Under this operator's confirmed rules, **anyone aged 60 or above is not accepted for scuba diving, even if medically fit** or accustomed to active exercise at home.
 
-If you have any doubts, call us at [+91 78299 75777](tel:+917829975777) to discuss with our PADI instructor.
+Murudeshwar diving takes place offshore near Netrani Island rather than in a calm swimming pool. Every diver boards and re-boards a boat over open coastal swells, wears heavy scuba cylinders, and adapts to pressure equalisation underwater. To maintain consistent operational risk limits across all daily boat rotations, the operator enforces a strict cutoff at 59 years with no exceptions for tank diving at 60 or older.
 
----
+If a companion aged 60 or above is travelling with your group, do not book a diving slot for them—contact the operator directly to check non-diving boat passenger eligibility, boat conditions, and seat availability (Non-Diver Boat Pass is ₹1,500 when applicable).
 
-## Guidelines for Young Divers (Ages 10 to 17)
+## Eligibility for Children and Young Divers (Ages 10–17)
 
-Children between 10 and 17 years can experience the underwater world under dedicated instructor supervision:
+Young participants aged **10 to 17 years** can experience supervised recreational scuba diving at Netrani Island, provided they are genuinely comfortable in open water and eager to participate without pressure from adults.
 
-* **Parental Consent:** A parent or legal guardian must accompany the minor on the boat and sign the standard PADI participant liability waiver.
-* **Sized Gear:** We provide junior-sized wetsuits, child-friendly masks with silicone skirts, and lightweight air cylinders to ensure comfort.
-* **Gentle Depths:** Junior divers are kept at shallow, coral-dense depths (3 to 6 metres) where ambient light is brightest and equalizing is effortless.
+For younger guests:
 
----
+* **Children under 10:** Cannot participate in scuba diving with compressed air cylinders under this policy. Parents should contact the operator directly to check non-diving boat passenger eligibility and availability before planning to bring younger children aboard.
+* **Ages 10 to 17:** Eligible for introductory guided scuba sessions when calm, attentive during briefing, properly fitted with available masks, fins, and buoyancy gear, and medically cleared.
 
-## Senior Divers & Active Adults (Ages 50 to 60)
+Young participants should understand basic hand signals, breathe steadily through a regulator without panic, and follow instructor instructions closely at all times. If a child feels anxious during the briefing or surface entry, an ethical instructor will pause or cancel the underwater attempt rather than forcing a dive.
 
-Age is never a barrier to adventure if you are physically active and medically healthy. Many of our most enthusiastic divers are seniors exploring the underwater realm for the first time:
+## Parental or Guardian Consent for Minors
 
-* **Cardiovascular Fitness:** You should be able to climb the boat boarding ladder comfortably and withstand mild physical exertion.
-* **Blood Pressure:** Mild, medication-controlled blood pressure is acceptable with your physician's approval.
-* **Ear Canal Health:** History of recent eardrum perforations or ear surgeries must be cleared by an ENT specialist.
+Because guests under 18 are legally minors, **written parental or guardian consent is mandatory** before any participant aged 10 to 17 can dive.
 
----
+A parent or legal guardian must review and sign both the standard **Liability Release / Assumption of Risk** paperwork and the **medical screening questionnaire** on the minor's behalf. If you are travelling as an extended family group, school batch, or friend group with teenagers whose parents are not travelling, confirm acceptable guardian authorisation documents with the team through our [contact page](/contact) before paying a booking deposit. Also ask at booking time whether a parent or legal guardian is expected to accompany younger minors on the boat.
 
-## Non-Diving Companions & Family Pass
+## Medical Fitness Screening Applies to Every Participant
 
-If some members of your group or family do not wish to dive, they do not need to stay behind on the beach! We offer **Non-Diver Boat Passes (₹1,500 per person)** which include:
+A common misconception is that only older adults need health checks before scuba diving. Under international recreational diving standards (World Recreational Scuba Training Council / PADI Diver Medical guidelines), **every participant—regardless of whether they are 10, 25, or 59 years old—must complete pre-dive medical screening**.
 
-* Round-trip scenic boat cruise to Netrani Island and back.
-* Life jackets and surface snorkeling gear to float on the calm surface of the reef.
-* Refreshments and the chance to witness the marine beauty of Netrani alongside their family members.
+Scuba diving exposes your lungs, ears, sinuses, and cardiovascular system to ambient pressure changes underwater. Before participating, every diver (or a parent/guardian for minors) completes the standard **Diver Medical Participant Questionnaire**.
+
+The questionnaire screens for pre-existing medical history involving breathing or lungs, heart or blood pressure conditions, neurological or seizure history, recent surgeries, ear or sinus issues, pregnancy, and ongoing prescription medications. Rather than applying informal blanket guesses, eligibility for any flagged condition is evaluated strictly through the medical questionnaire and, where indicated, an independent doctor's written review.
+
+## When Physician Clearance Is Required
+
+If you answer **"No"** to every item on the Diver Medical Participant Questionnaire and meet the 10–59 age limit, standard participation paperwork proceeds directly with the dive centre.
+
+If you answer **"Yes"** to any health question on the screening form, you must consult a **qualified physician** and obtain signed written approval on the **Physician's Evaluation Form** confirming you are fit for recreational scuba diving before you can enter the water.
+
+Please note an essential safety boundary: **a dive instructor or booking coordinator cannot grant medical clearance over the phone or override a "Yes" response on a medical questionnaire.** Only a licensed doctor evaluating your specific history can issue valid medical clearance—and clearance must be unconditional rather than carrying restricted caveats.
+
+## Non-Swimmer Eligibility
+
+Many travellers ask whether not knowing how to swim disqualifies them along with age or medical rules. Swimming skills are not tested identically across every dive format:
+
+* **Guided Introductory Dives:** Eligibility for non-swimmers depends on the specific guided programme, water comfort, buoyancy equipment fit, medical clearance, and calm cooperation under instructor supervision.
+* **Formal Certification Courses:** Open-water training courses have independent swim and water-tread prerequisites set by training agencies.
+
+Read our dedicated [guide on scuba diving for non-swimmers in Murudeshwar](/blog/can-non-swimmers-do-scuba-diving-in-murudeshwar) for full details on buoyancy jackets and 1:1 guidance, and always disclose swimming ability honestly before reserving.
+
+## Package Comparison Without Guessing Eligibility
+
+The confirmed **10–59 years age limit** and universal medical screening rules apply consistently across our guided scuba packages:
+
+* **[Intro Try Dive](/intro-scuba-diving) (₹1,999):** Entry-level guided dive experience designed for first-time participants seeking a shorter introductory underwater session.
+* **[Full Netrani Dive](/netrani-scuba-diving) (₹3,500):** Full guided reef diving experience around Netrani Island with extended underwater time compared to the introductory tier.
+* **VIP Option (₹4,500):** Premium guided dive option offering longer bottom time and upgraded package inclusions.
+* **Non-Diver Boat Pass (₹1,500):** Non-diving passenger boat option; guests outside the 10–59 scuba age range or non-diving companions should contact the operator directly to confirm passenger eligibility, seat availability, and exact inclusions.
+
+Explore full package rates and what is included on our [Murudeshwar scuba diving price and cost guide](/blog/murudeshwar-scuba-diving-price-cost), or review what first-timers actually do underwater in our [first-time scuba diving guide](/blog/murudeshwar-scuba-diving-first-timer-guide).
+
+## Practical Preparation Before You Book
+
+To avoid disappointment at morning reporting, check every item below before confirming travel:
+
+1. **Verify ID and age for every guest:** Ensure everyone booking a scuba package falls cleanly within **10–59 years**.
+2. **Download or review medical questions early:** If anyone in your group has asthma, hypertension, heart history, recent surgery, or ENT issues, get a doctor's written clearance *before* travelling to the coast.
+3. **Check non-diving passenger rules upfront:** Do not book a scuba slot for children under 10 or adults aged 60+; contact the operator directly to check non-diving boat passenger eligibility and seat availability (Non-Diver Boat Pass is ₹1,500 when applicable).
+4. **Confirm reporting windows and sea conditions:** Boats run in morning windows depending on Arabian Sea weather—check our [Murudeshwar scuba diving timings guide](/blog/scuba-diving-timings) ahead of arrival.
+5. **Speak directly with our team:** Call **+91 74063 29777** or message via our [contact page](/contact) with your group's ages and any questions prior to booking.
+
+## Does Meeting the Age Limit Guarantee Participation?
+
+**No.** Being between 10 and 59 years old only means you meet the minimum and maximum operator age criteria. Final permission to dive is never guaranteed in advance by phone or online payment—it depends on completing truthful medical screening, valid parental consent for minors, proper gear fit, basic calm water comfort during the briefing, safe sea conditions, and final approval from the dive team on the day. If you have questions about an upcoming trip, reach our Murudeshwar dive desk at **+91 74063 29777** or via our [contact page](/contact).
     `
   },
   {

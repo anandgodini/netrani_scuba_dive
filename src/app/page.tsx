@@ -87,7 +87,7 @@ export default function Home() {
     },
     {
       q: "What are the minimum age criteria and health prerequisites for diving?",
-      a: "Participants must be at least 10 years of age to dive. There is no upper age limit as long as you are medically fit. Guests with active asthma requiring regular inhalers, heart conditions, recent major surgery, or pregnancy should refrain from tank diving for safety reasons.",
+      a: "The eligible age range is 10 to 59 years (minimum age 10; maximum eligible age 59). People aged 60 or above cannot scuba dive with this operator, even if medically fit. Every participant must complete medical screening under the applicable Diver Medical Participant Questionnaire, and a qualified physician's clearance is required whenever indicated by the questionnaire—a dive instructor cannot replace a physician's assessment.",
       link: "/blog/scuba-diving-age-limit",
       linkText: "Review Age & Health Guide ->",
     },
@@ -147,7 +147,7 @@ export default function Home() {
     },
     {
       q: "Can family members or friends who don't want to dive join the boat?",
-      a: "Yes! Non-diving companions, family members, or children can book a Non-Diver Boat Pass (₹1,500). They enjoy the scenic 19 km Arabian Sea cruise to Netrani Island, safety life jackets, and surface snorkeling gear over the shallow reef.",
+      a: "Non-diving adult companions may enquire about a Non-Diver Boat Pass (₹1,500) to join the offshore cruise to Netrani Island. Non-diving passenger eligibility—including for children under 10 or adults aged 60+—as well as boat seat availability and exact pass inclusions must be confirmed directly with the operator before booking.",
       link: "/blog/murudeshwar-boating-price",
       linkText: "View Boating & Companion Prices ->",
     },
@@ -371,7 +371,7 @@ export default function Home() {
               Morning Boat Slots 8:00–9:00 AM
             </span>
             <span className="px-4 py-2 rounded-full bg-white border border-black text-xs font-bold uppercase tracking-[0.032em] shadow-[2px_2px_0px_#000000] hover:bg-[#e9ccff] transition-colors">
-              Open to Ages 10 &amp; Above
+              Open to Ages 10–59
             </span>
             <span className="px-4 py-2 rounded-full bg-white border border-black text-xs font-bold uppercase tracking-[0.032em] shadow-[2px_2px_0px_#000000] hover:bg-[#55db9c] transition-colors">
               Beginners &amp; Non-Swimmers Fully Guided
@@ -845,7 +845,7 @@ export default function Home() {
                     Age &amp; Medical Guidelines
                   </h3>
                   <p className="text-sm leading-relaxed text-black/80 mb-6 font-medium">
-                    Participants must be at least 10 years old. General good health is required; guests with active asthma, heart conditions, or pregnancy should consult safety rules before booking.
+                    Minimum age is 10 years and maximum eligible age is 59; people aged 60 or above cannot scuba dive with this operator, even if medically fit. Every participant completes the applicable Diver Medical Participant Questionnaire, and physician clearance is required when indicated—instructors do not replace a doctor&apos;s assessment.
                   </p>
                 </div>
                 <div>

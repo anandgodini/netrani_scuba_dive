@@ -239,7 +239,7 @@ export default function NetraniScubaDiving() {
     },
     {
       q: "What is the eligible age limit for scuba diving at Netrani?",
-      a: "Participants must be at least 10 years old, with general medical fitness up to age 60. Children under 10 are welcome on the boat under parental supervision to enjoy snorkeling and dolphin watching, but cannot dive with scuba cylinders.",
+      a: "Minimum age is 10 years and maximum eligible age is 59 years. People aged 60 or above cannot scuba dive with this operator, even if medically fit, and medical fitness screening applies to every participant. Guests outside the 10–59 scuba age range should contact the operator directly to check non-diving boat passenger eligibility and availability.",
     },
     {
       q: "Can I dive if I wear spectacles or prescription glasses?",
