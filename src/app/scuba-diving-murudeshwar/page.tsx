@@ -1338,7 +1338,7 @@ export default function ScubaDivingMurudeshwar() {
               </div>
               <p className="service-note mt-4">
                 If you are combining scuba with other water activities, see{" "}
-                <Link href="/blog/water-sports-murudeshwar">Murudeshwar water sports and activities</Link>.
+                <Link href="/blog/murudeshwar-water-sports-guide">Murudeshwar water sports and activities</Link>.
               </p>
             </div>
           </div>
@@ -1463,7 +1463,7 @@ export default function ScubaDivingMurudeshwar() {
               <p className="service-lede service-lede--flush">
                 Scuba is usually the highlight, but a good Murudeshwar trip is balanced: temple, beach, food, and one
                 adventure activity. If you want to add more activities, see{" "}
-                <Link href="/blog/water-sports-murudeshwar">water sports and activities</Link>. If your focus
+                <Link href="/blog/murudeshwar-water-sports-guide">water sports and activities</Link>. If your focus
                 is comfort, browse <Link href="/contact">accommodations</Link> and shortlist stays that match
                 your morning reporting needs.
               </p>

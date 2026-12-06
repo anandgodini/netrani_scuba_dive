@@ -4437,7 +4437,7 @@ Explore our [Netrani Island scuba diving packages](/netrani-scuba-diving) or [co
     title: "Murudeshwar Water Sports: Explore Exciting Activities on the Karnataka Coast",
     metaTitle: "Murudeshwar Water Sports: Coastal Activities Guide",
     subtitle: "Looking for thrilling water sports in Murudeshwar? Discover scuba diving at Netrani Island, jet skiing, speed boats, banana rides, safety tips, and seasons.",
-    description: "Complete guide to Murudeshwar water sports. Explore scuba diving at Netrani Island, jet skiing, speed boat rides, banana boats, costs, best seasons, and safety tips.",
+    description: "Complete guide to Murudeshwar water sports: offshore scuba diving at Netrani Island, Murudeshwar Beach rides, seasons, safety rules, and trip planning.",
     category: "Activities",
     tags: [
           "murudeshwar water sports",
@@ -4470,7 +4470,7 @@ Explore our [Netrani Island scuba diving packages](/netrani-scuba-diving) or [co
           },
           {
                 "question": "What is the best time for water sports in Murudeshwar?",
-                "answer": "The period outside the monsoon is generally more suitable for coastal and boat-based activities. November to May is a commonly recommended period for Netrani Island diving, subject to actual sea conditions."
+                "answer": "The October to May non-monsoon season is generally more suitable for coastal and boat-based activities, while monsoon weather and rough sea conditions from June to September can disrupt or limit trips. Because daily weather determines operations, visitors must confirm current operating dates and availability directly with the operator before booking."
           },
           {
                 "question": "How far is Netrani Island from Murudeshwar?",
@@ -4481,179 +4481,112 @@ Explore our [Netrani Island scuba diving packages](/netrani-scuba-diving) or [co
                 "answer": "Confirm the activity's availability, price, duration, inclusions, safety equipment, participation requirements and cancellation policy before making a booking."
           }
     ],
-    content: `# Murudeshwar Water Sports: Explore Exciting Activities on the Karnataka Coast
+    content: `Murudeshwar is a coastal town in Karnataka known for its waterfront temple, the Shiva statue and views of the Arabian Sea. Beyond sightseeing, visitors frequently look for **Murudeshwar water sports** during their coastal holiday.
 
-Murudeshwar is a beautiful coastal destination in Karnataka, known for its famous Shiva statue, scenic beaches and views of the Arabian Sea. Along with temple visits and sightseeing, the town attracts visitors who want to enjoy adventure and water-based activities during their holiday.
-
-If you are planning a coastal trip and looking for **Murudeshwar water sports**, there are several experiences worth exploring. From beach-based rides to the underwater adventure of scuba diving at Netrani Island, Murudeshwar offers options for different interests and travel plans.
-
-Whether you are visiting with friends, family or as a couple, this guide will help you understand the popular water activities, where they take place and what to consider before booking.
+Water experiences around Murudeshwar fall into two separate settings: short surface rides run along **Murudeshwar Beach** by independent local beach vendors, and organised offshore boat excursions to **Netrani Island** for scuba diving. Knowing how these experiences differ helps you plan realistically and confirm the right details with the right operator.
 
 ## Popular Water Sports in Murudeshwar
 
-Murudeshwar's coastline provides opportunities for both relaxing and adventure-focused activities. The availability of individual activities can change depending on the season, sea conditions and local operators.
-
-Here are some popular activities visitors can look for:
+Activity availability depends on daily weather, sea state and local operations. The most common options include:
 
 ### 1. Scuba Diving at Netrani Island
+Scuba diving is Murudeshwar's flagship underwater activity, taking place at Netrani Island (also called Pigeon Island), approximately 19 kilometres offshore in the Arabian Sea. It is a dedicated offshore boat excursion rather than a walk-up shore ride.
 
-Scuba diving is one of the most memorable adventure experiences associated with Murudeshwar. The main diving destination is Netrani Island, also known as Pigeon Island, located approximately 19 kilometres offshore in the Arabian Sea.
+With Netrani Scuba Dive, published scuba options include the Intro Try Dive (₹1,999), Full Netrani Dive (₹3,500) and VIP option (₹4,500), with round-trip boat transfers included in the scuba package. Participation depends on age rules, medical screening and operator assessment. Review our [Netrani Island scuba diving packages](/netrani-scuba-diving) for current inclusions and requirements.
 
-A boat takes visitors from the Murudeshwar coast to the island, where they can experience the underwater environment with a dive professional.
-
-During a scuba diving experience, you can:
-
-* Explore underwater rock formations and reef areas.
-* Observe marine life in its natural environment.
-* Learn basic scuba equipment and breathing techniques.
-* Experience a guided underwater dive.
-* Capture underwater photographs and videos, depending on the package.
-
-Scuba diving can be an option for first-time participants, subject to medical fitness, eligibility and the operator's requirements.
-
-If you want to explore this activity, check our [Netrani Island scuba diving packages](/netrani-scuba-diving) for package details, inclusions and booking information.
+Non-diving companions wishing to join the offshore trip can enquire about the Non-Diver Boat Pass (₹1,500). The ₹1,500 Non-Diver Boat Pass does not include scuba diving, underwater photography/videos, or snorkelling equipment, and visitors must confirm eligibility, seat availability and exact pass inclusions directly with the operator before booking.
 
 ### 2. Jet Ski Rides
+Jet skiing is a short, motorised surface activity available at Murudeshwar Beach when local operators are running. Rides take place near the shore under local vendor instructions.
 
-Jet skiing is a popular type of beach adventure activity at coastal destinations. It involves riding a motorised watercraft over the sea under the supervision of an activity operator.
-
-Visitors looking for a short, exciting water activity can enquire about jet ski rides at Murudeshwar Beach.
-
-Before participating:
-
-* Check whether the activity is operating on the day of your visit.
-* Wear the required life jacket.
-* Follow the operator's instructions.
-* Check the permitted riding area.
-* Avoid the activity during rough sea conditions.
-
-Always confirm the current price and ride duration directly with the operator.
+Because jet ski rides are operated independently by local beach vendors rather than included in offshore dive packages, confirm current pricing, ride duration, mandatory life-jacket rules and permitted operating areas directly on the beach before boarding. Avoid riding during rough surf.
 
 ### 3. Speed Boat Rides
-
-Speed boat rides offer an opportunity to enjoy the sea from a boat while taking in the coastal views.
-
-Depending on local availability, visitors may find short boat rides near the beach. These activities are suitable for people who want to enjoy the water without undertaking a full scuba diving trip.
-
-Before booking, ask about the route, ride duration, passenger limit, safety equipment and weather restrictions.
+Local beach vendors also run short coastal speed boat rides near Murudeshwar Beach for visitors who want time on the water without joining an offshore trip to Netrani Island. Ask local vendors directly about route coverage, passenger capacity, life jackets, fares and daily operating status.
 
 ### 4. Banana Boat Rides
-
-A banana boat ride is a group water activity in which participants sit on an inflatable boat pulled by a motorboat.
-
-It is often enjoyed by groups of friends and families looking for a fun activity on the water. The ride may involve bouncing over small waves, so participants should follow the operator's safety instructions.
-
-Availability can vary, so check with local beach operators before planning your visit around this activity.
+A banana boat ride is an inflatable group ride towed behind a motorboat near the shoreline. Availability, group minimums, age suitability and fares are set independently by local beach operators, so confirm safety instructions and pricing directly with the vendor on the day.
 
 ### 5. Snorkelling
+Snorkelling lets participants float at the surface with a mask and snorkel tube to view water below, without breathing compressed air from a scuba tank. At Netrani Island, surface snorkelling depends on sea state, underwater visibility and specific dive package terms. If you are deciding between scuba diving and surface observation, compare both in our [scuba diving vs snorkelling guide](/blog/scuba-diving-vs-snorkelling-netrani-island).
 
-Snorkelling allows you to observe the underwater environment while floating near the water's surface using a mask and snorkel.
+## Murudeshwar Beach Activities vs Offshore Netrani Island Trips
 
-It is different from scuba diving because participants breathe through a snorkel while remaining at the surface rather than using a scuba cylinder to breathe underwater.
+Not every activity happens in the same part of the coastline:
 
-At Netrani Island, surface snorkelling can form part of certain scuba diving package experiences. Check the package details to understand whether snorkelling equipment and time are included.
+### Murudeshwar Beach (Nearshore Surface Rides)
+Murudeshwar Beach sits along a sandy bay where nearshore water clarity is limited by waves and stirred sand. That makes the main shoreline suited to surface rides such as jet skis, speed boats and banana boats—run independently by local beach vendors on a walk-up basis—rather than clear-water coral viewing.
 
-Snorkelling conditions depend on sea state, visibility and the location selected by the operator.
+### Netrani Island (Offshore Boat Excursion)
+Netrani Island lies roughly 19 kilometres offshore where deeper reef environments allow scuba diving. Access requires an arranged boat crossing from Murudeshwar rather than a short beach ride. Learn what the offshore crossing involves in our [Murudeshwar to Netrani Island boat journey guide](/blog/murudeshwar-to-netrani-island-distance-boat-journey).
 
-## Where Can You Enjoy Water Sports in Murudeshwar?
+## Scuba Diving or Beach Rides: Comparison Overview
 
-It is useful to understand that not every water activity takes place at the same location.
-
-### Murudeshwar Beach
-The beach is the main coastal area for visitors enjoying the sea and exploring locally available beach activities. Depending on the day and operating conditions, visitors can enquire about rides such as jet skiing and speed boating.
-
-### Netrani Island
-Netrani Island is the main destination for the offshore scuba diving experience associated with Murudeshwar. Visitors travel by boat from the coast to reach the diving area.
-
-The island is known for its underwater reef environment and marine biodiversity. The boat trip and guided dive together make this a longer excursion than a short beach ride.
+| Activity | Primary Setting | Who Operates & What to Confirm |
+| :--- | :--- | :--- |
+| **Scuba Diving** | Netrani Island (offshore boat excursion) | Booked via dive operator; confirm medical screening, age limits and package details |
+| **Snorkelling** | Offshore / subject to package or sea conditions | Confirm whether surface gear and water time are included in your booking |
+| **Jet Skiing** | Murudeshwar Beach (nearshore) | Independent beach vendors; confirm walk-up price, duration and life-jacket rules |
+| **Speed Boating** | Murudeshwar Beach (coastal nearshore) | Independent beach vendors; confirm fare, route, passenger limits and sea status |
+| **Banana Boat Ride** | Murudeshwar Beach (nearshore) | Independent beach vendors; confirm group size, fare and safety instructions |
 
 ## Best Time to Enjoy Murudeshwar Water Sports
 
-Weather and sea conditions play an important role in planning water activities.
+The **October to May** non-monsoon period is generally more suitable for coastal rides and offshore Netrani excursions, while monsoon weather and rough sea conditions from **June to September** can disrupt or limit trips.
 
-The period outside the main monsoon season is generally more suitable for coastal adventures and boat-based excursions. November to May is a commonly recommended period for planning a Netrani Island visit, although actual operations depend on weather and sea conditions.
-
-| Season | What to expect |
+| Season | Typical Coastal Outlook |
 | :--- | :--- |
-| October to November | Conditions transition after the monsoon. Confirm activity operations before travelling. |
-| December to February | A popular period for coastal holidays and outdoor activities. |
-| March to May | Activities may continue depending on sea conditions and operator schedules. |
-| June to September | Monsoon weather can affect boat trips and beach activities. |
+| **October to November** | Post-monsoon transition; confirm active schedules before travelling |
+| **December to February** | Popular dry coastal months with peak visitor demand |
+| **March to May** | Warm coastal weather; trips remain subject to daily wind and swell |
+| **June to September** | Monsoon weather and rough sea conditions can disrupt or limit trips; confirm whether any activities are operating before travelling |
 
-Do not assume that every activity operates throughout the year. Contact the operator before travelling to confirm the latest schedule.
+Check monthly conditions in our [best time for scuba diving in Murudeshwar guide](/blog/best-time-scuba-diving-murudeshwar), and always confirm current operating dates and availability with the operator before planning your visit.
 
-## Scuba Diving or Beach Water Sports: What Should You Choose?
+## Can Beginners Join Water Sports in Murudeshwar?
 
-The right activity depends on how much time you have and what kind of experience you want.
+Beginners can enquire about introductory water activities, though participation rules differ by activity. For scuba diving, read about our [beginner-friendly introductory dive](/intro-scuba-diving) to understand how medical declarations, briefing requirements and instructor supervision work before deciding. For vendor-run beach rides, ask the operator directly about age limits, physical suitability and safety gear before paying.
 
-| Activity | Best suited for | Location |
-| :--- | :--- | :--- |
-| Scuba diving | Visitors interested in exploring underwater | Netrani Island |
-| Snorkelling | Visitors interested in observing the surface underwater environment | Depends on operator and sea conditions |
-| Jet skiing | Visitors looking for a short motorised water ride | Murudeshwar Beach, subject to availability |
-| Speed boating | Visitors interested in a coastal boat ride | Local beach operating area, subject to availability |
-| Banana boat ride | Groups looking for a shared water activity | Murudeshwar Beach, subject to availability |
+## Safety Guidelines Before Any Water Activity
 
-If you want a more immersive underwater experience, scuba diving at Netrani Island is worth considering. If you have limited time and prefer a short activity, ask local operators about the beach rides available on the day.
+Follow sensible precautions on both beach rides and offshore trips:
 
-## Can Beginners Enjoy Water Sports in Murudeshwar?
+* **Confirm operator procedures directly:** Ask about safety gear, crew supervision and weather cutoff policies.
+* **Wear mandatory flotation gear:** Use life jackets or buoyancy equipment as instructed before entering the water or boarding.
+* **Share medical history honestly:** For scuba diving, complete pre-dive medical screening accurately and review our [Murudeshwar scuba diving safety guide](/blog/murudeshwar-scuba-diving-safety) beforehand.
+* **Respect weather decisions:** Never push to go out when boat crews or local authorities advise against entering the water.
+* **Confirm total costs and cancellation rules upfront:** Verify ride durations, inclusions and weather-refund terms before paying.
 
-Yes, many water activities are designed for visitors who are trying them for the first time. However, each activity has its own participation requirements.
+## How to Plan Your Murudeshwar Trip
 
-For scuba diving, beginners should receive an appropriate briefing and follow the dive professional's instructions. Medical fitness and operator eligibility requirements still apply. Check out our [beginner-friendly scuba diving experience](/intro-scuba-diving) to understand introductory try-dives.
+* **Separate beach time from dive days:** Offshore scuba trips require a dedicated morning-to-afternoon boat schedule, while walk-up beach rides fit shorter shore visits.
+* **Plan transit carefully:** Read [how to reach Murudeshwar](/how-to-reach-murudeshwar) for rail, road and arrival buffer tips.
+* **Combine coastal sightseeing:** Beyond water activities, you can visit Murudeshwar Temple, view the Shiva statue overlooking the Arabian Sea and enjoy local coastal cuisine.
 
-For motorised rides, participants should wear the provided safety equipment and follow the operator's directions.
+Ready to enquire about offshore scuba diving or check availability for your travel dates? [Contact our booking team](/contact) to confirm schedules, eligibility rules and current inclusions.
 
-If you are unsure whether an activity is suitable for you, discuss your concerns with the operator before booking.
+## Frequently Asked Questions
 
-## Safety Tips for Water Sports in Murudeshwar
+### What water sports are available in Murudeshwar?
+Visitors can enquire about scuba diving at Netrani Island and beach activities such as jet skiing, speed boating and banana boat rides. Availability depends on local operators, season and sea conditions.
 
-Enjoying the sea responsibly is important. Follow these basic precautions before participating in any water activity:
+### Where can I go scuba diving in Murudeshwar?
+Scuba diving trips from Murudeshwar generally take visitors by boat to Netrani Island, located around 19 kilometres offshore.
 
-* **Choose a responsible operator:** Ask about the operator's experience, equipment and safety procedures.
-* **Wear the required safety equipment:** Use life jackets and other equipment provided for the activity.
-* **Follow instructions:** Listen carefully to the briefing before entering the water or boarding a ride.
-* **Check sea conditions:** Do not participate when the operator or local authorities advise against it.
-* **Share medical information:** Inform the operator about relevant health conditions before scuba diving.
-* **Confirm the activity details:** Ask about duration, inclusions, prices and cancellation conditions.
-* **Supervise children:** Follow the operator's age and supervision requirements.
+### Is scuba diving available for beginners?
+Introductory scuba diving experiences are available for first-time participants. Eligibility depends on medical fitness, programme requirements and the operator's assessment.
 
-Water activities should never be attempted against safety instructions or during unsuitable weather.
+### Is swimming necessary for water sports in Murudeshwar?
+Requirements vary by activity. Some guided introductory scuba experiences may accept non-swimmers, subject to eligibility and water comfort. Confirm requirements with the operator before booking.
 
-## How to Plan a Water Sports Trip to Murudeshwar
+### What is the best time for water sports in Murudeshwar?
+The October to May non-monsoon season is generally more suitable for coastal and boat-based activities, while monsoon weather and rough sea conditions from June to September can disrupt or limit trips. Because daily weather determines operations, visitors must confirm current operating dates and availability directly with the operator before booking.
 
-A little planning can help you enjoy your visit without rushing between activities:
+### How far is Netrani Island from Murudeshwar?
+Netrani Island is approximately 19 kilometres off the Murudeshwar coast. Visitors generally reach it by boat.
 
-* **Step 1: Decide Which Activities You Want to Try:** Choose between a short beach activity and a longer offshore experience such as scuba diving at Netrani Island.
-* **Step 2: Check Availability:** Contact the relevant operator to confirm whether your preferred activity is operating on your travel date.
-* **Step 3: Understand the Package:** For scuba diving, check the underwater duration, equipment, instructor guidance, boat journey and photo or video inclusions. For beach activities, confirm the ride duration, price and safety requirements.
-* **Step 4: Plan Your Travel Time:** Keep enough time for the activity, especially if you are travelling to Netrani Island by boat. Read our guide on [how to reach Murudeshwar](/how-to-reach-murudeshwar).
-* **Step 5: Follow the Safety Briefing:** Arrive at the reporting location on time and follow all instructions from the activity team.
-
-## Other Things to Do in Murudeshwar
-
-Your trip does not have to be limited to water sports. Murudeshwar also offers sightseeing and relaxing coastal experiences.
-
-You can:
-
-* Visit the famous Murudeshwar Temple.
-* See the large Shiva statue overlooking the Arabian Sea.
-* Enjoy the coastal views from the temple area.
-* Spend time around Murudeshwar Beach.
-* Explore nearby coastal destinations in Uttara Kannada.
-* Enjoy local coastal Karnataka food.
-
-Combining sightseeing with a water activity can make your Murudeshwar holiday more enjoyable.
-
-## Plan Your Murudeshwar Water Sports Experience
-
-Murudeshwar is a destination where coastal sightseeing and adventure activities come together. From beach-based rides to scuba diving at Netrani Island, visitors can choose experiences that match their interests and available time.
-
-If exploring the underwater world is on your travel list, Netrani Island is an excellent option to consider. Review the available package information, confirm your preferred date and understand the participation requirements before booking.
-
-Explore our [Netrani Island scuba diving packages](/netrani-scuba-diving) and [contact our team for booking details](/contact) to plan your underwater adventure from Murudeshwar.
-
-Make your visit to the Karnataka coast memorable with a new experience on and beneath the Arabian Sea.`
+### What should I check before booking water sports?
+Confirm the activity's availability, price, duration, inclusions, safety equipment, participation requirements and cancellation policy before making a booking.`
   },
   {
     slug: "scuba-diving-vs-snorkelling-netrani-island",
@@ -8243,63 +8176,6 @@ Combine your scuba dive with Karnataka's most famous coastal attractions:
     `
   },
   {
-    slug: "water-sports-murudeshwar",
-    title: "Water Sports in Murudeshwar: Activity Comparison & Prices (2026)",
-    metaTitle: "Water Sports in Murudeshwar: Activity & Price Guide",
-    description: "Complete guide on water sports in murudeshwar: activity comparison & prices (2026). Learn prices, timings, and rules for Murudeshwar scuba.",
-    category: "Water Sports",
-    tags: ["Water Sports", "Activities", "Prices", "Murudeshwar", "Adventure"],
-    readTime: "7 min read",
-    date: "01 Feb 2026",
-    coverImage: "/images/gallery/aquaride-4.jpg",
-    content: `
-# Water Sports in Murudeshwar: Activity Comparison & Prices (2026)
-
-Welcome to our comprehensive guide on **Water Sports in Murudeshwar: Activity Comparison & Prices (2026)**.
-
-If you are planning a scuba diving trip to **Netrani Island, Murudeshwar**, this article provides essential insights into this topic.
-
-## Key Information
-
-* **Direct Operator Support:** Call [+91 78299 75777](tel:+917829975777) for instant confirmation.
-* **Timing:** Morning reporting from 8 AM daily.
-* **Season:** October to May. Closed during monsoon.
-
----
-
-## Murudeshwar Water Sports & Beach Activities Overview
-
-Murudeshwar Beach is one of Karnataka's top hubs for marine adventures. In addition to deep-sea scuba diving at Netrani Island, visitors can enjoy various beachside water sports:
-
-### 1. Scuba Diving at Netrani Island (₹1,999 – ₹3,500)
-* **Duration:** Full-day excursion (approx. 5-6 hours).
-* **Highlights:** Crystal-clear coral reef diving, swimming alongside sea turtles, barracudas, and clownfish with 1:1 instructor support.
-
-### 2. Surface Snorkeling at Netrani (Included in dive / ₹1,500 pass)
-* **Duration:** 1 to 2 hours of water time.
-* **Highlights:** Float on the surface wearing a mask, snorkel, and life vest to admire the coral reef from above.
-
-### 3. Jet Ski Rides (₹350 – ₹500 per ride)
-* **Duration:** 5 to 10 minutes near the main temple beach.
-* **Highlights:** High-speed thrill across the waves with a certified instructor pilot.
-
-### 4. Banana Boat Ride (₹250 – ₹350 per person)
-* **Duration:** 10 minutes.
-* **Highlights:** Great fun for groups of 4-6 friends who want to get splashed in the surf.
-
-### 5. Speedboat Shore Ride (₹200 – ₹300 per person)
-* **Duration:** 10 minutes.
-* **Highlights:** Quick motorized boat spin around the Lord Shiva statue promontory.
-
----
-
-## Best Time of Day for Water Sports
-
-* **Morning (8:00 AM – 2:30 PM):** Best reserved for the Netrani Island Scuba Diving trip, as sea conditions and water visibility are at their peak.
-* **Late Afternoon (3:30 PM – 6:00 PM):** Perfect for beach water sports (Jet Ski, Banana Ride) and watching the sunset over Murudeshwar Beach.
-    `
-  },
-  {
     slug: "murudeshwar-temple-travel-guide",
     title: "Murudeshwar Temple Timings & Complete Travel Guide (2026)",
     description: "Complete guide on murudeshwar temple timings & complete travel guide (2026). Learn prices, timings, and rules for Murudeshwar scuba.",
@@ -8357,221 +8233,6 @@ Because the scuba diving trip to Netrani Island runs from **8:30 AM to 2:45 PM**
 * **Option A:** Take early morning temple darshan between 6:30 AM and 7:45 AM before reporting for your boat dive.
 * **Option B:** Complete your scuba dive first, return to shore at 3:00 PM, freshen up, and visit the temple and Raja Gopura lift between 4:00 PM and 6:30 PM to catch the sunset and evening Maha Aarti!
     `
-  },
-  {
-    slug: "water-sports-murudeshwar-beach-activities",
-    title: "Murudeshwar Water Sports & Beach Games: Packages & Prices",
-    metaTitle: "Murudeshwar Water Sports & Beach Games: Packages & Prices",
-    subtitle: "Looking for adventure? Discover the best water sports in Murudeshwar Beach, activity prices, booking info, and top water games for families & couples.",
-    description: "Looking for adventure? Discover the best water sports in Murudeshwar Beach, activity prices, booking info, and top water games for families & couples.",
-    category: "Water Sports",
-    tags: ["Water Sports", "Murudeshwar Beach", "Water Games", "Activities", "Prices", "Booking Guide", "Couples", "Families"],
-    readTime: "8 min read",
-    date: "21 Aug 2026",
-    coverImage: "/images/gallery/aquaride-4.jpg",
-    faq: [
-      {
-        question: "What water sports are available in Murudeshwar?",
-        answer: "The water sports available in Murudeshwar include deep-sea scuba diving and snorkeling at Netrani Island, Jet Skiing, banana boat rides, and speedboat shore rides at Murudeshwar Beach. Additionally, mangrove kayaking is available in nearby Honnavar."
-      },
-      {
-        question: "What are the best water games in Murudeshwar?",
-        answer: "The best water games for thrill-seekers are Jet Skiing and the banana boat ride on Murudeshwar Beach. For those wanting a unique marine experience, scuba diving and snorkeling at Netrani Island are the top choices."
-      },
-      {
-        question: "How much do Murudeshwar water sports cost?",
-        answer: "Beach rides like Jet Skis and banana boats cost between ₹250 and ₹500 per ride. Boat snorkeling at Netrani Island is ₹1,500, while introductory scuba diving starts at ₹1,999. Backwater kayaking in Honnavar costs around ₹300 to ₹500."
-      },
-      {
-        question: "Where can I do water sports near Murudeshwar?",
-        answer: "Beach sports are located directly on Murudeshwar Beach. Snorkeling and scuba diving take place at Netrani Island, 19 km offshore. Backwater mangrove kayaking is available in Honnavar, which is a 25-minute drive (25 km) north."
-      },
-      {
-        question: "Is Murudeshwar Beach suitable for water activities?",
-        answer: "Yes, Murudeshwar Beach sits in a protected, shallow bay, making the waves gentle and safe for beach activities like Jet Skiing and banana boat rides. However, scuba diving and snorkeling require deep-sea boat travel to Netrani Island for clear visibility."
-      },
-      {
-        question: "Which water activities are suitable for beginners?",
-        answer: "Speedboat rides and Jet Skiing (with a pilot) are perfect for beginners. For non-swimmers who want to explore the sea, the Intro Scuba Try Dive is the best option because a certified instructor guides you 1-on-1."
-      },
-      {
-        question: "How can I book Murudeshwar water sports?",
-        answer: "You can buy tickets directly at the beach counters for individual rides. For scuba diving, snorkeling, or combined adventure packages, you should book in advance by calling or messaging the desk at +91 78299 75777."
-      }
-    ],
-    content: `
-# Murudeshwar Water Sports & Beach Games: Packages & Prices (2026)
-
-If you are planning a trip to the temple town of Murudeshwar, you are likely looking forward to visiting the iconic Lord Shiva statue and exploring the temple. But did you know that Murudeshwar Beach is also one of the most vibrant hubs for ocean adventures on Karnataka's coastline? From high-speed jet ski runs along the temple cliff to deep-sea scuba diving expeditions, the shoreline of this coastal gem is packed with action.
-
-Whether you are traveling with family, planning a romantic getaway with your partner, or seeking solo thrills, **water sports in Murudeshwar** offer something for everyone. In this complete guide, we break down the most popular water games, adventure activities, pricing, booking procedures, and safety rules to help you plan a fun-filled day by the sea.
-
----
-
-## Is Murudeshwar Beach Suitable for Water Activities?
-
-Yes, Murudeshwar Beach is highly suitable for water activities. The beach sits in a semi-circular bay sheltered by Kanduka Hill (where the Shiva statue stands). This natural bay layout protects the shoreline from massive ocean swells, creating relatively calm waves and gentle currents during the peak travel season. 
-
-The soft, sandy beach has a wide shore that is perfect for beach games, strolls, and relaxing. However, because of the sandy seafloor, the water right next to the beach is cloudy. While you can enjoy rides like Jet Skis and banana boats directly at the beach, activities that require clear water, such as snorkeling and scuba diving, take place offshore at Netrani Island.
-
----
-
-## Popular Water Sports Available in and Around Murudeshwar
-
-Let's look at the specific **water games in Murudeshwar** and nearby areas. We have divided these into beach-based activities and deep-sea activities to help you choose:
-
-### 1. Jet Ski Rides
-- **Location:** Murudeshwar Beach (near the temple promontory).
-- **The Experience:** Feel the wind in your face and the splash of salt water as you zip across the waves. A certified instructor pilot rides with you to handle the controls, or guides you if you want to steer.
-- **Approximate Duration:** 5 to 10 minutes.
-- **Estimated Price:** ₹350 to ₹500 per ride.
-
-### 2. Banana Boat Rides
-- **Location:** Murudeshwar Beach.
-- **The Experience:** A long, banana-shaped inflatable boat is pulled at high speed by a motorboat. You and your group (usually 4 to 6 people) hold on tight as the boat turns sharply, eventually flipping everyone into the safe, shallow waters of the bay.
-- **Approximate Duration:** 10 minutes.
-- **Estimated Price:** ₹250 to ₹350 per person.
-
-### 3. Shore Speedboat Rides
-- **Location:** Murudeshwar Beach.
-- **The Experience:** A fast motorized boat takes you for a quick spin around the base of Kanduka Hill. This is the best way to get a unique, water-level photo of the Lord Shiva statue from the ocean.
-- **Approximate Duration:** 10 minutes.
-- **Estimated Price:** ₹200 to ₹300 per person.
-
-### 4. Deep-Sea Scuba Diving at Netrani Island
-- **Location:** [Netrani Island](/blog/netrani-island-scuba-diving) (19 km offshore, boats depart from Murudeshwar Beach).
-- **The Experience:** Karnataka's ultimate marine adventure. Under one-on-one instructor guidance, you descend onto a pristine coral reef to swim with clownfish, parrotfish, stingrays, and barracudas.
-- **Approximate Duration:** Half-day excursion (5 to 6 hours total, with 15–40 minutes underwater).
-- **Estimated Price:** ₹1,999 (Intro Dive) to ₹3,500 (Full Dive).
-
-### 5. Snorkeling at Netrani Island
-- **Location:** Netrani Island.
-- **The Experience:** Put on a mask, snorkel, and life jacket and float on the surface of the crystal-clear waters to view the coral reefs and marine life from above.
-- **Approximate Duration:** 1 to 2 hours of water time (part of the 5-hour boat excursion).
-- **Estimated Price:** Included in scuba packages, or ₹1,500 for a spectator pass.
-
-### 6. Backwater Mangrove Kayaking (Honnavar)
-- **Location:** Sharavati River Backwaters, Honnavar (approx. 25 km north of Murudeshwar).
-- **The Experience:** While not directly on Murudeshwar Beach, Honnavar is the nearest hub for kayaking. Paddle through peaceful mangrove canals and backwater creeks. It is one of the top **water activities near Murudeshwar**.
-- **Approximate Duration:** 1 to 2 hours.
-- **Estimated Price:** ₹300 to ₹500 per person.
-
-*Safety Warning: Parasailing is not currently operated regularly on Murudeshwar Beach due to strict local coastal safety guidelines. Be wary of unauthorized operators claiming to offer parasailing, and always stick to licensed beach desks.*
-
----
-
-## Water Sports Packages & Price Comparison Table
-
-To help you plan your budget, here is a comparison of the typical costs and timings for water sports in the Murudeshwar area:
-
-| Activity | Location | Price Range | Duration | Suitability |
-| :--- | :--- | :--- | :--- | :--- |
-| **Speedboat Shore Ride** | Murudeshwar Beach | ₹200 – ₹300 | 10 mins | Families & Seniors |
-| **Banana Boat Ride** | Murudeshwar Beach | ₹250 – ₹350 | 10 mins | Friend Groups & Youth |
-| **Jet Ski Ride** | Murudeshwar Beach | ₹350 – ₹500 | 5-10 mins | Thrill-seekers & Couples |
-| **Snorkeling Excursion** | Netrani Island | ₹1,500 | 5-6 hours | Beginners & Families |
-| **Intro Scuba Diving** | Netrani Island | ₹1,999 | 5-6 hours | First-time Divers |
-| **Full Scuba Diving** | Netrani Island | ₹3,500 | 5-6 hours | Adventure Lovers |
-| **Mangrove Kayaking** | Honnavar (25 km) | ₹300 – ₹500 | 1-2 hours | Nature Lovers & Couples |
-
----
-
-## Fun Activities for Different Traveler Types
-
-Choosing the right mix of water activities depends on who you are traveling with:
-
-### For Families
-If you are traveling with children or parents, prioritize safety and shared fun:
-- **Speedboat Shore Ride:** Safe for all ages, offering a great sightseeing trip around the temple cliff.
-- **Netrani Snorkeling:** Children above 10 and adults can float safely in life jackets while looking at colorful fish.
-- **Banana Boat Rides:** Great for a family group to laugh and get splashed together in shallow water.
-
-### For Couples
-Murudeshwar is a popular stop on romantic coastal road trips. Top activities for couples include:
-- **Jet Skiing:** Share an exciting high-speed ride across the bay.
-- **Mangrove Kayaking in Honnavar:** Rent a tandem (double) kayak and paddle through the quiet, scenic mangrove paths during sunset.
-- **Full Netrani Scuba Dive:** Dive together and capture unique couple photos underwater.
-
-### For Beginners and Non-Swimmers
-If you are nervous about deep water, these are the easiest entry-level games:
-- **Jet Ski & Speedboat Rides:** You wear life jackets and are accompanied by professional pilots. There is zero risk of falling in unless you choose the banana boat.
-- **Intro Scuba Try Dive:** Supported one-on-one by an instructor who holds you the entire time, keeping you safe and comfortable.
-
----
-
-## Safety Guidelines for Murudeshwar Beach Activities
-
-To ensure your adventure remains safe and memorable, keep these rules in mind:
-- **Always Wear a Life Jacket:** Whether you are on a 5-minute Jet Ski ride or a 1-hour boat crossing, a life jacket is mandatory.
-- **Listen to Your Pilot/Instructor:** Pay attention to instructions regarding body posture (e.g., holding the handles tightly on a banana boat).
-- **Check Weather Clearances:** Beach activities may be temporarily paused during sudden high winds or heavy rain. Trust the operators if they ask you to wait.
-- **Avoid Diving on an Empty or Overfull Stomach:** Eat a light breakfast (toast, idlis) to prevent motion sickness during boat rides.
-- **Report Medical Conditions:** If you have back pain, heart issues, or are pregnant, avoid high-impact rides like the banana boat.
-
----
-
-## Best Time to Visit for Water Activities
-
-The active season for water sports in Murudeshwar matches the dry winter months:
-- **October to May (Active Season):** The weather is sunny, the sea is calm, and all operators are fully functional.
-- **November to February (Best Months):** The water is at its cleanest, winds are mild, and temperatures are pleasant.
-- **June to September (Monsoon - CLOSED):** Heavy rains and high waves make the sea extremely rough. All water sports, boating, and scuba diving are closed during these months.
-- **Time of Day:** Head to Murudeshwar Beach between **3:30 PM and 6:00 PM** for beach sports like Jet Skiing. The sun is less intense, and you can enjoy the sunset right after your rides.
-
----
-
-## What to Carry for Beach Activities
-
-When heading out to the beach, carry these essentials:
-- **Quick-dry Clothes:** Polyester shorts and t-shirts are ideal. Avoid heavy cotton or denim.
-- **Towel & Change of Clothes:** Most beach operators have changing rooms nearby, or you can use your hotel room.
-- **Waterproof Phone Case:** If you want to take photos on the boat.
-- **Sunscreen & Sunglasses:** To protect against the strong coastal sun.
-- **Footwear:** Easy-to-clean sandals or flip-flops.
-
----
-
-## How to Book Your Water Sports
-
-Booking your adventures in Murudeshwar is straightforward:
-- **For Beach Activities (Jet Ski, Banana Boat):** You can walk up to the beach adventure counters near Murudeshwar Temple Beach and buy tickets directly.
-- **For Combined Packages (Scuba + Beach Sports):** It is much cheaper to book a combined package in advance. Contact the booking desk at **+91 78299 75777** to customize your package. This saves you from waiting in ticket lines and secures group discounts.
-
----
-
-## Frequently Asked Questions (FAQs)
-
-### What water sports are available in Murudeshwar?
-The water sports available in Murudeshwar include deep-sea scuba diving and snorkeling at Netrani Island, Jet Skiing, banana boat rides, and speedboat shore rides at Murudeshwar Beach. Additionally, mangrove kayaking is available in nearby Honnavar.
-
-### What are the best water games in Murudeshwar?
-The best water games for thrill-seekers are Jet Skiing and the banana boat ride on Murudeshwar Beach. For those wanting a unique marine experience, scuba diving and snorkeling at Netrani Island are the top choices.
-
-### How much do Murudeshwar water sports cost?
-Beach rides like Jet Skis and banana boats cost between ₹250 and ₹500 per ride. Boat snorkeling at Netrani Island is ₹1,500, while introductory scuba diving starts at ₹1,999. Backwater kayaking in Honnavar costs around ₹300 to ₹500.
-
-### Where can I do water sports near Murudeshwar?
-Beach sports are located directly on Murudeshwar Beach. Snorkeling and scuba diving take place at Netrani Island, 19 km offshore. Backwater mangrove kayaking is available in Honnavar, which is a 25-minute drive (25 km) north.
-
-### Is Murudeshwar Beach suitable for water activities?
-Yes, Murudeshwar Beach sits in a protected, shallow bay, making the waves gentle and safe for beach activities like Jet Skiing and banana boat rides. However, scuba diving and snorkeling require deep-sea boat travel to Netrani Island for clear visibility.
-
-### Which water activities are suitable for beginners?
-Speedboat rides and Jet Skiing (with a pilot) are perfect for beginners. For non-swimmers who want to explore the sea, the Intro Scuba Try Dive is the best option because a certified instructor guides you 1-on-1.
-
-### How can I book Murudeshwar water sports?
-You can buy tickets directly at the beach counters for individual rides. For scuba diving, snorkeling, or combined adventure packages, you should book in advance by calling or messaging the desk at **+91 78299 75777**.
-
----
-
-## Book Your Adventure Package Today!
-
-Don't miss out on the action during your Murudeshwar trip. Contact us to reserve your adventure slots, customize your package, or secure student and family discounts.
-
-📞 **Direct Booking:** Call / WhatsApp at **+91 78299 75777**  
-✉️ **Email:** murudeshwar.scuba.dive@gmail.com  
-📍 **Location:** Temple Main Road, Murudeshwar Beach, Karnataka
-`
   },
   {
     slug: "murudeshwar-adventure-activities-things-to-do",
@@ -8703,7 +8364,7 @@ To help you organize these activities, here are three travel circuits based on t
   - **Afternoon:** Return to shore by 3:00 PM. Have a coastal thali lunch, change into dry clothes, and visit the Murudeshwar Temple.
   - **Evening:** Go up to the 18th floor of the Raja Gopura for sunset, followed by a walk on the beach.
 - **Day 2: Mangroves & Kayaks**
-  - **Morning:** Have breakfast and enjoy beach sports ([Jet Ski / banana boat](/blog/water-sports-murudeshwar-beach-activities)) at Murudeshwar Beach.
+  - **Morning:** Have breakfast and enjoy beach sports ([Jet Ski / banana boat](/blog/murudeshwar-water-sports-guide)) at Murudeshwar Beach.
   - **Afternoon:** Drive 25 km north to Honnavar. Have lunch near the river.
   - **Evening:** Enjoy a peaceful sunset kayaking session through the Honnavar mangroves before heading home.
 

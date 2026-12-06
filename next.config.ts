@@ -241,6 +241,16 @@ const nextConfig: NextConfig = {
         destination: "/blog/murudeshwar-to-netrani-island-distance-boat-journey",
         permanent: true,
       },
+      {
+        source: "/blog/water-sports-murudeshwar",
+        destination: "/blog/murudeshwar-water-sports-guide",
+        permanent: true,
+      },
+      {
+        source: "/blog/water-sports-murudeshwar-beach-activities",
+        destination: "/blog/murudeshwar-water-sports-guide",
+        permanent: true,
+      },
     ];
   },
 };
