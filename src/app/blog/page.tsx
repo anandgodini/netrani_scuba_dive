@@ -92,7 +92,7 @@ export default function BlogListing() {
     "best-scuba-diving-in-murudeshwara",
     "murudeshwar-scuba-diving-first-timer-guide",
     "scuba-diving-murudeshwar-netrani-island-guide",
-    "gandhada-gudi-netrani-scuba-diving-puneeth-rajkumar",
+    "scuba-dive-in-murdeshwar",
     "best-time-scuba-diving-murudeshwar",
     "scuba-diving-timings",
     "how-to-reach-murudeshwar",

@@ -251,6 +251,11 @@ const nextConfig: NextConfig = {
         destination: "/blog/murudeshwar-water-sports-guide",
         permanent: true,
       },
+      {
+        source: "/blog/gandhada-gudi-netrani-scuba-diving-puneeth-rajkumar",
+        destination: "/blog/scuba-dive-in-murdeshwar",
+        permanent: true,
+      },
     ];
   },
 };

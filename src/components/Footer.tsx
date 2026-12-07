@@ -92,8 +92,8 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/blog/gandhada-gudi-netrani-scuba-diving-puneeth-rajkumar" className="hover:text-black hover:underline transition-colors flex items-center justify-between">
-                  <span>Gandhada Gudi &amp; Netrani</span>
+                <Link href="/blog/scuba-dive-in-murdeshwar" className="hover:text-black hover:underline transition-colors flex items-center justify-between">
+                  <span>Scuba Dive in Murdeshwar</span>
                   <span className="text-black/40">→</span>
                 </Link>
               </li>
@@ -340,10 +340,10 @@ export default function Footer() {
               Complete 2026 Netrani Guide
             </Link>
             <Link
-              href="/blog/gandhada-gudi-netrani-scuba-diving-puneeth-rajkumar"
+              href="/blog/scuba-dive-in-murdeshwar"
               className="px-4 py-2 rounded-full bg-[#d8efff] border border-black text-black hover:bg-[#e9ccff] transition-all font-bold shadow-[2px_2px_0px_#000000]"
             >
-              Gandhada Gudi &amp; Puneeth Rajkumar
+              Scuba Dive in Murdeshwar
             </Link>
             <Link
               href="/blog/murudeshwar-scuba-diving-price-cost"

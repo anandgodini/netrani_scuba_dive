@@ -6742,137 +6742,134 @@ A: Comprehensive coral reefs and a wide range of reef fish - butterflyfish, parr
     `
   },
   {
-    slug: "gandhada-gudi-netrani-scuba-diving-puneeth-rajkumar",
-    title: "Gandhada Gudi, Netrani & the Underwater World of Karnataka: Where Puneeth Rajkumar Met the Sea",
-    metaTitle: "Gandhada Gudi & Netrani Scuba: Puneeth's Dive",
-    subtitle: "Where Dr. Puneeth Rajkumar and filmmaker Amoghavarsha JS met the Arabian Sea and revealed Karnataka's breathtaking underwater realm.",
-    description: "Explore Puneeth Rajkumar's Gandhada Gudi journey at Netrani Island with Amoghavarsha. Discover Karnataka's marine sanctuary and plan your Murudeshwar dive.",
+    slug: "scuba-dive-in-murdeshwar",
+    title: "Scuba Dive in Murdeshwar: Netrani Island Packages, Timings & Guide",
+    metaTitle: "Scuba Dive in Murdeshwar: Netrani Guide & Packages",
+    subtitle: "Planning a scuba dive in Murdeshwar? Check Netrani Island boat trips, verified package prices (₹1,999–₹4,500), 10–59 eligibility rules, timings, and safety tips.",
+    description: "Plan your scuba dive in Murdeshwar at Netrani Island. Explore confirmed ₹1,999–₹4,500 packages, 60–75 min boat crossing, Temple Main Road check-in, and safety rules.",
     category: "Netrani Island",
-    tags: ["Netrani Island", "Gandhada Gudi", "Puneeth Rajkumar", "Amoghavarsha", "Scuba Diving", "Murudeshwar"],
-    readTime: "7 min read",
-    date: "10 Feb 2026",
-    coverImage: "/images/gandhada-gudi-netrani.png",
-    content: `
-**Netrani Island, Murudeshwar — Karnataka**
+    tags: [
+      "scuba dive in murdeshwar",
+      "scuba diving in murudeshwar",
+      "netrani island scuba diving",
+      "murdeshwar scuba dive",
+      "netrani scuba packages",
+      "murudeshwar boat timings"
+    ],
+    readTime: "8 min read",
+    date: "07 Dec 2026",
+    coverImage: "/images/netrani-diver.png",
+    faq: [
+      {
+        "question": "Where does a scuba dive in Murdeshwar take place?",
+        "answer": "Offshore scuba diving excursions from Murudeshwar (commonly spelled Murdeshwar) take place in the waters surrounding Netrani Island, located approximately 19.35 km offshore in the Arabian Sea."
+      },
+      {
+        "question": "What packages are available for a scuba dive in Murdeshwar?",
+        "answer": "Available scuba options include the Intro Try Dive (₹1,999 for 10–15 minutes underwater), the Full Netrani Dive (₹3,500 for 30–40 minutes underwater), and the VIP Extended Experience (₹4,500 for 45–55 minutes underwater), each including round-trip boat transfers and underwater photos and videos."
+      },
+      {
+        "question": "Does the ₹1,500 Non-Diver Boat Pass include scuba diving or snorkelling gear?",
+        "answer": "No. The ₹1,500 Non-Diver Boat Pass does not include scuba diving, underwater photography/videos, or snorkelling equipment. Companion eligibility, seat availability, and exact pass inclusions must be confirmed directly with the operator before booking."
+      },
+      {
+        "question": "What are the age limit and medical screening requirements?",
+        "answer": "Confirmed eligibility covers ages 10 to 59 years. Guests aged 60 or above are not permitted to scuba dive even if medically fit. Every participant regardless of age must complete the pre-dive Diver Medical Participant Questionnaire, and positive answers may require written physician clearance."
+      },
+      {
+        "question": "How long does the boat trip from Murdeshwar to Netrani Island take?",
+        "answer": "The open-water crossing from Murudeshwar to Netrani Island typically takes 60 to 75 minutes each way, depending on the vessel and daily Arabian Sea conditions. Check-in is at our Temple Main Road, Murudeshwar Beach desk at the time confirmed on your booking."
+      },
+      {
+        "question": "Can non-swimmers try an introductory scuba dive in Murdeshwar?",
+        "answer": "Non-swimmers can enquire about an introductory scuba experience. Participation depends on age eligibility, medical screening clearance, calm water comfort, pre-dive briefing cooperation, and final operator assessment."
+      }
+    ],
+    content: `Planning a **scuba dive in Murdeshwar**? Sitting along Karnataka's Arabian Sea coast, Murudeshwar (often spelled Murdeshwar) is the mainland departure hub for guided boat excursions to **Netrani Island**, an offshore reef site roughly 19.35 km (around 10.5 nautical miles) out at sea.
 
-There are places that you visit, and there are places that stay with you.
+Whether you are researching your first introductory underwater session or comparing full-length reef dives, understanding how check-in, boat crossings, package inclusions, and safety rules work helps you book with realistic expectations.
 
-For many people across Karnataka, **Netrani Island** became one of those unforgettable places through *Gandhada Gudi*, the 2022 film featuring **Dr. Puneeth Rajkumar and filmmaker Amoghavarsha JS**.
+## Where Does Scuba Diving Happen Around Murdeshwar?
 
-More than a film, *Gandhada Gudi* was a journey into Karnataka's forests, rivers, wildlife, landscapes and oceans. Directed by Amoghavarsha, the film allowed Puneeth Rajkumar to step away from his superstar image and experience Karnataka through curiosity, adventure and a deep connection with nature.
+Scuba diving does not take place directly along the sandy Murudeshwar Beach shoreline, where nearshore surf stirs up sand and limits visibility. Instead, dive boats travel offshore to the deeper rocky reefs around **Netrani Island** (also called Pigeon Island).
 
-## Netrani — Karnataka's Underwater Treasure
+* **Offshore Distance:** Approximately **19.35 km (~10.5 nautical miles)** from Murudeshwar Beach.
+* **Island Access Rules:** Netrani Island is uninhabited and public landing on the island is prohibited, so excursions operate strictly from dive boats moored in the surrounding waters.
+* **Mainland Check-In Desk:** Our reporting location is at **Temple Main Road, Murudeshwar Beach, Karnataka 581350** (exact boarding instructions are issued upon booking confirmation).
 
-Far from the busy streets and surrounded by the Arabian Sea, Netrani Island offers a completely different side of Karnataka.
+Learn more about the sea crossing in our [Murudeshwar to Netrani Island boat journey guide](/blog/murudeshwar-to-netrani-island-distance-boat-journey), or plan mainland rail and highway arrival via [how to reach Murudeshwar](/how-to-reach-murudeshwar).
 
-Above the surface, the island appears dramatic and mysterious. Below the surface, another world begins.
+## Confirmed Packages & Prices for Scuba Dive in Murdeshwar
 
-Clear blue water, rocky formations, coral habitats and marine life make Netrani a popular destination for scuba diving. The underwater world featured in *Gandhada Gudi* helped introduce this side of Karnataka to an even wider audience.
+Round-trip boat transfers, fitted scuba equipment, instructor briefing, and complimentary underwater photos and videos are included with our scuba diving packages. Choose the option matching your comfort level and desired underwater duration:
 
-For someone watching the film, the underwater scenes are more than beautiful visuals. They create a simple feeling:
+| Option | Published Price | Approximate Underwater Time | Key Scope |
+| :--- | :--- | :--- | :--- |
+| **Intro Scuba Try Dive** | ₹1,999 | 10–15 minutes (5–8m depth) | Entry-level dive for eligible beginners |
+| **Full Netrani Dive** | ₹3,500 | 30–40 minutes (up to 12m depth) | Extended reef exploration package |
+| **VIP Extended Experience** | ₹4,500 | 45–55 minutes (up to 12m depth) | Longest bottom time + package inclusions |
+| **Non-Diver Boat Pass** | ₹1,500 | Surface boat companion option | Boat passenger seat only; confirm exact terms |
 
-> "There is another Karnataka beneath the waves."
+**Important note on the ₹1,500 Non-Diver Boat Pass:** This pass does **not** include scuba diving, underwater photography/videos, or snorkelling equipment. Non-diving passenger eligibility (including minors or seniors aged 60+), seat availability, and exact inclusions must be confirmed directly with the operator before booking.
 
-## Puneeth Rajkumar's Journey Into the Sea
+Compare full package breakdowns on our [Netrani Island scuba diving packages](/netrani-scuba-diving) page, [beginner introductory dive](/intro-scuba-diving) page, or [Murudeshwar scuba pricing guide](/blog/murudeshwar-scuba-diving-price-cost).
 
-What makes *Gandhada Gudi* special is the way Puneeth approaches the experience.
+## Step-by-Step: What to Expect on Dive Day
 
-He isn't presented simply as an actor performing for the camera. Instead, we see his curiosity — asking questions, experiencing nature and discovering places alongside Amoghavarsha.
+Our published operating window is **8:00 AM to 3:00 PM** during fair-sea operating days, though individual check-in slots vary with daily schedules and sea conditions.
 
-The project itself was envisioned by Puneeth Rajkumar together with wildlife filmmaker and photographer Amoghavarsha. Their shared interest in Karnataka's natural world became the foundation for the film.
+1. **Morning Check-In at Temple Main Road:** Arrive at your confirmed reporting time, verify booking details, complete medical declarations, and get fitted for wetsuits, masks, fins, and BCDs.
+2. **Boat Crossing to Netrani:** Board the operator-arranged dive boat for the **60–75 minute** open-water cruise toward Netrani Island (weather and sea state permitting).
+3. **Pre-Dive Safety Briefing:** Before entering the water, your dive professional reviews regulator breathing, hand signals, mask clearing, and gentle ear equalisation. Never hold your breath underwater.
+4. **Guided Reef Dive & Return:** Enter the water calmly in turns for your guided dive, then return aboard for the cruise back to Murudeshwar Beach.
 
-The result is an intimate journey where the audience gets to experience Karnataka through the eyes of two people who are genuinely fascinated by the world around them.
+Review full milestone schedules in our [Murudeshwar scuba diving timings guide](/blog/scuba-diving-timings).
 
-## Amoghavarsha — The Storyteller Behind the Lens
+## Eligibility, Age Limit & Medical Safety Rules
 
-Amoghavarsha JS is a wildlife filmmaker, photographer and conservation storyteller.
+Scuba diving is an adventure activity with real physical risks and requires honest preparation rather than assumptions:
 
-His work has consistently focused on bringing India's natural world closer to audiences. His earlier work *Wild Karnataka*, narrated by Sir David Attenborough, celebrated the biodiversity of Karnataka and went on to receive the National Film Award.
+* **Confirmed Age Policy (10–59 Years):** The minimum age to scuba dive is **10 years** (with written parental/guardian consent required for ages 10–17), and the maximum age is **59 years**. Guests aged **60 or above are not permitted to scuba dive** even if medically fit. Review our [scuba diving age limit guide](/blog/scuba-diving-age-limit).
+* **Medical Screening for All Ages:** Every participant regardless of age must complete the pre-dive Diver Medical Participant Questionnaire. A positive response to any screening question may require individual medical evaluation and signed written physician clearance beforehand.
+* **Alcohol & Medications:** Never dive under the influence of alcohol or while hungover, and disclose any medications or medical conditions truthfully.
+* **Post-Dive Flying Interval:** Following Divers Alert Network (DAN) minimum guidance, wait at least **12 hours** after a single no-decompression dive and at least **18 hours** after multiple dives before flying or driving to high altitude.
+* **Reef Protection & Wildlife:** Visibility and marine sightings vary naturally with currents and light—never chase fish or touch living coral.
 
-With *Gandhada Gudi*, Amoghavarsha created something different.
+Read all safety protocols in our [Murudeshwar scuba diving safety guide](/blog/murudeshwar-scuba-diving-safety).
 
-Instead of simply documenting wildlife, he placed Puneeth Rajkumar inside the experience.
+## Best Season & Sea Conditions
 
-* **Forests** became stories.
-* **Animals** became characters.
-* **Mountains** became discoveries.
-* **And the ocean** became an invitation to explore.
+The **October to May** non-monsoon season is generally more suitable for coastal boat trips and Netrani diving, while rough monsoon weather from **June to September** can disrupt or limit operations. Because offshore trips always depend on daily wind, swell, and marine clearances, confirm live operating status for your travel dates before booking non-refundable transport, and check our [Terms & Conditions](/terms) for weather rescheduling rules.
 
-## From the Screen to the Real Netrani Experience
+## Plan Your Scuba Dive in Murdeshwar
 
-Watching Puneeth Rajkumar explore Netrani can create a natural question:
+To reserve a slot calmly:
 
-**What does it actually feel like to dive here?**
+* Arrive in Murudeshwar the evening before your dive date whenever possible so early check-in is unhurried.
+* Pack swimwear, a dry change of clothes, a towel, sunscreen, drinking water, a waterproof phone pouch, and valid photo ID if requested.
+* Keep afternoon and flight plans flexible around boat return buffers and DAN surface intervals.
 
-The answer begins at Murudeshwar.
+Ready to confirm dates, reporting times, or package availability? Explore our [Netrani dive packages](/netrani-scuba-diving) or [contact our Murudeshwar booking team](/contact).
 
-For adventure seekers visiting Karnataka's coast, **Murudeshwar scuba diving** offers an opportunity to experience the Arabian Sea beyond the shoreline.
+## Frequently Asked Questions
 
-A scuba dive takes you beneath the surface, where the noise of the world fades away and the underwater environment becomes the focus.
+### Where does a scuba dive in Murdeshwar take place?
+Offshore scuba diving excursions from Murudeshwar (commonly spelled Murdeshwar) take place in the waters surrounding Netrani Island, located approximately 19.35 km offshore in the Arabian Sea.
 
-You don't simply look at the sea.
-You enter it.
-You move through it.
-You discover a world that cannot be seen from the beach.
+### What packages are available for a scuba dive in Murdeshwar?
+Available scuba options include the Intro Try Dive (₹1,999 for 10–15 minutes underwater), the Full Netrani Dive (₹3,500 for 30–40 minutes underwater), and the VIP Extended Experience (₹4,500 for 45–55 minutes underwater), each including round-trip boat transfers and underwater photos and videos.
 
-## Experience Netrani Scuba Diving from Murudeshwar
+### Does the ₹1,500 Non-Diver Boat Pass include scuba diving or snorkelling gear?
+No. The ₹1,500 Non-Diver Boat Pass does not include scuba diving, underwater photography/videos, or snorkelling equipment. Companion eligibility, seat availability, and exact pass inclusions must be confirmed directly with the operator before booking.
 
-If *Gandhada Gudi* inspired you to discover Netrani for yourself, scuba diving from Murudeshwar is one of the most memorable ways to experience the region.
+### What are the age limit and medical screening requirements?
+Confirmed eligibility covers ages 10 to 59 years. Guests aged 60 or above are not permitted to scuba dive even if medically fit. Every participant regardless of age must complete the pre-dive Diver Medical Participant Questionnaire, and positive answers may require written physician clearance.
 
-Whether you're an experienced diver or someone trying scuba diving for the first time, the experience begins with proper guidance, safety briefing and equipment before entering the water.
+### How long does the boat trip from Murdeshwar to Netrani Island take?
+The open-water crossing from Murudeshwar to Netrani Island typically takes 60 to 75 minutes each way, depending on the vessel and daily Arabian Sea conditions. Check-in is at our Temple Main Road, Murudeshwar Beach desk at the time confirmed on your booking.
 
-The goal isn't simply to collect photographs.
-
-It's to experience the Arabian Sea from a completely different perspective.
-
-👉 **Plan your Netrani scuba diving experience with Netrani Scuba Dive:**
-[Explore Netrani Scuba Diving Packages](https://www.netraniscubadive.in/?utm_source=chatgpt.com)
-
-## Why Netrani Feels Like a Scene from Gandhada Gudi
-
-Perhaps that's why the Netrani sequence feels so memorable.
-
-The island represents exactly what *Gandhada Gudi* tries to celebrate — the hidden beauty of Karnataka.
-
-The film reminds us that Karnataka isn't only its cities, monuments and famous destinations.
-
-It is also:
-
-* **The forest.**
-* **The mountains.**
-* **The rivers.**
-* **The wildlife.**
-* **The coastline.**
-* **And the world beneath the Arabian Sea.**
-
-Puneeth Rajkumar's journey with Amoghavarsha encourages us to look closer at the land we call home.
-
-And at Netrani, that journey continues below the surface.
-
-## Dive Into the Story
-
-Years after *Gandhada Gudi*, the feeling behind the film remains powerful.
-
-Puneeth Rajkumar showed us Karnataka with the curiosity of a traveller.
-
-Amoghavarsha showed us Karnataka through the eyes of a naturalist and filmmaker.
-
-And Netrani showed us that some of Karnataka's most extraordinary stories are waiting beneath the waves.
-
-If *Gandhada Gudi* made you dream about exploring Netrani, perhaps it's time to experience it yourself.
-
-**Come to Murudeshwar.**
-**Meet the Arabian Sea.**
-**Dive into Netrani.**
-**Discover the Karnataka beneath the waves.**
-
-### Experience Netrani Scuba Diving
-
-**Netrani Scuba Dive**
-Netrani Island | Murudeshwar, Karnataka
-
-[Book Your Scuba Diving Experience](https://www.netraniscubadive.in/?utm_source=chatgpt.com)
-    `
+### Can non-swimmers try an introductory scuba dive in Murdeshwar?
+Non-swimmers can enquire about an introductory scuba experience. Participation depends on age eligibility, medical screening clearance, calm water comfort, pre-dive briefing cooperation, and final operator assessment.`
   },
   {
     slug: "murudeshwar-scuba-diving-price-cost",

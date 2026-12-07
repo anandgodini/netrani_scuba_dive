@@ -211,9 +211,8 @@ export default async function BlogPostPage({ params }: PageProps) {
                       return (
                         <th
                           key={hIdx}
-                          className={`py-4 px-5 sm:px-6 font-medium ${getAlignClass(align)} ${
-                            hIdx !== 0 ? "border-l border-[#d5d5d4]" : ""
-                          }`}
+                          className={`py-4 px-5 sm:px-6 font-medium ${getAlignClass(align)} ${hIdx !== 0 ? "border-l border-[#d5d5d4]" : ""
+                            }`}
                         >
                           {parseInlineMarkdown(th)}
                         </th>
@@ -225,18 +224,16 @@ export default async function BlogPostPage({ params }: PageProps) {
                   {rows.map((row, rIdx) => (
                     <tr
                       key={rIdx}
-                      className={`transition-colors duration-150 hover:bg-[#f5f1e4]/50 ${
-                        rIdx % 2 === 1 ? "bg-[#f5f1e4]/30" : ""
-                      }`}
+                      className={`transition-colors duration-150 hover:bg-[#f5f1e4]/50 ${rIdx % 2 === 1 ? "bg-[#f5f1e4]/30" : ""
+                        }`}
                     >
                       {row.map((cell, cIdx) => {
                         const align = alignments[cIdx] || "left";
                         return (
                           <td
                             key={cIdx}
-                            className={`py-4 px-5 sm:px-6 leading-relaxed ${getAlignClass(align)} ${
-                              cIdx !== 0 ? "border-l border-[#d5d5d4]" : ""
-                            } ${cIdx === 0 ? "font-medium text-[#2c2e2a] whitespace-nowrap" : "text-[#80827f]"}`}
+                            className={`py-4 px-5 sm:px-6 leading-relaxed ${getAlignClass(align)} ${cIdx !== 0 ? "border-l border-[#d5d5d4]" : ""
+                              } ${cIdx === 0 ? "font-medium text-[#2c2e2a] whitespace-nowrap" : "text-[#80827f]"}`}
                           >
                             {parseInlineMarkdown(cell)}
                           </td>
