@@ -49,9 +49,6 @@ export const metadata: Metadata = {
     "scuba diving timings murudeshwar",
   ],
   metadataBase: new URL("https://www.netraniscubadive.in"),
-  alternates: {
-    canonical: "/",
-  },
   openGraph: {
     title: "Netrani Scuba Dive | Premier Scuba Diving Packages & Netrani Island Booking",
     description:
