@@ -18,6 +18,7 @@ export function InflatableRibbon({
         viewBox="0 0 1000 360"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true"
         className={`w-full pointer-events-none select-none ${className}`}
         preserveAspectRatio="none"
       >
@@ -71,6 +72,7 @@ export function InflatableRibbon({
         viewBox="0 0 900 240"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true"
         className={`w-full pointer-events-none select-none ${className}`}
       >
         <defs>
@@ -103,6 +105,7 @@ export function InflatableRibbon({
       viewBox="0 0 1200 280"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
       className={`w-full pointer-events-none select-none ${className}`}
       preserveAspectRatio="none"
     >
@@ -148,7 +151,7 @@ export function DiverMaskSticker({
     <div
       className={`inline-flex items-center gap-2 px-3 py-2 bg-[#ffd731] border border-black rounded-[20px] select-none shadow-none transform transition-transform hover:scale-105 ${className}`}
     >
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" className="shrink-0">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" className="shrink-0">
         <rect x="2" y="5" width="20" height="13" rx="6" fill="#4da2ff" stroke="#000000" strokeWidth="1.5" />
         <ellipse cx="8" cy="11" rx="4" ry="3.5" fill="#ffffff" stroke="#000000" strokeWidth="1.2" />
         <ellipse cx="16" cy="11" rx="4" ry="3.5" fill="#ffffff" stroke="#000000" strokeWidth="1.2" />
@@ -174,7 +177,7 @@ export function TankSticker({
     <div
       className={`inline-flex items-center gap-2 px-3 py-2 bg-[#fb4903] text-white border border-black rounded-[20px] select-none shadow-none transform transition-transform hover:scale-105 ${className}`}
     >
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" className="shrink-0">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true" className="shrink-0">
         <rect x="7" y="5" width="10" height="15" rx="5" fill="#ffd731" stroke="#000000" strokeWidth="1.5" />
         <rect x="10" y="2" width="4" height="3" rx="1" fill="#000000" />
         <path d="M10 10 H14" stroke="#000000" strokeWidth="1.2" />
@@ -198,7 +201,7 @@ export function StarfishSticker({
     <div
       className={`inline-flex items-center gap-2 px-3 py-2 bg-[#55db9c] border border-black rounded-[20px] select-none shadow-none transform transition-transform hover:scale-105 ${className}`}
     >
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" className="shrink-0">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true" className="shrink-0">
         <path
           d="M12 2 L14.5 8.5 L21.5 9 L16 13.5 L18 20.5 L12 16.5 L6 20.5 L8 13.5 L2.5 9 L9.5 8.5 Z"
           fill="#ffd731"
@@ -229,7 +232,7 @@ export function DepthSticker({
     <div
       className={`inline-flex items-center gap-2 px-3 py-2 bg-[#5c4ade] text-white border border-black rounded-[20px] select-none shadow-none transform transition-transform hover:scale-105 ${className}`}
     >
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" className="shrink-0">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" className="shrink-0">
         <circle cx="12" cy="12" r="9" fill="#ffffff" stroke="#000000" strokeWidth="1.5" />
         <path d="M12 7 V12 L15 15" stroke="#fb4903" strokeWidth="2" strokeLinecap="round" />
         <circle cx="12" cy="12" r="2" fill="#000000" />
@@ -252,7 +255,7 @@ export function CheckmarkSticker({
     <div
       className={`inline-flex items-center gap-2 px-3 py-2 bg-[#55db9c] border border-black rounded-[20px] select-none shadow-none transform transition-transform hover:scale-105 ${className}`}
     >
-      <div className="w-5 h-5 rounded-full bg-black flex items-center justify-center text-white text-xs font-bold">
+      <div aria-hidden="true" className="w-5 h-5 rounded-full bg-black flex items-center justify-center text-white text-xs font-bold">
         ✓
       </div>
       <span className="font-sans font-bold text-[11px] tracking-[0.032em] uppercase text-black">
@@ -273,7 +276,7 @@ export function IslandPinSticker({
     <div
       className={`inline-flex items-center gap-2 px-3.5 py-2 bg-[#e9ccff] border border-black rounded-[20px] select-none shadow-none transform transition-transform hover:scale-105 ${className}`}
     >
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" className="shrink-0">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" className="shrink-0">
         <path
           d="M12 21 C12 21 19 14.5 19 9 C19 5.1 15.9 2 12 2 C8.1 2 5 5.1 5 9 C5 14.5 12 21 12 21 Z"
           fill="#fb4903"

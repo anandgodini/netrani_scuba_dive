@@ -45,15 +45,10 @@ export default function HeroParallaxHeadline() {
   return (
     <div
       ref={containerRef}
-      className="relative w-full max-w-5xl mx-auto my-4 md:my-8 px-4 select-none"
+      className="relative w-full max-w-5xl mx-auto my-4 md:my-8 px-4"
     >
-      {/* Enormous Crushed Lateral Headline with spring entrance and scroll drift */}
-      <motion.div
-        style={{ y: headlineY, scale: headlineScale }}
-        initial={{ opacity: 0, scale: 0.9, y: 25 }}
-        animate={{ opacity: 1, scale: 1, y: 0 }}
-        transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-      >
+      {/* Enormous Crushed Lateral Headline visible immediately in SSR HTML */}
+      <motion.div style={{ y: headlineY, scale: headlineScale }}>
         <h1 className="slush-display-hero text-black tracking-tight">
           <span className="block">SCUBA DIVE IN</span>
           <span className="inline-block relative mt-1 sm:mt-2">

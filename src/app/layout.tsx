@@ -4,6 +4,7 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FloatingWhatsApp from "@/components/FloatingWhatsApp";
+import MotionProvider from "@/components/motion/MotionProvider";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 
@@ -125,12 +126,14 @@ export default function RootLayout({
         />
       </head>
       <body className="bg-[#ffffff] text-[#000000] min-h-screen flex flex-col font-sans selection:bg-[#4da2ff] selection:text-[#ffffff] antialiased">
-        <Navbar />
-        {children}
-        <Analytics />
-        <SpeedInsights />
-        <FloatingWhatsApp />
-        <Footer />
+        <MotionProvider>
+          <Navbar />
+          {children}
+          <Analytics />
+          <SpeedInsights />
+          <FloatingWhatsApp />
+          <Footer />
+        </MotionProvider>
       </body>
     </html>
   );

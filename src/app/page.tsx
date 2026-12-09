@@ -325,12 +325,8 @@ export default function Home() {
         </div>
 
         <div className="relative z-10 w-full max-w-[1440px] mx-auto px-6 md:px-12 flex flex-col items-center text-center">
-          {/* Sticker Badges Row with Smooth Entrance */}
-          <ScrollReveal
-            variant="fade-down"
-            delay={0.05}
-            className="flex flex-wrap items-center justify-center gap-3 mb-8 md:mb-10"
-          >
+          {/* Sticker Badges Row rendered visibly in initial HTML */}
+          <div className="flex flex-wrap items-center justify-center gap-3 mb-8 md:mb-10">
             <span className="slush-sticker-badge bg-[#ffd731] text-black shadow-[2px_2px_0px_#000000] font-bold">
               <span className="text-black">★★★★★</span> 5,000+ Happy Customers
             </span>
@@ -344,26 +340,22 @@ export default function Home() {
             <span className="slush-sticker-badge bg-white text-black hidden md:inline-flex shadow-[2px_2px_0px_#000000]">
               October – May Diving Season
             </span>
-          </ScrollReveal>
+          </div>
 
           {/* Enormous Crushed Lateral Headline with Parallax Floating Vinyl Stickers */}
           <HeroParallaxHeadline />
 
-          {/* Tagline Subhead: Properly Spaced & Breathable */}
-          <ScrollReveal variant="fade-up" delay={0.15}>
+          {/* Tagline Subhead rendered visibly in initial HTML */}
+          <div>
             <p className="slush-subheading max-w-3xl mx-auto mt-6 mb-8 text-black/90 font-medium leading-relaxed">
               <strong className="text-black font-bold">Netrani Scuba Dive</strong> invites you into Karnataka&apos;s breathtaking Arabian Sea coral reef at Netrani Island. Experience fully guided coral reef diving with{" "}
               <strong className="text-black font-bold">1:1 certified instructor assistance</strong>, transparent{" "}
               <strong className="text-black font-bold">package pricing</strong>, sanitized international gear, and complimentary high-definition photos &amp; videos.
             </p>
-          </ScrollReveal>
+          </div>
 
-          {/* Soft Highlight Sticker Chips with Proper Margin */}
-          <ScrollReveal
-            variant="fade-up"
-            delay={0.22}
-            className="flex flex-wrap justify-center gap-3 max-w-4xl mb-10 md:mb-12"
-          >
+          {/* Soft Highlight Sticker Chips rendered visibly in initial HTML */}
+          <div className="flex flex-wrap justify-center gap-3 max-w-4xl mb-10 md:mb-12">
             <span className="px-4 py-2 rounded-full bg-white border border-black text-xs font-bold uppercase tracking-[0.032em] shadow-[2px_2px_0px_#000000] hover:bg-[#ffd731] transition-colors">
               Transparent Pricing from ₹3,500
             </span>
@@ -376,14 +368,10 @@ export default function Home() {
             <span className="px-4 py-2 rounded-full bg-white border border-black text-xs font-bold uppercase tracking-[0.032em] shadow-[2px_2px_0px_#000000] hover:bg-[#55db9c] transition-colors">
               Beginners &amp; Non-Swimmers Fully Guided
             </span>
-          </ScrollReveal>
+          </div>
 
-          {/* Action Triggers: Properly Spaced & Tactile Pop on Hover */}
-          <ScrollReveal
-            variant="fade-up"
-            delay={0.3}
-            className="flex flex-wrap items-center justify-center gap-4 mb-4"
-          >
+          {/* Action Triggers rendered visibly in initial HTML */}
+          <div className="flex flex-wrap items-center justify-center gap-4 mb-4">
             <a
               href="#booking-form"
               className="slush-btn-black text-sm md:text-base px-9 py-4 shadow-[4px_4px_0px_#000000] hover:shadow-[2px_2px_0px_#000000]"
@@ -418,7 +406,7 @@ export default function Home() {
               <span>Netrani Deep Dive (₹3,500)</span>
               <span>→</span>
             </Link>
-          </ScrollReveal>
+          </div>
 
           {/* Mobile / Tablet 5,000+ Happy Customers Highlight */}
           <div className="md:hidden mt-6 inline-flex items-center gap-3 bg-white border border-black rounded-full px-5 py-2.5 shadow-[3px_3px_0px_#000000]">
@@ -437,12 +425,8 @@ export default function Home() {
           </div>
         </div>
 
-        {/* Desktop Bottom Strip: High Contrast 1px Black Border White Pill Bar with Proper Margin */}
-        <ScrollReveal
-          variant="fade-up"
-          delay={0.38}
-          className="hidden md:block w-full z-20 mt-16 md:mt-20"
-        >
+        {/* Desktop Bottom Strip rendered visibly in initial HTML */}
+        <div className="hidden md:block w-full z-20 mt-16 md:mt-20">
           <div className="max-w-[1440px] mx-auto px-6 md:px-12">
             <div className="bg-[#ffffff] border border-black rounded-[36px] p-5 px-10 flex items-center justify-between gap-6 shadow-[6px_6px_0px_#000000]">
               <div className="flex items-center gap-4">
@@ -495,7 +479,7 @@ export default function Home() {
               </div>
             </div>
           </div>
-        </ScrollReveal>
+        </div>
       </section>
 
       {/* DEDICATED BOOKING FORM SECTION — Immediately Below Hero Section */}

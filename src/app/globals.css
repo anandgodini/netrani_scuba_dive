@@ -421,3 +421,25 @@ body {
 .slush-inflatable-tube {
   filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.08));
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-float-reverse,
+  .animate-float-fast,
+  .animate-ribbon-wave,
+  .animate-pulse-glow,
+  .animate-fish-swim,
+  .animate-pulse,
+  .slush-marquee-track {
+    animation: none !important;
+    transform: none !important;
+  }
+
+  .slush-card,
+  .slush-card-elevated,
+  .slush-pill-btn,
+  .slush-btn-black,
+  .slush-sticker-badge {
+    transition: none !important;
+  }
+}
