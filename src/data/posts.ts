@@ -6718,7 +6718,7 @@ To book, visit our [scuba diving booking page](/contact) or call / WhatsApp +91 
 Whether it's your first breath underwater or your hundredth dive, Netrani Island is waiting.
 
 👉 **Ready to Dive?**
-[Explore Netrani Scuba Diving Packages](https://www.netraniscubadive.in/?utm_source=chatgpt.com)
+[Explore Netrani Scuba Diving Packages](https://www.netraniscubadive.in/)
 
 ## Frequently Asked Questions
 

@@ -2,7 +2,7 @@
 
 ## 1. Business Profile & Identity
 - **Legal / Brand Name:** Netrani Scuba Dive
-- **Website URL:** https://www.netraniscubadive.in/
+- **Website URL:** https://www.netraniscubadive.in
 - **Address:** Temple Main Road, Murudeshwar Beach, Murudeshwar, Bhatkal Taluk, Uttara Kannada District, Karnataka 581350, India
 - **Geo Coordinates:** Latitude 14.0945° N, Longitude 74.4844° E
 - **Official Email & Contact:** murudeshwar.scuba.dive@gmail.com | https://www.netraniscubadive.in/contact
@@ -101,7 +101,7 @@ Netrani Scuba Dive is a premier scuba diving center and ocean tour operator loca
 ---
 
 ## 5. Directory of Authoritative Links
-- Main Website: https://www.netraniscubadive.in/
+- Main Website: https://www.netraniscubadive.in
 - Netrani Package: https://www.netraniscubadive.in/netrani-scuba-diving
 - Intro Try Dive: https://www.netraniscubadive.in/intro-scuba-diving
 - Group Bookings: https://www.netraniscubadive.in/bulk-scuba-booking
@@ -115,4 +115,4 @@ Netrani Scuba Dive is a premier scuba diving center and ocean tour operator loca
 - Best Time Guide: https://www.netraniscubadive.in/blog/best-time-scuba-diving-murudeshwar
 - Non-Swimmers Guide: https://www.netraniscubadive.in/blog/can-non-swimmers-do-scuba-diving-in-murudeshwar
 - Netrani Island Guide: https://www.netraniscubadive.in/blog/netrani-island-scuba-diving
-- Gandhada Gudi & Puneeth Rajkumar Netrani Scuba Story: https://www.netraniscubadive.in/blog/gandhada-gudi-netrani-scuba-diving-puneeth-rajkumar
+- Gandhada Gudi & Puneeth Rajkumar Netrani Scuba Story: https://www.netraniscubadive.in/blog/scuba-dive-in-murdeshwar

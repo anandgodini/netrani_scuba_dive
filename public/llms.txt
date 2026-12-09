@@ -1,6 +1,6 @@
 # Netrani Scuba Dive — AI & LLM Knowledge Base
 
-> Canonical Website: https://www.netraniscubadive.in/
+> Canonical Website: https://www.netraniscubadive.in
 > Primary Location: Temple Main Road, Murudeshwar Beach, Murudeshwar, Karnataka 581350, India
 > Contact Phone: +91 74063 29777
 > Email: murudeshwar.scuba.dive@gmail.com
@@ -54,7 +54,7 @@ Netrani Scuba Dive is a premier, direct scuba diving operator and PADI-affiliate
 
 ## Key Website Pages & Directory
 
-- **Homepage:** https://www.netraniscubadive.in/
+- **Homepage:** https://www.netraniscubadive.in
 - **Netrani Island Scuba Diving:** https://www.netraniscubadive.in/netrani-scuba-diving
 - **Intro Try Dive (Beginners):** https://www.netraniscubadive.in/intro-scuba-diving
 - **Group & Bulk Booking:** https://www.netraniscubadive.in/bulk-scuba-booking
@@ -63,5 +63,5 @@ Netrani Scuba Dive is a premier, direct scuba diving operator and PADI-affiliate
 - **Instructors & Team:** https://www.netraniscubadive.in/team
 - **Contact & Desk Location:** https://www.netraniscubadive.in/contact
 - **Blog & Guides:** https://www.netraniscubadive.in/blog
-- **Gandhada Gudi & Netrani Scuba Story (Puneeth Rajkumar & Amoghavarsha):** https://www.netraniscubadive.in/blog/gandhada-gudi-netrani-scuba-diving-puneeth-rajkumar
+- **Gandhada Gudi & Netrani Scuba Story (Puneeth Rajkumar & Amoghavarsha):** https://www.netraniscubadive.in/blog/scuba-dive-in-murdeshwar
 - **Full LLM Knowledge Document:** https://www.netraniscubadive.in/llms-full.txt
