@@ -25,7 +25,7 @@ export default function Navbar() {
   const links = [
     { name: "Home", href: "/" },
     { name: "Netrani Scuba", href: "/netrani-scuba-diving" },
-    { name: "VIP Extended Dive", href: "/intro-scuba-diving" },
+    { name: "Intro Try Dive", href: "/intro-scuba-diving" },
     { name: "Group Trips", href: "/bulk-scuba-booking" },
     { name: "Dive Gallery", href: "/gallery" },
     { name: "Guides & Blog", href: "/blog" },

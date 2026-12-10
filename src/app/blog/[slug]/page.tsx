@@ -524,7 +524,7 @@ export default async function BlogPostPage({ params }: PageProps) {
         "longitude": 74.4844,
       },
       "url": "https://www.netraniscubadive.in",
-      "priceRange": "₹1,999 - ₹3,500",
+      "priceRange": "₹1,999 - ₹4,500",
     },
   ];
 
@@ -756,7 +756,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                     href="/intro-scuba-diving"
                     className="px-4 py-2 bg-white text-black border border-black hover:bg-[#ffd731] rounded-full transition-colors font-bold"
                   >
-                    VIP Extended Dive (₹4,500)
+                    Intro Try Dive (₹1,999)
                   </Link>
                   <Link
                     href="/how-to-reach-murudeshwar"

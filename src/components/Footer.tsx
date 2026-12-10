@@ -162,8 +162,8 @@ export default function Footer() {
               </li>
               <li>
                 <Link href="/intro-scuba-diving" className="hover:text-black hover:underline transition-colors flex items-center justify-between">
-                  <span className="font-bold">VIP Extended Dive</span>
-                  <span className="bg-[#e9ccff] text-black px-2 py-0.5 rounded-full border border-black text-[10px] font-bold">₹4,500</span>
+                  <span className="font-bold">Intro Try Dive</span>
+                  <span className="bg-[#e9ccff] text-black px-2 py-0.5 rounded-full border border-black text-[10px] font-bold">₹1,999</span>
                 </Link>
               </li>
               <li>

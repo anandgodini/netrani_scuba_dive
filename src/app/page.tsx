@@ -194,7 +194,7 @@ export default function Home() {
         "latitude": 14.0945,
         "longitude": 74.4844,
       },
-      "priceRange": "₹1999 - ₹3500",
+      "priceRange": "₹1999 - ₹4500",
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",
         "dayOfWeek": [
@@ -237,7 +237,7 @@ export default function Home() {
               "name": "VIP Extended Experience",
               "description":
                 "VIP Extended Deep Dive with 45-55 minutes of deep reef bottom time at Netrani Island, 1:1 certified divemaster, boat cruise, gear, surface snorkeling, refreshments, and free HD media.",
-              "url": "https://www.netraniscubadive.in/intro-scuba-diving",
+              "url": "https://www.netraniscubadive.in/#booking-form",
               "provider": {
                 "@type": "SportsActivityLocation",
                 "name": "Netrani Scuba Dive",
@@ -729,10 +729,10 @@ export default function Home() {
 
                   <div className="flex gap-3">
                     <Link
-                      href="/intro-scuba-diving"
+                      href="/contact"
                       className="flex-1 flex items-center justify-center bg-[#ffffff] hover:bg-[#dceeff] border border-black text-black font-bold text-xs py-3.5 px-4 rounded-full transition-transform active:scale-95 text-center uppercase tracking-[0.032em]"
                     >
-                      VIP Dive Details
+                      Enquire VIP Slot
                     </Link>
                     <a
                       href="#booking-form"
