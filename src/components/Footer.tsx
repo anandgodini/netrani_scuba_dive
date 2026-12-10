@@ -337,7 +337,7 @@ export default function Footer() {
               href="/blog/scuba-diving-murudeshwar-netrani-island-guide"
               className="px-4 py-2 rounded-full bg-[#d8efff] border border-black text-black hover:bg-[#ffd731] transition-all font-bold shadow-[2px_2px_0px_#000000]"
             >
-              Complete 2026 Netrani Guide
+              Netrani Dive Site &amp; Visibility Guide
             </Link>
             <Link
               href="/blog/scuba-dive-in-murdeshwar"

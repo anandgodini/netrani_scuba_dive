@@ -709,7 +709,7 @@ export default function ScubaDivingMurudeshwar() {
                 If scuba is your main reason for travel, choose a commonly workable season and keep a buffer day if
                 possible. For a fuller planning view, the cluster guide{" "}
                 <Link href="/blog/scuba-diving-murudeshwar-netrani-island-guide">Netrani dive-site guide</Link> covers
-                season advice and backup planning in more detail.
+                dive-site conditions, underwater visibility factors, and reef habitats in more detail.
               </p>
               <h3 className="section__title netrani-h2">Go straight to the answer you need</h3>
               <p className="service-lede service-lede--flush">
