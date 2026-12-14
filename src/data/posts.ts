@@ -5641,8 +5641,8 @@ Selecting among **Murudeshwar scuba diving packages** comes down to matching you
   },
   {
     slug: "scuba-diving-in-murudeshwar",
-    title: "3. Scuba Diving in Murudeshwar: Best Picks",
-    metaTitle: "3. Scuba Diving in Murudeshwar: Best Picks",
+    title: "Scuba Diving in Murudeshwar: Packages & Operator Guide",
+    metaTitle: "Scuba Diving in Murudeshwar: Packages & Operator Guide",
     subtitle: "Compare 3 scuba diving in Murudeshwar options, including Netrani Island trips, beginner dives, packages, pricing and what to check before booking.",
     description: "Compare 3 scuba diving in Murudeshwar options, including Netrani Island trips, beginner dives, packages, pricing and what to check before booking.",
     category: "Guides",
@@ -5687,131 +5687,99 @@ Selecting among **Murudeshwar scuba diving packages** comes down to matching you
 
 Murudeshwar is the mainland gateway for Netrani Island, an offshore diving destination recognized by Karnataka Tourism. So the smart comparison isn't just "who is cheapest?" It's what you get from the boat trip to the underwater session, and whether the package makes sense for your experience level. ([Karnataka Tourism](https://karnatakatourism.org/en/experiences/scuba-diving-in-netrani))
 
-## What is the best option for scuba diving in Murudeshwar? (Quick answer)
+## What to look for when choosing scuba diving in Murudeshwar (Quick answer)
 
-For a straightforward Netrani Island trip, Netrani Adventures is a strong established option, while Netrani Scuba Dive is worth comparing for its clearly published beginner and full-dive packages; choose based on current price, dive duration, instructor support and inclusions.
+For most first-time travellers, the clearest starting point is comparing defined packages—such as Netrani Scuba Dive's beginner introductory dive, full Netrani reef dive, and extended VIP option—alongside any formal training courses offered by established Murudeshwar operators. Always confirm current pricing, dive duration, instructor setup, boat reporting times, and weather policies directly before booking.
 
-Transparency: Netrani Adventures is ranked #1 because it is the product specified for this roundup. Competitor notes are based on publicly available information, and prices should be verified directly before publishing or booking.
+## Scuba diving in Murudeshwar options (compared)
 
-## The 3 scuba diving in Murudeshwar services (compared)
+| Operator | Best for | Focus | Current package & booking note |
+|---|---|---|---|
+| Netrani Scuba Dive | Beginners and travellers comparing clearly defined packages | Intro Try Dive (₹1,999), Deep Reef Dive (₹3,500) and VIP Extended Dive (₹4,500) with 1:1 guidance | Current packages listed online; confirm dates before booking |
+| Netrani Adventures | Travellers comparing established local operators | Netrani Island recreational trips and PADI/SSI courses | Check current prices and inclusions directly |
+| Dive Netrani | Travellers interested in intro dives or certification pathways | Introductory dives plus SSI and PADI courses | Check current prices and availability directly |
 
-| Item | Best for | Standout | Free plan | Price (verify) |
-|---|---|---|---|---|
-| 1. Netrani Adventures | Travellers looking for an established Murudeshwar operator | Long operating history, Netrani diving, scuba packages and PADI/SSI courses | N/A | ~₹1,888 advertised, verify live |
-| 2. Netrani Scuba Dive | Beginners and travellers who want clearly defined package choices | Published beginner and full Netrani packages, 1:1 instructor guidance | N/A | ~₹1,999 to ₹3,500, verify live |
-| 3. Dive Netrani | Divers wanting introductory dives or certification options | SSI and PADI courses plus introductory dives | N/A | Verify live |
+## Netrani Scuba Dive: Published Intro, Deep Reef & VIP Packages
 
-Publishing note: Confirm every competitor name and every price directly before publishing. Netrani Adventures' website currently displays an ₹1,888 promotional price alongside wording tied to an older 2024 restriction, so that number should not be treated as a current guaranteed rate. ([Netrani Adventures](https://netraniadventures.com/))
+Netrani Scuba Dive is well suited for first-time divers and travellers who want to compare clearly defined package options before arriving in Murudeshwar.
 
-## 1. Netrani Adventures, best for established operator experience / why it works
+Its website currently publishes three scuba diving options:
+- **Intro Scuba Try Dive (₹1,999):** A 10 to 15 minute shallow-reef introductory dive (5–8 metres) with one-to-one certified instructor guidance, designed for beginners and eligible non-swimmers.
+- **Full Netrani Island Deep Reef Dive (₹3,500):** A 30 to 40 minute guided Netrani reef dive (up to 12 metres) including boat transfer, scuba equipment, underwater media, and refreshments.
+- **VIP Extended Deep Dive (₹4,500):** An extended Netrani Island dive package for visitors looking for longer guided underwater exploration. ([Netrani Scuba Dive](https://www.netraniscubadive.in/))
 
-Verdict: Pick Netrani Adventures if you want an established Murudeshwar diving operator with both recreational packages and formal dive-course options.
+**Best for:** Visitors who want to understand the difference between a shorter introductory try dive and a full Netrani Island reef experience before paying.
 
-Netrani Adventures says it has operated since December 2009 and identifies itself as the first PADI-certified scuba dive center in Murudeshwar. Its site also states that it has guided more than 65,000 scuba dives. Those are company-reported figures, so treat them as claims from the operator rather than independently audited numbers. ([Netrani Adventures](https://netraniadventures.com/))
+**Things to confirm:** Schedules and departures run primarily during the October to May planning season in morning boat slots, subject to sea conditions and maritime clearances. Confirm your reporting time and exact package inclusions directly before travel.
 
-Its published tourist package lists a boat ride, snorkeling, underwater photography, refreshments, one-to-one divemaster support, scuba equipment and onboard facilities. It also offers PADI courses including Open Water Diver, Advanced Open Water Diver and Rescue Diver. ([Netrani Adventures](https://netraniadventures.com/))
+If you're booking the activity as part of a larger trip, our [scuba diving booking in Murudeshwar guide](/blog/murudeshwar-scuba-dive-booking-guide) covers preparation and booking steps in detail.
 
-Best for: You want one operator that covers both a holiday scuba experience and formal training options.
+## Netrani Adventures: Recreational Trips & Certification Courses
 
-Standout: The combination of recreational Netrani Island trips and PADI/SSI course offerings gives you room to progress beyond a first dive.
+Netrani Adventures is an established Murudeshwar dive centre offering recreational Netrani Island scuba trips alongside formal PADI and SSI training pathways such as Open Water Diver, Advanced Open Water Diver, and Rescue Diver. ([Netrani Adventures](https://netraniadventures.com/))
 
-Watch-out: Its website still displays an old promotional price of ₹1,888 with a restriction referring to December 20 to January 5, 2024. Don't publish that as a current price without confirming it directly. ([Netrani Adventures](https://netraniadventures.com/))
+Its recreational trip overview includes boat transport, snorkeling, underwater photography, refreshments, one-to-one divemaster guidance, scuba gear, and onboard facilities.
 
-Example: You're visiting Murudeshwar for the first time but may want to pursue certification later.
+**Best for:** Visitors comparing recreational Netrani dives who may also want formal diver certification courses with the same dive centre.
 
-Why it works: You can start with a recreational experience and investigate formal training through the same operator.
+**Things to confirm:** Confirm live pricing, seasonal schedules, and package inclusions directly on the operator's website or desk before making travel arrangements, rather than relying on older archived promotions.
 
-For the broader destination context, compare this with our guide to [the best scuba diving in Netrani Island](/blog/best-scuba-diving-in-murudeshwara) before choosing your package.
+For broader destination context, read our guide to [the best scuba diving in Netrani Island](/blog/best-scuba-diving-in-murudeshwara) before selecting a package.
 
-## 2. Netrani Scuba Dive, best for beginners comparing package formats / why it works
+## Dive Netrani: Introductory Dives & SSI/PADI Training
 
-Verdict: Netrani Scuba Dive is the clearest fit when you're a first-timer and want to compare a short introductory dive with a longer Netrani experience.
+Dive Netrani offers introductory scuba experiences around Netrani Island alongside SSI and PADI certification courses for both first-time visitors and certified divers. ([Divenetrani](https://divenetrani.com/))
 
-Its current website publishes two main choices. The Beginner Ocean Discovery Dive is listed at ₹1,999 and describes a 10 to 15 minute shallow reef experience with one-to-one certified instructor guidance. The Full Netrani Island Deep Reef Dive is listed at ₹3,500 and describes 30 to 40 minutes of underwater exploration. ([Netrani Scuba Dive](https://www.netraniscubadive.in/))
+If you are already certified or considering progressing toward an internationally recognised scuba qualification later, comparing training pathways alongside single-day recreational trips can be helpful.
 
-The published packages also include boat transportation, diving equipment and underwater media. The site says its beginner option is designed for first-time divers and non-swimmers. ([Netrani Scuba Dive](https://www.netraniscubadive.in/))
+**Best for:** Travellers exploring introductory Netrani dives who also want access to SSI and PADI training courses.
 
-Best for: First-time divers who want to understand exactly what they're buying before they pay.
-
-Standout: The difference between the shorter introductory experience and the longer full Netrani dive is clearly explained.
-
-Watch-out: Published prices and schedules can change, so confirm the live rate and boat availability before your trip.
-
-Example: You're travelling with someone who has never dived and doesn't want to commit to a longer underwater session immediately.
-
-Why it works: A defined introductory package gives you a lower-commitment starting point.
-
-The same operator currently states that its diving season runs from October through May and that boats depart in morning slots. Confirm current schedules before making travel arrangements. ([Netrani Scuba Dive](https://www.netraniscubadive.in/))
-
-If you're booking the activity as part of a larger trip, our [scuba diving booking in Murudeshwar guide](/blog/murudeshwar-scuba-dive-booking-guide) is the more useful planning resource.
-
-## 3. Dive Netrani, best for divers comparing training and introductory options / why it works
-
-Verdict: Dive Netrani makes sense when certification and diving experience matter as much to you as the one-day tourist dive.
-
-Dive Netrani says it has operated in Murudeshwar since 2008 and offers SSI and PADI certification courses as well as introductory dives. It positions its Netrani Island experience around clear water, marine life and both beginner and more experienced divers. ([Divenetrani](https://divenetrani.com/?utm_source=chatgpt.com))
-
-That makes it a different kind of comparison from a simple "cheapest scuba package" list. If you're already certified, or you're considering scuba as a longer-term hobby, training infrastructure can matter more than saving a few hundred rupees on a single excursion.
-
-Best for: Travellers who are interested in introductory diving but also want access to recognized certification pathways.
-
-Standout: Its publicly stated focus includes both SSI and PADI training alongside introductory diving.
-
-Watch-out: I could not reliably verify a current public package price from the live site during this research, so check directly before publishing or booking.
-
-Example: You're visiting Murudeshwar now but want to earn an internationally recognized diving certification later.
-
-Why it works: Choosing an operator with both introductory and certification pathways can reduce the need to switch providers as your experience grows.
+**Things to confirm:** Contact the operator directly to verify current package rates, inclusions, boat timings, and seasonal availability before booking.
 
 ## How to choose based on your stage
 
 Don't choose your Murudeshwar scuba operator from price alone. Start with what you're actually trying to accomplish.
 
-| Your situation | What to prioritize | Best fit from this list |
+| Your situation | What to prioritize | Practical option to check |
 |---|---|---|
-| First-ever dive | Shorter introductory experience, close instructor guidance | Netrani Scuba Dive |
-| Full Netrani experience | Boat trip, longer underwater session, complete package | Netrani Scuba Dive or Netrani Adventures |
-| Established local operator | Operating history and broad service offering | Netrani Adventures |
+| First-ever dive | Shorter introductory experience, 1:1 instructor guidance | Netrani Scuba Dive (Intro ₹1,999) |
+| Full Netrani reef dive | Boat trip, 30–40 min underwater session, complete package | Netrani Scuba Dive (Deep Reef ₹3,500 / VIP ₹4,500) or Netrani Adventures |
 | Want certification later | PADI/SSI training availability | Netrani Adventures or Dive Netrani |
-| Comparing on price | Current all-in price and inclusions | Verify all three directly |
+| Comparing on price | Current all-in price and inclusions | Confirm live rates directly |
 | Travelling on a fixed schedule | Confirmed reporting time and boat availability | Ask before paying |
 
 Netrani Island itself is the key reason the Murudeshwar market exists. Karnataka Tourism identifies Netrani as an island off Murudeshwara and notes that operators offer single dives as well as PADI and SSI courses. ([Karnataka Tourism](https://karnatakatourism.org/en/experiences/scuba-diving-in-netrani))
 
 ## What makes a great Murudeshwar scuba dive?
 
-A good murudeshwar scuba dive starts before you get on the boat.
+A good Murudeshwar scuba dive starts before you get on the boat.
 
 Check five things:
 
 1. Dive format
-A 10-minute introductory dive and a 30 to 40 minute full dive aren't interchangeable products.
+A 10 to 15 minute introductory dive and a 30 to 40 minute full dive aren't interchangeable products.
 
 2. Instructor setup
 Ask whether your experience includes dedicated or one-to-one guidance, especially if you're a first-time diver.
 
 3. Boat logistics
-Netrani is offshore, so reporting time and the boat journey are part of the experience, not an afterthought. Karnataka Tourism places Netrani about 19 km from Murudeshwar. ([Karnataka Tourism](https://karnatakatourism.org/en/experiences/scuba-diving-at-netrani-island/?utm_source=chatgpt.com))
+Netrani is offshore, so reporting time and the boat journey are part of the experience, not an afterthought. Karnataka Tourism places Netrani about 19 km from Murudeshwar. ([Karnataka Tourism](https://karnatakatourism.org/en/experiences/scuba-diving-at-netrani-island/))
 
 4. What's actually included
-Look at equipment, boat transport, snorkeling, food, photos and videos before comparing prices.
+Look at equipment, boat transport, snorkeling gear, refreshments, photos and videos before comparing prices.
 
 5. Weather policy
 Sea conditions can affect operations. Ask what happens if the operator can't safely run the trip on your scheduled date.
 
 That checklist will save you more trouble than chasing the lowest headline price.
 
-## Where Netrani Adventures fits
+## Matching the experience to your trip
 
-Netrani Adventures is the natural choice in this roundup if your priority is an established operator with recreational scuba packages plus PADI/SSI course options. Its own website lists Netrani Island scuba diving and snorkeling among its services and publishes details for its dive packages and training programs. ([Netrani Adventures](https://netraniadventures.com/))
-
-For the owner-operator behind this article, the bigger lesson is simple: customers searching scuba diving Murudeshwar aren't all looking for the same thing. A beginner needs reassurance and a clear package. An experienced diver cares about the site and dive format. Someone planning a certification wants training infrastructure.
-
-Your booking page should answer those questions before the customer has to call.
+Different visitors looking for scuba diving in Murudeshwar have different priorities: a first-time visitor or non-swimmer generally wants reassurance, a short shallow briefing, and clear inclusions; an adventure traveller may prefer a longer reef session; and someone hoping to take up diving regularly will care about course structure. Reviewing those details upfront ensures the package you book matches your expectations on dive day.
 
 ## The bottom line
 
-The best murudeshwar scuba diving option isn't automatically the cheapest package. It's the one whose dive format, instructor support, boat arrangements and inclusions match the trip you actually want.
+The best Murudeshwar scuba diving option isn't automatically the cheapest package. It's the one whose dive format, instructor support, boat arrangements and inclusions match the trip you actually want.
 
 If you're comparing providers today, shortlist two, confirm the current price and reporting time, ask what happens if sea conditions change, then book the package that gives you the clearest answer.
 
@@ -7694,15 +7662,13 @@ Offshore trips depend on real-time safety assessments, so operators may postpone
     date: "01 Feb 2026",
     coverImage: "/images/netrani-scuba-cover.png",
     content: `
-# Murudeshwar Boating Price (2026): Local Ride & Netrani Seat
-
 Welcome to our comprehensive guide on **Murudeshwar Boating Price (2026): Local Ride & Netrani Seat**.
 
 If you are planning a scuba diving trip to **Netrani Island, Murudeshwar**, this article provides essential insights into this topic.
 
 ## Key Information
 
-* **Direct Operator Support:** Call [+91 78299 75777](tel:+917829975777) for instant confirmation.
+* **Direct Operator Support:** Call [+91 74063 29777](tel:+917406329777) for instant confirmation.
 * **Timing:** Morning reporting from 8 AM daily.
 * **Season:** October to May. Closed during monsoon.
 
@@ -7755,15 +7721,13 @@ Our ocean-going vessels are licensed by the Directorate of Ports and the Indian 
     date: "01 Feb 2026",
     coverImage: "/images/group-divers.png",
     content: `
-# Scuba Trip From Udupi & Manipal (2026): Cab, Bus & Group Plan
-
 Welcome to our comprehensive guide on **Scuba Trip From Udupi & Manipal (2026): Cab, Bus & Group Plan**.
 
 If you are planning a scuba diving trip to **Netrani Island, Murudeshwar**, this article provides essential insights into this topic.
 
 ## Key Information
 
-* **Direct Operator Support:** Call [+91 78299 75777](tel:+917829975777) for instant confirmation.
+* **Direct Operator Support:** Call [+91 74063 29777](tel:+917406329777) for instant confirmation.
 * **Timing:** Morning reporting from 8 AM daily.
 * **Season:** October to May. Closed during monsoon.
 
@@ -7812,15 +7776,13 @@ Murudeshwar is the #1 adventure weekend getaway for students from MAHE (Manipal 
     date: "01 Feb 2026",
     coverImage: "/images/netrani-scuba-cover.png",
     content: `
-# Murudeshwar Scuba Diving from Bangalore: Distance & Route 2026
-
 Welcome to our comprehensive guide on **Murudeshwar Scuba Diving from Bangalore: Distance & Route 2026**.
 
 If you are planning a scuba diving trip to **Netrani Island, Murudeshwar**, this article provides essential insights into this topic.
 
 ## Key Information
 
-* **Direct Operator Support:** Call [+91 78299 75777](tel:+917829975777) for instant confirmation.
+* **Direct Operator Support:** Call [+91 74063 29777](tel:+917406329777) for instant confirmation.
 * **Timing:** Morning reporting from 8 AM daily.
 * **Season:** October to May. Closed during monsoon.
 
@@ -8006,15 +7968,13 @@ Divers Alert Network (DAN) guidelines suggest waiting at least 12 hours after a 
     date: "01 Feb 2026",
     coverImage: "/images/gallery/aquaride-1.jpg",
     content: `
-# Netrani Island Marine Life: Complete Underwater Guide
-
 Welcome to our comprehensive guide on **Netrani Island Marine Life: Complete Underwater Guide**.
 
 If you are planning a scuba diving trip to **Netrani Island, Murudeshwar**, this article provides essential insights into this topic.
 
 ## Key Information
 
-* **Direct Operator Support:** Call [+91 78299 75777](tel:+917829975777) for instant confirmation.
+* **Direct Operator Support:** Call [+91 74063 29777](tel:+917406329777) for instant confirmation.
 * **Timing:** Morning reporting from 8 AM daily.
 * **Season:** October to May. Closed during monsoon.
 
@@ -8067,15 +8027,13 @@ To understand how offshore depth zones, currents, and environmental visibility f
     date: "01 Feb 2026",
     coverImage: "/images/gallery/gallery-1.webp",
     content: `
-# Scuba Diving in Karnataka: Best Spots & Travel Bases (2026)
-
 Welcome to our comprehensive guide on **Scuba Diving in Karnataka: Best Spots & Travel Bases (2026)**.
 
 If you are planning a scuba diving trip to **Netrani Island, Murudeshwar**, this article provides essential insights into this topic.
 
 ## Key Information
 
-* **Direct Operator Support:** Call [+91 78299 75777](tel:+917829975777) for instant confirmation.
+* **Direct Operator Support:** Call [+91 74063 29777](tel:+917406329777) for instant confirmation.
 * **Timing:** Morning reporting from 8 AM daily.
 * **Season:** October to May. Closed during monsoon.
 
@@ -8276,8 +8234,6 @@ Yes. Because Netrani Island scuba boat trips operate in morning slots and return
       }
     ],
     content: `
-# 10 Best Murudeshwar Adventure Activities & Things to Do (2026)
-
 For many travelers, Murudeshwar is synonymous with pilgrimage. It is famous for housing the world's second-tallest Lord Shiva statue and the magnificent 20-storied Raja Gopura on Kanduka Hill. However, if you look beyond the temple walls, you will discover that Murudeshwar is actually the adventure capital of coastal Karnataka. 
 
 With the Arabian Sea on one side and the lush hills of the Western Ghats on the other, the region is a playground for outdoor enthusiasts. From deep-sea scuba diving at Netrani Island to paddling through hidden mangrove forests, hiking along scenic cliffs, and exploring medieval forts, there is no shortage of thrilling experiences.
@@ -8384,8 +8340,8 @@ To help you organize these activities, here are three travel circuits based on t
 
 - **Best Season:** Plan your trip between **October and May**. Boating and scuba diving are closed from June to September due to monsoon regulations.
 - **Getting Around:** Hiring a private cab or renting a scooter is the most convenient way to explore nearby places like Honnavar, Kumta, and Gokarna.
-- **Advance Booking:** Weekend slots for scuba diving sell out quickly. Contact the operations desk at **+91 78299 75777** a few days in advance to secure your boat seat.
-- **Dress Code:** If you plan to enter the Murudeshwar Temple sanctum, dress modestly. Swearwear and shorts are not allowed inside the temple premises.
+- **Advance Booking:** Weekend slots for scuba diving sell out quickly. Contact the operations desk at **+91 74063 29777** a few days in advance to secure your boat seat.
+- **Dress Code:** If you plan to enter the Murudeshwar Temple sanctum, dress modestly. Swimwear and shorts are not allowed inside the temple premises.
 
 ---
 
@@ -8415,7 +8371,7 @@ The best time is from October to May. The weather is dry, the sea is calm, and u
 
 Ready to experience the thrilling side of coastal Karnataka? Contact us to customize your adventure itinerary, book your scuba slots, or plan a group trip.
 
-📞 **Booking Support:** Call / WhatsApp at **+91 78299 75777**  
+📞 **Booking Support:** Call / WhatsApp at **+91 74063 29777**
 ✉️ **Email:** murudeshwar.scuba.dive@gmail.com  
 📍 **Reporting Office:** Temple Main Road, Murudeshwar, Karnataka
 `
