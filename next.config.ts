@@ -256,6 +256,21 @@ const nextConfig: NextConfig = {
         destination: "/blog/scuba-dive-in-murdeshwar",
         permanent: true,
       },
+      {
+        source: "/blog/scuba-diving-near-gokarna",
+        destination: "/blog/gokarna-to-murudeshwar-travel-guide",
+        permanent: true,
+      },
+      {
+        source: "/blog/scuba-spirit-murudeshwar",
+        destination: "/blog/netrani-island-scuba-diving",
+        permanent: true,
+      },
+      {
+        source: "/blog/murudeshwar-scuba-diving-operator",
+        destination: "/blog/murudeshwar-scuba-diving-complete-guide-netrani-island",
+        permanent: true,
+      },
     ];
   },
 };

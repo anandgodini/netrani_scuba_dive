@@ -6046,22 +6046,19 @@ During busy holidays and weekends, diving slots may become limited. Advance book
 
 ## How to Choose a Scuba Diving Operator in Murudeshwar
 
-Price should not be the only factor when choosing a diving operator.
+Price should not be the only factor when choosing a diving operator. Different booking desks and travel resellers operate around Murudeshwar, so taking a few minutes to verify credentials, equipment standards, boat arrangements, and total inclusions helps you avoid surprises on dive day.
 
-Before booking, consider:
+Before booking, confirm these key details directly:
 
-* Instructor qualifications
-* Safety procedures
-* Equipment condition
-* Customer reviews
-* Package inclusions
-* Boat arrangements
-* Communication before the activity
-* Weather and cancellation policy
+* **Instructor credentials and supervision setup:** Verify that the dive professionals supervising beginners hold active certifications from recognised training agencies such as **PADI** or **SSI**, and confirm whether first-timers and non-swimmers receive **1-on-1 underwater guidance** rather than unassisted group descents.
+* **Direct dive operator vs. third-party intermediary:** Clarify whether you are booking directly with the operational dive team or through a local travel agent or ticket reseller, and confirm who manages the boat, diving gear, and morning reporting coordination.
+* **Equipment maintenance and air-supply checks:** Ask whether wetsuits, silicone masks, buoyancy control devices (BCDs), and regulators are regularly inspected and serviced, and verify cylinder testing and clean breathing-air procedures.
+* **Boat safety readiness:** Check what safety provisions are carried aboard for the offshore Netrani trip—such as life jackets, first aid supplies, emergency oxygen, and marine communication gear—and review our [Murudeshwar scuba diving safety guide](/blog/murudeshwar-scuba-diving-safety).
+* **All-in package price and media inclusions:** Confirm whether round-trip boat transfers, scuba gear rental, instructor supervision, refreshments, and underwater photos or videos are included in the quoted rate or charged separately.
+* **Customer reviews and pre-trip communication:** Look for transparent communication regarding reporting points, eligibility rules, and realistic schedule expectations.
+* **Weather, postponement, and cancellation terms:** Verify how rescheduling or refunds work if Arabian Sea conditions prevent safe departure (see our [booking and cancellation terms](/terms)).
 
-Ask questions if anything about the package or activity is unclear.
-
-A professional operator should be able to explain the experience, requirements and safety procedures before you book.
+Ask questions if anything about the package or activity is unclear. A professional operator should clearly explain the experience, participant requirements, reporting instructions, and safety procedures before you book.
 
 ## Murudeshwar Scuba Diving for Couples, Friends and Families
 
@@ -6138,8 +6135,6 @@ You can contact a local diving operator, check the available packages, confirm t
 ### Do I need previous diving experience?
 
 No previous experience is required for many introductory scuba diving packages. A briefing and basic instructions are provided before the dive.
-
-👉
 
 ## Book Your Murudeshwar Scuba Diving Experience
 
@@ -6331,7 +6326,7 @@ If someone in your group prefers staying at the surface rather than breathing fr
 
 ## Questions to Ask Before Booking an Operator
 
-Review our [scuba diving operator guide](/blog/murudeshwar-scuba-diving-operator) and [step-by-step Murudeshwar booking guide](/blog/murudeshwar-scuba-dive-booking-guide) before paying, and verify these key questions directly:
+Review our [complete Murudeshwar scuba diving guide](/blog/murudeshwar-scuba-diving-complete-guide-netrani-island) and [step-by-step Murudeshwar booking guide](/blog/murudeshwar-scuba-dive-booking-guide) before paying, and verify these key questions directly:
 
 1. **What is the total price, and what exact inclusions are covered?** (boat, equipment, supervision, photos/videos, refreshments)
 2. **What is the instructor supervision setup and safety briefing process?**
@@ -7635,61 +7630,6 @@ Our ocean-going vessels are licensed by the Directorate of Ports and the Indian 
     `
   },
   {
-    slug: "scuba-diving-near-gokarna",
-    title: "Scuba Trip From Gokarna (2026): Same-Day vs Overnight Plan",
-    description: "Complete guide on scuba trip from gokarna (2026): same-day vs overnight plan. Learn prices, timings, and rules for Murudeshwar scuba.",
-    category: "Travel",
-    tags: ["Travel", "Gokarna", "Itinerary", "Road Trip", "Netrani Island"],
-    readTime: "7 min read",
-    date: "01 Feb 2026",
-    coverImage: "/images/gallery/gallery-6.webp",
-    content: `
-# Scuba Trip From Gokarna (2026): Same-Day vs Overnight Plan
-
-Welcome to our comprehensive guide on **Scuba Trip From Gokarna (2026): Same-Day vs Overnight Plan**.
-
-If you are planning a scuba diving trip to **Netrani Island, Murudeshwar**, this article provides essential insights into this topic.
-
-## Key Information
-
-* **Direct Operator Support:** Call [+91 78299 75777](tel:+917829975777) for instant confirmation.
-* **Timing:** Morning reporting from 8 AM daily.
-* **Season:** October to May. Closed during monsoon.
-
----
-
-## Distance & Travel Logistics: Gokarna to Murudeshwar
-
-Gokarna and Murudeshwar are two of Karnataka's most famous coastal gems, separated by only **78 km** along the scenic National Highway 66 (NH 66).
-
-* **By Private Cab / Taxi:** 1.5 to 2 hours drive. One-way taxi fares range between ₹2,200 and ₹3,000.
-* **By Train (Konkan Railway):** Direct trains run between *Gokarna Road (GOK)* and *Murudeshwar (MRDW)*, taking approximately 1 hour.
-* **By KSRTC / Private Bus:** Regular buses operate along the Kumta-Honnavar-Murudeshwar highway every 20-30 minutes.
-
----
-
-## Option 1: The Same-Day Gokarna to Murudeshwar Scuba Itinerary
-
-If your base hotel is in Gokarna (Kudle Beach, Om Beach, or Gokarna town), you can comfortably complete your scuba dive in a single day:
-
-* **06:00 AM:** Depart Gokarna by cab or early morning bus via NH 66.
-* **07:45 AM:** Arrive at Murudeshwar Temple Beach and check in at the Netrani Scuba Dive desk.
-* **08:30 AM:** Board the dive boat and head to Netrani Island for your guided dive and snorkeling session.
-* **02:45 PM:** Return to Murudeshwar shore, freshen up, and collect your underwater photos and videos.
-* **03:30 PM - 05:00 PM:** Visit the Murudeshwar Temple and Raja Gopura for panoramic sunset views.
-* **05:30 PM:** Drive back to Gokarna in time for a relaxing beachside dinner at Om Beach or Kudle Beach.
-
----
-
-## Option 2: The 2-Day Gokarna + Murudeshwar Combo Plan
-
-For a more leisurely pace, combine the best of both destinations over a weekend:
-
-* **Day 1 (Gokarna):** Explore Mahabaleshwar Temple, hike the 5 beaches trail (Paradise, Half Moon, Om, Kudle, Gokarna Main), and catch the sunset at Om Beach.
-* **Day 2 (Murudeshwar):** Morning drive to Murudeshwar, complete your Netrani Island scuba dive, enjoy coastal Karavali cuisine for lunch, and explore the Shiva statue before heading onward.
-    `
-  },
-  {
     slug: "scuba-diving-near-udupi",
     title: "Scuba Trip From Udupi & Manipal (2026): Cab, Bus & Group Plan",
     metaTitle: "Scuba Trip from Udupi & Manipal (2026 Travel Guide)",
@@ -7799,59 +7739,6 @@ Murudeshwar is the most popular weekend scuba diving getaway from Bangalore. You
   * Morning: Visit nearby Honnavar backwaters (mangrove boardwalk & boating) or Mirjan Fort (40 min drive).
   * Evening: Return to Murudeshwar for dinner and board the return train (16596) at 8:45 PM.
 * **Monday Morning:** Arrive in Bangalore at 7:15 AM, refreshed and rejuvenated!
-    `
-  },
-  {
-    slug: "murudeshwar-scuba-diving-operator",
-    title: "Scuba Operator in Murudeshwar: How to Choose (2026)",
-    description: "Complete guide on scuba operator in murudeshwar: how to choose (2026). Learn prices, timings, and rules for Murudeshwar scuba.",
-    category: "Safety",
-    tags: ["Safety", "Operator", "PADI", "Certified", "Murudeshwar"],
-    readTime: "7 min read",
-    date: "01 Feb 2026",
-    coverImage: "/images/deep-dive.png",
-    content: `
-# Scuba Operator in Murudeshwar: How to Choose (2026)
-
-Welcome to our comprehensive guide on **Scuba Operator in Murudeshwar: How to Choose (2026)**.
-
-If you are planning a scuba diving trip to **Netrani Island, Murudeshwar**, this article provides essential insights into this topic.
-
-## Key Information
-
-* **Direct Operator Support:** Call [+91 78299 75777](tel:+917829975777) for instant confirmation.
-* **Timing:** Morning reporting from 8 AM daily.
-* **Season:** October to May. Closed during monsoon.
-
----
-
-## Why Choosing a Licensed Direct Operator Matters
-
-Scuba diving is an exhilarating adventure, but your safety underwater depends entirely on the expertise of your dive operator, instructor qualifications, and equipment maintenance. In Murudeshwar, several middlemen and brokers sell tickets without owning boats or certified gear.
-
-Here is what you must look for when choosing a genuine, direct dive operator:
-
-### 1. PADI Certified Divemasters & Instructors
-* Ensure the dive professionals who take you underwater hold active credentials from international training agencies like **PADI (Professional Association of Diving Instructors)** or **SSI**.
-* For beginners and non-swimmers, the instructor-to-diver ratio must be strictly **1:1**. Never accept group descents where one instructor holds multiple first-timers underwater.
-
-### 2. High-Quality Maintained Gear
-* Ask about the equipment: Are the regulators serviced annually? Are the scuba tanks hydrostatic-tested and filled with clean, multi-filtered breathing air?
-* Does the operator provide clean neoprene wetsuits, comfortable silicone masks, and properly fitted BCD buoyancy jackets?
-
-### 3. Dedicated Maritime Boats & Safety Licenses
-* Licensed operators run sea-worthy vessels equipped with emergency oxygen cylinders, first aid kits, Coast Guard compliant life jackets, and GPS/VHF communications.
-
-### 4. Transparent Inclusions (No Hidden Surprise Charges)
-* Direct operators include the boat ride, gear rental, instructor fee, and high-definition underwater photos/videos in one transparent price (Intro Dive ₹1,999 / Full Netrani Dive ₹3,500).
-
----
-
-## Why Netrani Scuba Dive is Rated #1
-
-* **Direct Booking:** You communicate directly with the operational dive desk (+91 78299 75777), eliminating broker markups.
-* **100% 1-on-1 Guidance:** Every beginner has a dedicated instructor holding them underwater throughout the dive.
-* **Complimentary HD Photo & Video Pack:** Captured with professional action cameras and transferred directly to your mobile device upon returning to shore.
     `
   },
   {
@@ -8056,57 +7943,6 @@ To understand how offshore depth zones, currents, and environmental visibility f
     `
   },
   {
-    slug: "scuba-spirit-murudeshwar",
-    title: "Scuba Spirit in Murudeshwar: Why Netrani Feels Different (2026)",
-    description: "Complete guide on scuba spirit in murudeshwar: why netrani feels different (2026). Learn prices, timings, and rules for Murudeshwar scuba.",
-    category: "Spirit",
-    tags: ["Spirit", "Experience", "Mindfulness", "Adventure", "Netrani Island"],
-    readTime: "7 min read",
-    date: "01 Feb 2026",
-    coverImage: "/images/netrani-scuba-cover.png",
-    content: `
-# Scuba Spirit in Murudeshwar: Why Netrani Feels Different (2026)
-
-Welcome to our comprehensive guide on **Scuba Spirit in Murudeshwar: Why Netrani Feels Different (2026)**.
-
-If you are planning a scuba diving trip to **Netrani Island, Murudeshwar**, this article provides essential insights into this topic.
-
-## Key Information
-
-* **Direct Operator Support:** Call [+91 78299 75777](tel:+917829975777) for instant confirmation.
-* **Timing:** Morning reporting from 8 AM daily.
-* **Season:** October to May. Closed during monsoon.
-
----
-
-## Where Spirituality Meets the Deep Blue Sea
-
-Murudeshwar holds a unique place in the hearts of travelers. On the shore stands the world's second-tallest statue of Lord Shiva (123 feet), seated atop Kanduka Hill and gazing endlessly into the horizon of the Arabian Sea.
-
-Just 19 kilometers beyond that gaze lies Netrani Island—a pristine, heart-shaped oceanic sanctuary.
-
-This striking contrast between the sacred coastal heights and the silent underwater world gives scuba diving in Murudeshwar a spirit unlike any other destination in India.
-
----
-
-## The Meditative Sensation of Scuba Diving
-
-When you descend beneath the waves at Netrani:
-
-* **The Noise of the World Fades Away:** The hum of traffic, notifications, and endless city distractions vanish instantly. The only sound you hear is the rhythmic, soothing whisper of your own breath passing through the regulator.
-* **Effortless Zero Gravity:** In water, you enter a state of neutral buoyancy. You do not feel your body weight; you hover effortlessly in three-dimensional space like an astronaut in orbit.
-* **Living Completely in the Present:** When a turtle glides past you or a school of silver barracudas encircles your field of vision, your mind enters total presence and wonder.
-
----
-
-## A Journey of Personal Discovery
-
-Many people arrive in Murudeshwar feeling nervous about the open ocean or intimidated by the thought of breathing underwater. But the moment they trust their instructor and take those first breaths below the surface, fear transforms into pure joy and self-confidence.
-
-Diving at Netrani reminds us that nature's greatest wonders are often hidden just beneath the surface—waiting for those who have the courage to dive in.
-    `
-  },
-  {
     slug: "scuba-diving-karnataka",
     title: "Scuba Diving in Karnataka: Best Spots & Travel Bases (2026)",
     description: "Complete guide on scuba diving in karnataka: best spots & travel bases (2026). Learn prices, timings, and rules for Murudeshwar scuba.",
@@ -8159,61 +7995,132 @@ Combine your scuba dive with Karnataka's most famous coastal attractions:
   },
   {
     slug: "murudeshwar-temple-travel-guide",
-    title: "Murudeshwar Temple Timings & Complete Travel Guide (2026)",
-    description: "Complete guide on murudeshwar temple timings & complete travel guide (2026). Learn prices, timings, and rules for Murudeshwar scuba.",
+    title: "Murudeshwar Temple Guide: Darshan Timings, History & Visitor Tips",
+    metaTitle: "Murudeshwar Temple Timings, Dress Code & Visitor Guide",
+    subtitle: "Plan your visit to Murudeshwar Temple on Kanduka Hill—commonly reported darshan hours, dress code expectations, Raja Gopura views, the 123-ft Shiva statue, and combining darshan with Netrani scuba trips.",
+    description: "Plan your visit to Murudeshwar Temple: commonly reported darshan hours, dress code tips, 249-ft Raja Gopura lift, Bhukailasa Cave, and Netrani scuba trip timing.",
     category: "Guides",
-    tags: ["Guides", "Temple", "Timings", "Travel", "Murudeshwar"],
-    readTime: "8 min read",
+    tags: ["Murudeshwar Temple", "Temple Timings", "Dress Code", "Raja Gopura", "Kanduka Hill", "Murudeshwar Travel"],
+    readTime: "7 min read",
     date: "01 Feb 2026",
     coverImage: "/images/gallery/gallery-6.webp",
+    faq: [
+          {
+                "question": "Where is Murudeshwar Temple located?",
+                "answer": "Murudeshwar Temple sits atop Kanduka Hill in Murudeshwar, Uttara Kannada district, Karnataka, bordered on three sides by the Arabian Sea next to Murudeshwar Beach and roughly 3 km from Murudeshwar Railway Station (MRDW)."
+          },
+          {
+                "question": "What are the usual Murudeshwar Temple darshan timings?",
+                "answer": "Commonly reported visiting windows list morning darshan from around 06:00 AM to 01:00 PM, an afternoon sanctum break from 01:00 PM to 03:00 PM, and evening darshan from 03:00 PM to 08:30 PM, with Maha Aarti typically held around midday and evening. Schedules can change on festivals or special puja days, so confirm current timings locally on arrival."
+          },
+          {
+                "question": "Is there a dress code for visiting Murudeshwar Temple?",
+                "answer": "Yes. Visitors are expected to dress modestly inside the temple premises. Sleeveless tops, shorts, and short skirts are generally restricted; traditional attire or modest full-length clothing is recommended."
+          },
+          {
+                "question": "Can visitors go up the Raja Gopura?",
+                "answer": "Yes. The 249-foot, 20-storied Raja Gopura has an elevator that takes visitors up to the 18th-floor viewing gallery overlooking the Arabian Sea, Murudeshwar Beach, and the Shiva statue. Check the counter locally for nominal ticket fees and current lift operating hours."
+          },
+          {
+                "question": "How much time should I plan for the temple complex?",
+                "answer": "Allow about 1.5 to 3 hours to cover sanctum darshan, the 123-foot Lord Shiva statue, the Raja Gopura viewing deck, and the Bhukailasa Cave Museum, with extra buffer during weekends, holidays, and evening aarti hours."
+          },
+          {
+                "question": "Can I combine Murudeshwar Temple darshan with Netrani Island scuba diving?",
+                "answer": "Yes. Because Netrani Island scuba boat trips operate in morning slots and return in the afternoon, many visitors schedule temple darshan in the late afternoon or evening after returning ashore, or split sightseeing and diving across a two-day stay."
+          }
+    ],
     content: `
-# Murudeshwar Temple Timings & Complete Travel Guide (2026)
+Perched atop Kanduka Hill and bordered on three sides by the Arabian Sea, **Murudeshwar Temple** is the spiritual heart of Murudeshwar in coastal Karnataka. Dedicated to Lord Shiva (*Sri Mridesha Linga*), the headland complex draws pilgrims and coastal travellers for sanctum darshan, sunset views along Murudeshwar Beach, the towering 123-foot Lord Shiva statue, and the 249-foot Raja Gopura.
 
-Welcome to our comprehensive guide on **Murudeshwar Temple Timings & Complete Travel Guide (2026)**.
-
-If you are planning a scuba diving trip to **Netrani Island, Murudeshwar**, this article provides essential insights into this topic.
-
-## Key Information
-
-* **Direct Operator Support:** Call [+91 78299 75777](tel:+917829975777) for instant confirmation.
-* **Timing:** Morning reporting from 8 AM daily.
-* **Season:** October to May. Closed during monsoon.
+This visitor guide brings together the temple's *Ramayana* heritage, commonly reported darshan hours, dress-code expectations, main complex landmarks, local transit tips, and practical advice on fitting a temple visit around a [Netrani Island scuba diving](/netrani-scuba-diving) trip.
 
 ---
 
-## Murudeshwar Temple Overview & History
+## Murudeshwar Temple Overview & Atma-Linga Tradition
 
-Surrounded on three sides by the Arabian Sea atop Kanduka Hill, the Murudeshwar Temple is dedicated to Lord Shiva (Sri Mridesha Linga). According to legend from the *Ramayana*, the demon king Ravana obtained the sacred *Atma-Linga* from Lord Shiva. When tricked by Lord Ganesha to place it on the ground at Gokarna, Ravana attempted to uproot it in anger. A piece of the cloth covering the Linga was flung across the coast, landing at Kanduka Hill, which became the sacred site of Murudeshwar.
+According to *Ramayana* tradition connected with Gokarna and coastal Uttara Kannada, Ravana obtained the sacred *Atma-Linga* from Lord Shiva and was instructed not to set it down before reaching Lanka. After Lord Ganesha placed the *Atma-Linga* at Gokarna, Ravana tried in anger to pull it from the earth; a piece of the cloth covering it is said to have landed on Kanduka Hill, giving rise to the sacred shrine of Murudeshwar.
 
----
-
-## Temple Timings & Pooja Schedule (2026)
-
-* **Morning Darshan:** 06:00 AM to 01:00 PM
-* **Temple Afternoon Break:** 01:00 PM to 03:00 PM (Sanctum closed for cleaning & rest)
-* **Evening Darshan:** 03:00 PM to 08:30 PM
-* **Maha Aarti:** 12:15 PM (Noon) and 07:30 PM (Evening)
+Because the hill extends right toward the surf next to Murudeshwar Beach, visitors experience ocean breezes, coastal cliffs, and active temple rituals in a single walkable waterfront complex.
 
 ---
 
-## Must-Visit Attractions Inside the Temple Complex
+## Darshan Hours, Afternoon Break & Maha Aarti Schedule
+
+Temple hours can vary during major festivals, *ekadashi*, *Shivaratri*, and special *sevas*. The schedule below reflects **commonly reported visitor timings**—always confirm current opening, queue cut-off, and *aarti* hours locally at the temple notice board on arrival:
+
+* **Commonly reported morning darshan:** Approximately **06:00 AM to 01:00 PM**
+* **Commonly reported afternoon break:** Approximately **01:00 PM to 03:00 PM** (sanctum typically closes for midday rituals and cleaning)
+* **Commonly reported evening darshan:** Approximately **03:00 PM to 08:30 PM**
+* **Commonly reported Maha Aarti:** Typically around **12:15 PM** (midday) and **07:30 PM** (evening), subject to daily temple schedule
+
+**Planning tip:** If you arrive midday, time your sanctum visit before 12:30 PM or wait for the late-afternoon reopening around 3:00 PM so you are not waiting in the afternoon closure window.
+
+---
+
+## Dress Code & Temple Etiquette
+
+Visitors entering the Murudeshwar Temple complex are expected to follow modest temple attire norms:
+
+* **Recommended attire:** Traditional Indian wear (such as sarees, salwar suits, kurtas, or dhotis) or modest full-length casual clothing.
+* **Restricted items:** Sleeveless tops, shorts, and short skirts are generally not permitted inside the sanctum and main temple courtyard.
+* **Footwear & photography:** Leave footwear at designated counters outside the main entrance, keep voices low in queue areas, and check local signage regarding phone or camera use near the inner sanctum.
+
+---
+
+## Key Landmarks Inside the Temple Complex
 
 ### 1. The 123-Foot Lord Shiva Statue
-* The second-tallest Shiva statue in the world, sculpted by master artist Kashinath and his team over two years. It is oriented so that the sun rays illuminate the deity directly throughout the day.
+Standing prominently atop Kanduka Hill facing the Arabian Sea, the massive 123-foot seated statue of Lord Shiva is Murudeshwar's best-known coastal landmark. Walk around the open plinth for wide views of the coastline and adjacent beach.
 
 ### 2. The 249-Foot Raja Gopura (20-Storied Tower)
-* One of the tallest temple gopurams in India. It is equipped with a modern elevator (lift fee approx. ₹10 per person) taking visitors directly to the **18th floor**. Large glass viewing windows offer a breathtaking 360-degree panoramic vista of the Arabian Sea, Murudeshwar Beach, and the Shiva statue.
+The 20-storied, 249-foot Raja Gopura rises above the temple entrance and is equipped with a visitor elevator ascending to the **18th-floor** viewing deck. Through its glass viewing windows, you get a sweeping panoramic view of the Arabian Sea, Murudeshwar Beach, and the Shiva statue. Check the counter on-site for nominal local lift ticket prices and current elevator hours, as access may pause during afternoon breaks or maintenance.
 
 ### 3. Bhukailasa Cave Museum
-* Located directly beneath the Shiva statue, this air-conditioned cave museum showcases life-size stone and plaster sculptures depicting the mythological legend of the Atma-Linga and Ravana. (Entry fee approx. ₹20).
+Situated directly beneath the Shiva statue complex, this indoor walk-through museum displays life-size mythological sculptures retelling the legend of Ravana, Lord Ganesha, and the *Atma-Linga*. Confirm current entry hours and nominal local ticket charges directly at the museum counter.
 
 ---
 
-## Combining Temple Darshan with Scuba Diving
+## How to Reach Murudeshwar Temple
 
-Because the scuba diving trip to Netrani Island runs from **8:30 AM to 2:45 PM**, you can seamlessly combine both experiences:
-* **Option A:** Take early morning temple darshan between 6:30 AM and 7:45 AM before reporting for your boat dive.
-* **Option B:** Complete your scuba dive first, return to shore at 3:00 PM, freshen up, and visit the temple and Raja Gopura lift between 4:00 PM and 6:30 PM to catch the sunset and evening Maha Aarti!
+Murudeshwar lies directly off National Highway 66 (NH 66) along Karnataka's coast:
+
+* **By Rail:** Murudeshwar Railway Station (**MRDW**) is roughly **3 km** from the temple and beach complex; local auto-rickshaws wait outside the station. See our [Murudeshwar Railway Station to Temple transit guide](/blog/murudeshwar-railway-station-to-temple-transit-guide) for distance and local transfer guidance.
+* **By Road:** State KSRTC and private buses drop passengers near the Murudeshwar Highway Arch, roughly 1.5–2 km from the temple entrance. For intercity buses, trains, and airport connections, check [how to reach Murudeshwar](/how-to-reach-murudeshwar).
+* **From Gokarna:** Travellers based along Om Beach or Kudle Beach can cover the ~78 km coastal route easily—see our [Gokarna to Murudeshwar travel guide](/blog/gokarna-to-murudeshwar-travel-guide).
+
+---
+
+## Combining Temple Darshan with Netrani Island Scuba Diving
+
+Many visitors come to Murudeshwar for both pilgrimage and offshore marine adventure at Netrani Island. Because offshore dive boats operate on morning reporting slots and return in the afternoon (confirm exact reporting and return times directly with your operator, and review our [scuba diving timings guide](/blog/scuba-diving-timings)), plan around two practical options:
+
+* **Option A — Early Morning Darshan Before Diving:** If your boat check-in time permits and you stay close to the temple headland, an early visit shortly after 06:00 AM lets you complete darshan before morning scuba reporting. Do not cut it close on reporting morning—check-in delays can happen if queues are long.
+* **Option B — Post-Dive Sunset & Evening Aarti (Recommended):** Complete your Netrani Island scuba boat trip first, return to shore and freshen up in the afternoon, and visit Murudeshwar Temple, the Raja Gopura viewing deck, and the Shiva statue between 04:00 PM and evening *aarti* for cooler coastal light and sunset views.
+
+For multi-day trip planning covering the temple, scuba diving, and nearby coastal sights, read our [2-to-3-day Murudeshwar itinerary guide](/blog/ultimate-murudeshwar-itinerary-guide).
+
+---
+
+## Frequently Asked Questions
+
+### Where is Murudeshwar Temple located?
+Murudeshwar Temple sits atop Kanduka Hill in Murudeshwar, Uttara Kannada district, Karnataka, bordered on three sides by the Arabian Sea next to Murudeshwar Beach and roughly 3 km from Murudeshwar Railway Station (MRDW).
+
+### What are the usual Murudeshwar Temple darshan timings?
+Commonly reported visiting windows list morning darshan from around 06:00 AM to 01:00 PM, an afternoon sanctum break from 01:00 PM to 03:00 PM, and evening darshan from 03:00 PM to 08:30 PM, with Maha Aarti typically held around midday and evening. Schedules can change on festivals or special puja days, so confirm current timings locally on arrival.
+
+### Is there a dress code for visiting Murudeshwar Temple?
+Yes. Visitors are expected to dress modestly inside the temple premises. Sleeveless tops, shorts, and short skirts are generally restricted; traditional attire or modest full-length clothing is recommended.
+
+### Can visitors go up the Raja Gopura?
+Yes. The 249-foot, 20-storied Raja Gopura has an elevator that takes visitors up to the 18th-floor viewing gallery overlooking the Arabian Sea, Murudeshwar Beach, and the Shiva statue. Check the counter locally for nominal ticket fees and current lift operating hours.
+
+### How much time should I plan for the temple complex?
+Allow about 1.5 to 3 hours to cover sanctum darshan, the 123-foot Lord Shiva statue, the Raja Gopura viewing deck, and the Bhukailasa Cave Museum, with extra buffer during weekends, holidays, and evening aarti hours.
+
+### Can I combine Murudeshwar Temple darshan with Netrani Island scuba diving?
+Yes. Because Netrani Island scuba boat trips operate in morning slots and return in the afternoon, many visitors schedule temple darshan in the late afternoon or evening after returning ashore, or split sightseeing and diving across a two-day stay.
     `
   },
   {
@@ -8528,11 +8435,50 @@ For a cheaper and more local experience, you can take a local KSRTC bus from Gok
 
 ## Unlocking the Ultimate Coastal Adventure: Netrani Island Scuba Diving
 
-For travelers enjoying the beach life in Gokarna, taking a trip down to Murudeshwar opens the doors to an even more thrilling coastal adventure: exploring the underwater world. While Gokarna has excellent beaches for sunbathing and surfing, the water visibility near the shore is not suitable for snorkeling. However, Murudeshwar serves as the direct gateway to Netrani Island, a heart-shaped coral island located 19 kilometers off the coast.
+For travelers enjoying the beach life in Gokarna, taking a trip down to Murudeshwar opens the doors to a memorable offshore marine adventure. While Gokarna's beaches are popular for coastal walks and sunset views, sandy nearshore surf limits underwater clarity. Murudeshwar serves as the mainland departure base for [Netrani Island scuba diving](/netrani-scuba-diving), approximately 19 kilometers off the coast.
 
-Netrani Island boasts the richest coral reef ecosystem in mainland India, offering crystal-clear visibility ranging from 15 to 30 meters. By booking a professional Murudeshwar scuba diving package, Gokarna travelers can easily transition from a coastal road trip to a deep-sea diving experience. The boat excursions depart from Murudeshwar beach every morning, and certified PADI instructors guide you one-on-one, making Netrani Island scuba diving a safe and breath-taking adventure for swimmers and non-swimmers alike.
+At Netrani Island, underwater visibility and sea conditions vary naturally with wind, swell, and season, and offshore boat trips depend on daily maritime conditions and operator schedules. Boat reporting points and morning departure slots are confirmed by your dive operator upon booking (see our [scuba diving timings guide](/blog/scuba-diving-timings)), with introductory experiences offering guided 1-on-1 instructor supervision suitable for eligible beginners and non-swimmers subject to medical screening.
 
-After completing a scenic road trip along the coast and visiting the magnificent temples, wrapping up your journey with a scuba diving in Murudeshwar trip is the ultimate way to experience the wild, underwater side of Karnataka.
+---
+
+## Same-Day vs. 2-Day Scuba Trip Plan from Gokarna
+
+Because Gokarna and Murudeshwar sit just ~78 km apart along NH 66, visitors staying in Gokarna can plan a Netrani Island scuba trip either as a focused day excursion or as part of a two-day coastal circuit.
+
+### Option 1: Same-Day Gokarna to Murudeshwar Scuba Trip
+If your hotel or hostel stay is in Gokarna (such as Kudle Beach, Om Beach, or Gokarna town), you can reach Murudeshwar in time for morning dive reporting by starting early:
+
+* **Early Morning Departure from Gokarna:** Leave Gokarna early by private cab (~1.5–2 hours via NH 66) or early highway bus so you reach the operator-confirmed check-in point in Murudeshwar with a comfortable buffer before your scheduled morning reporting time.
+* **Morning–Afternoon Offshore Boat Trip:** Complete safety registration and board the boat to Netrani Island (~60–75 minutes each way, subject to sea conditions) for your guided dive and surface session, returning to shore in the afternoon.
+* **Late Afternoon Temple Visit & Evening Return:** Freshen up ashore, explore the coastal [Murudeshwar Temple complex](/blog/murudeshwar-temple-travel-guide) and Raja Gopura if time permits, and return north to Gokarna by evening cab, train (MRDW to GOK), or bus.
+
+### Option 2: The 2-Day Gokarna + Murudeshwar Combo Plan
+For a relaxed pace without an early highway start on dive morning:
+
+* **Day 1 (Gokarna):** Explore Mahabaleshwar Temple, hike the coastal trail linking Gokarna Main Beach, Kudle, Om, Half Moon, and Paradise beaches, and travel south to Murudeshwar by late afternoon or evening to stay near the temple headland.
+* **Day 2 (Murudeshwar):** Wake up already in Murudeshwar for morning dive check-in and your Netrani Island scuba session, enjoy coastal Karavali cuisine for lunch, and visit the Shiva statue and Raja Gopura before heading onward.
+
+---
+
+## Frequently Asked Questions
+
+### What is the distance between Gokarna and Murudeshwar?
+The travel distance between Gokarna and Murudeshwar is approximately 78 kilometers (48 miles) along the National Highway 66 (NH 66). It takes about 1.5 to 2 hours to drive, depending on road traffic.
+
+### Are there direct trains from Gokarna to Murudeshwar?
+Yes, there are several direct trains connecting the two towns on the Konkan Railway route. Popular trains like the Panchaganga Express and Matsyagandha Express run daily between Gokarna Road (GOK) and Murudeshwar (MRDW) stations, taking about 1 hour.
+
+### How much does a taxi cost from Gokarna to Murudeshwar?
+A one-way private taxi from Gokarna to Murudeshwar typically costs between ₹2,000 and ₹3,000, depending on the car type (hatchback vs. SUV) and seasonal demand.
+
+### What are the best places to visit between Gokarna and Murudeshwar?
+Top attractions to stop at along the way include the historic Mirjan Fort near Kumta, the scenic Apsarakonda Waterfall and hilltop park in Honnavar, the famous Honnavar Mangrove Walkway, and the ancient Idagunji Maha Ganapathi Temple.
+
+### Can I do scuba diving in Gokarna?
+There is no scuba diving available directly on the beaches of Gokarna due to sandy seabottoms and low visibility. However, you can easily travel 78 km south to Murudeshwar, which serves as the launch point for world-class scuba diving trips to Netrani Island.
+
+### Is the NH-66 road from Gokarna to Murudeshwar in good condition?
+Yes, the NH 66 section connecting Gokarna and Murudeshwar is a beautifully maintained, four-lane national highway. The drive is smooth, scenic, and well-equipped with restaurants and fuel stations.
 `
   },
   {
