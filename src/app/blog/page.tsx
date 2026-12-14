@@ -9,25 +9,22 @@ import {
 } from "@/components/SlushElements";
 
 export const metadata: Metadata = {
-  title: "Netrani Scuba Dive Guides (2026): Price, Time & Booking",
+  title: "Netrani Scuba Dive Guides: Price, Timings & Booking",
   description:
     "Price, timings, booking, age limit, travel planning, and safety guides for Murudeshwar & Netrani scuba diving.",
   keywords: [
     "netrani scuba dive guide",
     "murudeshwar scuba guide",
-    "murudeshwara scuba diving blog",
-    "netrani scuba diving tips",
-    "murudeshwar scuba price guide",
     "netrani island diving guide",
+    "murudeshwar scuba price guide",
     "scuba diving age limit murudeshwar",
-    "scuba diving timings murudeshwara",
     "best time for scuba diving in murudeshwar",
   ],
   alternates: {
     canonical: "https://www.netraniscubadive.in/blog",
   },
   openGraph: {
-    title: "Netrani Scuba Dive Guides (2026): Price, Timings, Age Limit & Booking",
+    title: "Netrani Scuba Dive Guides: Price, Timings, Age Limit & Booking",
     description:
       "Price, timings, booking, age limit, travel planning, and safety guides for Murudeshwar scuba diving.",
     url: "https://www.netraniscubadive.in/blog",
@@ -45,7 +42,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Netrani Scuba Dive Guides (2026)",
+    title: "Netrani Scuba Dive Guides",
     description:
       "Price, timings, booking, age limit, travel planning, and safety guides for Murudeshwar scuba diving.",
     images: ["/images/netrani-diver.jpg"],
@@ -78,7 +75,6 @@ export default function BlogListing() {
     "scubadive-in-netrani-island",
     "scuba-dive-in-murudeshwar-guide",
     "bulk-booking-scuba-dive-in-murdeshwar",
-    "bulk-booking-scuba-dive-in-murdeshwar",
     "murdeshwar-scuba-dive-netrani-island",
     "netrani-scuba-diving-explore-underwater-world",
     "murudeshwar-water-sports-guide",
@@ -95,7 +91,6 @@ export default function BlogListing() {
     "scuba-dive-in-murdeshwar",
     "best-time-scuba-diving-murudeshwar",
     "scuba-diving-timings",
-    "how-to-reach-murudeshwar",
     "murudeshwar-scuba-diving-price-cost",
     "scuba-diving-age-limit",
     "murudeshwar-scuba-diving-safety",

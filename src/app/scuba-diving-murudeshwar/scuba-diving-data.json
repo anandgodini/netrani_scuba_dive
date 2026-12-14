@@ -2,7 +2,7 @@
   "faqItems": [
     {
       "question": "What is the Netrani Island scuba diving price from Murudeshwar?",
-      "answer": "A current public Murudeshwar operator example starts a beginner plan at ₹3,499 and lists another plan at ₹4,499. Use ₹3,500-₹4,500 as a comparison range, not a universal tariff; boat ride, meals, media, dive time and other inclusions differ by operator and plan."
+      "answer": "Netrani Scuba Dive packages currently start at ₹1,999 per person for the Intro Scuba Try Dive (10–15 minutes underwater), ₹3,500 per person for the Netrani Island Deep Reef Dive (30–40 minutes), and ₹4,500 per person for the VIP Extended Experience (45–55 minutes), plus a ₹1,500 Non-Diver Boat Pass. Confirm exact package inclusions—boat transfer, gear, supervision, refreshments, and photos/videos—in writing before booking."
     },
     {
       "question": "Do I need to know swimming for scuba diving in Murudeshwar?",
@@ -10,11 +10,11 @@
     },
     {
       "question": "Is scuba diving at Netrani Island safe?",
-      "answer": "Scuba is an adventure activity with real risks, so it should not be described as universally 'very safe.' Verify the assigned operator and instructor credentials, medical screening, equipment checks, supervision ratio, oxygen and emergency plan, weather decision, and written cancellation terms. PADI currently lists Scuba Spirit in Murudeshwar; that listing does not verify every local operator or every booking made through this page."
+      "answer": "Scuba is an adventure activity with real risks, so it should not be described as universally 'very safe.' Verify active PADI or SSI instructor credentials, mandatory medical fitness screening, equipment inspection, 1:1 supervision arrangements, onboard emergency oxygen and first aid readiness, weather decision policies, and written cancellation terms directly before booking."
     },
     {
       "question": "What is the scuba diving price per person in Murudeshwar?",
-      "answer": "For most beginners, the scuba diving price per person in Murudeshwar (Netrani Island DSD) starts from ₹3,500. The final price depends on season, operator, and inclusions like photos/videos."
+      "answer": "Scuba diving packages with Netrani Scuba Dive start at ₹1,999 per person for the Intro Scuba Try Dive and ₹3,500 per person for the Full Netrani Island Deep Reef Dive (₹4,500 for the VIP Extended Experience). Confirm live availability and exact inclusions before booking."
     },
     {
       "question": "How do I book scuba diving in Murudeshwar?",
@@ -54,7 +54,7 @@
     },
     {
       "question": "What is the contact number for Murudeshwar scuba diving booking?",
-      "answer": "For Murudeshwar scuba diving booking support, call or WhatsApp +91 78299 75777. Share your date, number of people, swimming comfort, and whether you need boat-only, snorkeling, or scuba."
+      "answer": "For Murudeshwar scuba diving booking support, call or WhatsApp +91 74063 29777. Share your date, number of people, swimming comfort, and whether you need the Non-Diver Boat Pass, Intro Try Dive, Full Netrani Dive, or VIP Extended package."
     },
     {
       "question": "What happens if Netrani scuba diving is cancelled due to weather?",
@@ -100,7 +100,7 @@
       "url": "https://www.netraniscubadive.in/images/netrani-diver.png"
     },
     "datePublished": "2024-01-01",
-    "dateModified": "2026-08-09"
+    "dateModified": "2026-12-14"
   },
   "localBusiness": {
     "@context": "https://schema.org",
@@ -108,13 +108,13 @@
     "additionalType": "https://schema.org/SportsActivityLocation",
     "@id": "https://www.netraniscubadive.in/scuba-diving-murudeshwar#scuba",
     "name": "Netrani Scuba Dive",
-    "description": "Scuba diving in Murudeshwar at Netrani Island with beginner-friendly guidance, local coordination, and clear price support.",
+    "description": "Scuba diving in Murudeshwar at Netrani Island with beginner-friendly guidance, local coordination, and transparent packages from ₹1,999 to ₹4,500.",
     "url": "https://www.netraniscubadive.in/scuba-diving-murudeshwar",
-    "telephone": "+917829975777",
+    "telephone": "+917406329777",
     "image": "https://www.netraniscubadive.in/images/netrani-diver.png",
     "logo": "https://www.netraniscubadive.in/logo.png",
     "email": "murudeshwar.scuba.dive@gmail.com",
-    "priceRange": "₹3,500 - ₹4,500",
+    "priceRange": "₹1,999 - ₹4,500",
     "currenciesAccepted": "INR",
     "paymentAccepted": "Cash, UPI",
     "slogan": "Trusted local booking support for Netrani Island scuba slots",
@@ -123,7 +123,7 @@
     },
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Sea View Road, Near Temple",
+      "streetAddress": "Temple Main Road, Murudeshwar Beach",
       "addressLocality": "Murudeshwar",
       "addressRegion": "Karnataka",
       "postalCode": "581350",
@@ -131,8 +131,8 @@
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 14.0942,
-      "longitude": 74.484
+      "latitude": 14.0945,
+      "longitude": 74.4844
     },
     "areaServed": [
       {
@@ -171,7 +171,7 @@
     "contactPoint": [
       {
         "@type": "ContactPoint",
-        "telephone": "+917829975777",
+        "telephone": "+917406329777",
         "contactType": "booking",
         "availableLanguage": [
           "en",
@@ -185,8 +185,8 @@
     "@context": "https://schema.org",
     "@type": "Service",
     "serviceType": "Scuba Diving",
-    "name": "Netrani Island Scuba Diving (Discover Scuba Diving - DSD)",
-    "description": "Local booking and coordination support for beginner-friendly scuba diving in Murudeshwar at Netrani Island with equipment, briefing, instructor support, and underwater photos/videos.",
+    "name": "Netrani Island Scuba Diving Packages",
+    "description": "Guided scuba diving in Murudeshwar at Netrani Island including Intro Scuba Try Dive (₹1,999), Deep Reef Dive (₹3,500), and VIP Extended Experience (₹4,500).",
     "provider": {
       "@type": "LocalBusiness",
       "@id": "https://www.netraniscubadive.in/scuba-diving-murudeshwar#scuba",
@@ -199,43 +199,39 @@
     "offers": [
       {
         "@type": "Offer",
-        "name": "Netrani Boat Ride Only",
-        "price": "1200",
-        "priceCurrency": "INR",
-        "availability": "https://schema.org/InStock",
-        "url": "https://www.netraniscubadive.in/scuba-diving-murudeshwar",
-        "validFrom": "2026-08-09",
-        "description": "Boat ride option for companions who want the offshore Netrani trip without a scuba session."
-      },
-      {
-        "@type": "Offer",
-        "name": "Netrani Snorkeling",
+        "name": "Non-Diver Boat Pass",
         "price": "1500",
         "priceCurrency": "INR",
         "availability": "https://schema.org/InStock",
         "url": "https://www.netraniscubadive.in/scuba-diving-murudeshwar",
-        "validFrom": "2026-08-09",
-        "description": "Surface-level snorkeling option for families, companions, and lower-commitment water activity plans."
+        "description": "Offshore boat ride option for non-diving companions; does not include scuba diving, snorkelling equipment, or underwater media."
       },
       {
         "@type": "Offer",
-        "name": "Discover Scuba Diving (Beginner / Non-swimmer friendly)",
+        "name": "Intro Scuba Try Dive",
+        "price": "1999",
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://www.netraniscubadive.in/intro-scuba-diving",
+        "description": "Beginner-friendly 10–15 minute shallow reef scuba session (5–8 metres) with boat transfer, scuba gear, and 1:1 instructor supervision."
+      },
+      {
+        "@type": "Offer",
+        "name": "Netrani Island Deep Reef Dive",
         "price": "3500",
         "priceCurrency": "INR",
         "availability": "https://schema.org/InStock",
-        "url": "https://www.netraniscubadive.in/scuba-diving-murudeshwar",
-        "validFrom": "2026-08-09",
-        "description": "Full-day experience with boat ride, training, equipment, guided dive, and underwater photos/videos (varies by package)."
+        "url": "https://www.netraniscubadive.in/netrani-scuba-diving",
+        "description": "30–40 minute guided Netrani reef dive (up to 12 metres) with boat cruise, gear, 1:1 divemaster supervision, surface snorkeling, refreshments, and underwater photos/videos."
       },
       {
         "@type": "Offer",
-        "name": "Fun Dive / PADI Track",
-        "price": "4000",
+        "name": "VIP Extended Experience",
+        "price": "4500",
         "priceCurrency": "INR",
         "availability": "https://schema.org/InStock",
-        "url": "https://www.netraniscubadive.in/scuba-diving-murudeshwar",
-        "validFrom": "2026-08-09",
-        "description": "Certified-diver fun dive and PADI-track options depending on certification level, date, and sea conditions."
+        "url": "https://www.netraniscubadive.in/#booking-form",
+        "description": "Extended 45–55 minute Netrani deep dive with 1:1 certified divemaster guidance, boat cruise, gear, surface snorkeling, refreshments, and underwater photos/videos."
       }
     ]
   },
@@ -245,17 +241,17 @@
     "@id": "https://www.netraniscubadive.in/scuba-diving-murudeshwar#product",
     "name": "Netrani Island Scuba Diving Package",
     "image": "https://www.netraniscubadive.in/images/netrani-diver.png",
-    "description": "Beginner-friendly scuba diving package at Netrani Island, Murudeshwar. Includes boat ride, PADI instructor, briefing, equipment, and underwater media.",
+    "description": "Guided scuba diving packages at Netrani Island, Murudeshwar starting at ₹1,999 (Intro Scuba Try Dive), ₹3,500 (Deep Reef Dive), and ₹4,500 (VIP Extended Experience).",
     "brand": {
       "@type": "Brand",
-      "name": "Book Murudeshwar Scuba Diving"
+      "name": "Netrani Scuba Dive"
     },
     "offers": {
       "@type": "AggregateOffer",
       "priceCurrency": "INR",
-      "lowPrice": "3500",
+      "lowPrice": "1999",
       "highPrice": "4500",
-      "offerCount": "4",
+      "offerCount": "3",
       "seller": {
         "@type": "LocalBusiness",
         "@id": "https://www.netraniscubadive.in/scuba-diving-murudeshwar#scuba",
@@ -264,21 +260,27 @@
       "offers": [
         {
           "@type": "Offer",
-          "name": "Discover Scuba Diving (Beginner / Non-swimmer friendly)",
-          "price": "3500",
+          "name": "Intro Scuba Try Dive",
+          "price": "1999",
           "priceCurrency": "INR",
-          "url": "https://www.netraniscubadive.in/scuba-diving-murudeshwar",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-08-09"
+          "url": "https://www.netraniscubadive.in/intro-scuba-diving",
+          "availability": "https://schema.org/InStock"
         },
         {
           "@type": "Offer",
-          "name": "Fun Dive / PADI Track",
-          "price": "4000",
+          "name": "Netrani Island Deep Reef Dive",
+          "price": "3500",
           "priceCurrency": "INR",
-          "url": "https://www.netraniscubadive.in/scuba-diving-murudeshwar",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-08-09"
+          "url": "https://www.netraniscubadive.in/netrani-scuba-diving",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "VIP Extended Experience",
+          "price": "4500",
+          "priceCurrency": "INR",
+          "url": "https://www.netraniscubadive.in/#booking-form",
+          "availability": "https://schema.org/InStock"
         }
       ]
     }
@@ -335,8 +337,8 @@
   "bookingProofChecklist": [
     {
       "proofPoint": "Live price and package",
-      "confirm": "₹3,500-₹4,500 beginner scuba range, boat ride and exact media inclusion",
-      "why": "Prevents paying for a cheaper plan that excludes photos, videos, or support"
+      "confirm": "₹1,999 Intro Try Dive, ₹3,500 Deep Reef Dive, or ₹4,500 VIP option, plus boat and media inclusions",
+      "why": "Ensures your chosen package matches expected dive time, supervision, and underwater media deliverables"
     },
     {
       "proofPoint": "Operator fit",
@@ -444,68 +446,68 @@
   ],
   "pricingPlans": [
     {
-      "badge": "Relaxed",
-      "title": "Boat Ride Only",
-      "price": "₹1,200 - ₹1,500",
-      "priceNote": "No dive session",
-      "desc": "A planning option for companions considering an offshore boat outing around Netrani without scuba. Landing on the island is prohibited; confirm whether boat-only passengers are accepted.",
+      "badge": "Non-Diver",
+      "title": "Non-Diver Boat Pass",
+      "price": "₹1,500",
+      "priceNote": "Offshore boat cruise only",
+      "desc": "For companions joining the Netrani Island boat cruise without scuba diving. Does not include scuba diving, snorkelling equipment, or underwater photos/videos; confirm seat availability and eligibility beforehand.",
       "features": [
-        "Offshore ride only",
-        "No scuba briefing needed",
-        "Good for mixed groups"
+        "Round-trip boat ride",
+        "Life jacket safety support",
+        "No scuba or snorkel gear"
       ],
-      "ctaLink": "https://wa.me/917829975777?text=Hi!%20Please%20share%20boat-only%20Netrani%20trip%20details.",
-      "ctaText": "Ask Boat Option"
+      "ctaLink": "https://wa.me/917406329777?text=Hi!%20Please%20share%20Non-Diver%20Boat%20Pass%20details.",
+      "ctaText": "Ask Boat Pass"
     },
     {
-      "badge": "Easy Start",
-      "title": "Snorkeling",
-      "price": "₹1,500 - ₹2,000",
-      "priceNote": "Lower-commitment water option",
-      "desc": "A planning option for eligible non-divers who want a surface activity. Confirm swimming or water-comfort requirements and supervision.",
+      "badge": "Starter",
+      "title": "Intro Scuba Try Dive",
+      "price": "₹1,999",
+      "priceNote": "10–15 min shallow reef dive",
+      "desc": "Entry-level scuba experience (5–8 metres) tailored for beginners and eligible non-swimmers testing scuba for the first time.",
       "features": [
-        "Surface-level activity",
-        "Life jacket support",
-        "Lower spend than scuba"
+        "Round-trip boat transfer",
+        "1:1 instructor, gear & briefing",
+        "Complimentary HD photos & videos"
       ],
-      "ctaLink": "https://wa.me/917829975777?text=Hi!%20Please%20share%20Netrani%20snorkeling%20timings%20and%20price.",
-      "ctaText": "Check Snorkeling"
+      "ctaLink": "https://wa.me/917406329777?text=Hi!%20Please%20share%20Intro%20Scuba%20Try%20Dive%20(1999)%20details.",
+      "ctaText": "Enquire Intro Dive"
     },
     {
       "badge": "Most Popular",
-      "title": "Discover Scuba",
-      "price": "₹3,500 - ₹4,500",
-      "priceNote": "Most booked first-timer package",
-      "desc": "The standard beginner plan for Murudeshwar visitors who want the full Netrani experience.",
+      "title": "Netrani Deep Reef Dive",
+      "price": "₹3,500",
+      "priceNote": "30–40 min deep reef dive",
+      "desc": "Our flagship Netrani Island package (up to 12 metres) for beginners and adventure travellers seeking full reef exploration.",
       "features": [
-        "Confirm boat + gear + training",
-        "Confirm supervision and skills",
-        "Confirm media deliverables"
+        "30–40 min underwater session",
+        "1:1 instructor, gear & boat",
+        "Snorkeling, snacks & HD media"
       ],
-      "ctaLink": "https://wa.me/917829975777?text=I%20want%20to%20book%20Scuba%20Diving",
+      "ctaLink": "https://wa.me/917406329777?text=I%20want%20to%20book%20Scuba%20Diving",
       "ctaText": "Check Scuba Slot",
       "featured": true,
-      "ctaSubtext": "For eligible beginners after health and water-comfort checks."
+      "ctaSubtext": "For eligible beginners (10–59 yrs) after medical screening."
     },
     {
-      "badge": "Advanced",
-      "title": "Fun Dive / PADI Track",
-      "price": "₹4,000 - ₹25,000+",
-      "priceNote": "Certified dives to full courses",
-      "desc": "Best when you already know your certification level or want a multi-day dive path.",
+      "badge": "Extended",
+      "title": "VIP Extended Experience",
+      "price": "₹4,500",
+      "priceNote": "45–55 min extended deep dive",
+      "desc": "Extended deep-reef bottom time at Netrani Island with personalized 1:1 divemaster supervision and full media coverage.",
       "features": [
-        "1-tank and 2-tank dives",
-        "PADI course options",
-        "Certification-dependent"
+        "45–55 min bottom time",
+        "1:1 PADI/SSI divemaster",
+        "Boat, gear, snacks & HD media"
       ],
-      "ctaLink": "https://wa.me/917829975777?text=Hi!%20Please%20share%20fun-dive%20and%20PADI%20course%20options%20for%20Netrani.",
-      "ctaText": "Ask Advanced Options"
+      "ctaLink": "https://wa.me/917406329777?text=Hi!%20Please%20share%20VIP%20Extended%20Experience%20(4500)%20slots.",
+      "ctaText": "Enquire VIP Slot"
     }
   ],
   "quickFacts": [
     {
       "label": "Starting price",
-      "value": "₹3,500 per person"
+      "value": "₹1,999 Intro Try Dive / ₹3,500 Full Netrani Dive"
     },
     {
       "label": "Trip type",
@@ -629,16 +631,6 @@
       "href": "https://blog.padi.com/discover-scuba-diving-faqs/",
       "linkText": "PADI's Discover Scuba Diving FAQ",
       "text": "supports the minimum age of 10, water-comfort requirement and medical questionnaire. It does not approve a specific Netrani participant or operator."
-    },
-    {
-      "href": "https://www.padi.com/dive-center/india/scuba-spirit/",
-      "linkText": "PADI's Murudeshwar centre directory",
-      "text": "lists Scuba Spirit. It does not prove that every package sold locally is operated by that centre."
-    },
-    {
-      "href": "https://dolphindive.net/",
-      "linkText": "Dolphin Dive's current public page",
-      "text": "shows ₹3,499 and ₹4,499 examples with different inclusions. It supports the “from ₹3,500” comparison point, not a universal market tariff."
     },
     {
       "href": "https://karnatakatourism.org/en/destinations/gokarna",

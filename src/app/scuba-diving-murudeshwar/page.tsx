@@ -7,9 +7,9 @@ import pageData from "./scuba-diving-data.json";
 import { InflatableRibbon, DiverMaskSticker, TankSticker, StarfishSticker } from "@/components/SlushElements";
 
 export const metadata: Metadata = {
-  title: "Netrani Scuba Diving Price ₹3,500 | Murudeshwar Booking",
+  title: "Netrani Scuba Diving Price from ₹1,999 | Murudeshwar Booking",
   description:
-    "Check Netrani scuba diving from Murudeshwar from ₹3,500. Compare inclusions, operator credentials, eligibility, booking steps and weather terms.",
+    "Check Netrani scuba diving in Murudeshwar starting at ₹1,999 (Intro Try Dive) and ₹3,500 (Deep Reef Dive). Compare inclusions, eligibility, and booking steps.",
   keywords: [
     "scuba diving in murudeshwar",
     "murudeshwar scuba diving price",
@@ -28,9 +28,9 @@ export const metadata: Metadata = {
     canonical: "https://www.netraniscubadive.in/scuba-diving-murudeshwar",
   },
   openGraph: {
-    title: "Netrani Scuba Diving Price ₹3,500 | Netrani Scuba Dive",
+    title: "Netrani Scuba Diving Price from ₹1,999 | Netrani Scuba Dive",
     description:
-      "Check Netrani scuba diving from Murudeshwar from ₹3,500 with inclusion, operator, eligibility, booking and weather-policy checks.",
+      "Check Netrani scuba diving in Murudeshwar starting at ₹1,999 (Intro Try Dive) and ₹3,500 (Deep Reef Dive) with inclusion, eligibility, and booking checks.",
     url: "https://www.netraniscubadive.in/scuba-diving-murudeshwar",
     siteName: "Netrani Scuba Dive",
     locale: "en_IN",
@@ -46,9 +46,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Netrani Scuba Diving Price ₹3,500 | Netrani Scuba Dive",
+    title: "Netrani Scuba Diving Price from ₹1,999 | Netrani Scuba Dive",
     description:
-      "Netrani scuba from ₹3,500 with inclusion, operator, eligibility, booking and weather-policy checks.",
+      "Netrani scuba from ₹1,999 Intro Try Dive & ₹3,500 Deep Reef Dive with inclusion, eligibility, booking and weather-policy checks.",
     images: ["/images/netrani-diver.png"],
   },
 };
@@ -114,35 +114,36 @@ export default function ScubaDivingMurudeshwar() {
               <i className="ri-shield-check-line" aria-hidden="true"></i>
               <span>Compare Credentials, Eligibility &amp; Inclusions</span>
             </div>
-            <h1 className="service-hero__title">Scuba Diving in Murudeshwar from ₹3,500: Netrani Booking &amp; Slots</h1>
+            <h1 className="service-hero__title">Scuba Diving in Murudeshwar from ₹1,999: Netrani Booking &amp; Slots</h1>
             <p className="service-hero__subtitle">
-              <strong>Scuba diving in Murudeshwar</strong> at Netrani starts from{" "}
-              <strong>about ₹3,500 per person</strong> in a current public beginner-plan example. Inclusions vary: do not
-              assume the boat, food, equipment, dive, media or transfer is covered until it appears in your written quote.
-              Use this page to compare a current slot, operator and eligibility requirements. For a detailed price
-              comparison, jump to{" "}
+              <strong>Scuba diving in Murudeshwar</strong> at Netrani Island starts at{" "}
+              <strong>₹1,999 for the Intro Scuba Try Dive</strong> and{" "}
+              <strong>₹3,500 for the Full Netrani Deep Reef Dive</strong> (up to{" "}
+              <strong>₹4,500 for the VIP Extended Experience</strong>). Inclusions differ by package, so confirm your
+              boat transfer, equipment, dive time, media coverage, and weather policy in writing. For a detailed
+              comparison, see{" "}
               <Link href="/blog/murudeshwar-scuba-diving-packages">Murudeshwar scuba packages</Link>.
             </p>
             <div className="service-hero__actions">
               <a
-                href="https://wa.me/917829975777?text=I%20want%20to%20book%20Scuba%20Diving"
+                href="https://wa.me/917406329777?text=I%20want%20to%20book%20Scuba%20Diving"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-3d btn-3d--red"
               >
                 <i className="ri-whatsapp-line" aria-hidden="true"></i> Check Price &amp; Slots
               </a>
-              <a href="tel:+917829975777" className="btn-3d netrani-btn-blue">
+              <a href="tel:+917406329777" className="btn-3d netrani-btn-blue">
                 <i className="ri-phone-line" aria-hidden="true"></i> Call for Price
               </a>
             </div>
             <div className="service-hero__phone">
-              <i className="ri-phone-fill" aria-hidden="true"></i>+91 78299 75777
+              <i className="ri-phone-fill" aria-hidden="true"></i>+91 74063 29777
             </div>
             <div className="netrani-trust-strip" aria-label="Netrani scuba booking trust points">
               <div className="netrani-trust-item">
-                <strong>₹3,500+</strong>
-                <span>beginner scuba slots</span>
+                <strong>₹1,999+</strong>
+                <span>Intro &amp; Deep Reef slots</span>
               </div>
               <div className="netrani-trust-item">
                 <strong>PADI</strong>
@@ -176,14 +177,14 @@ export default function ScubaDivingMurudeshwar() {
                 <div className="netrani-banner__text">
                   <h2>Netrani scuba diving price, slots, and 1-on-1 support</h2>
                   <p>
-                    A current public operator example supports the “from ₹3,500” starting point. Before paying, confirm
-                    the assigned operator, participant eligibility, instructor supervision, equipment, briefing, exact
-                    inclusions and weather terms. A 1-on-1 instructor ratio is not universal and must appear in your
-                    written confirmation if promised.
+                    Packages range from ₹1,999 for the Intro Scuba Try Dive (10–15 minutes) to ₹3,500 for the Full
+                    Netrani Deep Reef Dive (30–40 minutes) and ₹4,500 for the VIP Extended Experience. Before booking,
+                    confirm participant age/medical eligibility, instructor supervision, boat timing, exact inclusions,
+                    and weather-rescheduling terms.
                   </p>
                 </div>
                 <a
-                  href="https://wa.me/917829975777?text=I%20want%20to%20book%20Scuba%20Diving"
+                  href="https://wa.me/917406329777?text=I%20want%20to%20book%20Scuba%20Diving"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-3d btn-3d--red btn-3d--sm"
@@ -221,18 +222,10 @@ export default function ScubaDivingMurudeshwar() {
                 operator fit, media delivery, meeting point, and weather or reschedule rule in writing.
               </p>
               <p className="service-note">
-                <strong>Source check (9 August 2026):</strong> the starting point is supported by a current public
-                operator page showing ₹3,499 and ₹4,499 examples with different inclusions. PADI's official centre
-                directory currently lists Scuba Spirit in Murudeshwar, but that does not validate every seller or
-                guarantee which centre will fulfil a booking. Check the{" "}
-                <a href="https://dolphindive.net/" target="_blank" rel="noopener noreferrer">
-                  current operator example
-                </a>{" "}
-                and the{" "}
-                <a href="https://www.padi.com/dive-center/india/scuba-spirit/" target="_blank" rel="noopener noreferrer">
-                  PADI centre listing
-                </a>
-                , then verify your assigned operator in writing.
+                <strong>Pre-booking verification:</strong> Always confirm your assigned dive operator, active PADI or
+                SSI instructor credentials, underwater session duration, exact equipment and media inclusions, morning
+                reporting point at Temple Main Road, and weather-cancellation policy in writing before paying your
+                advance deposit.
               </p>
               <div className="service-table-wrap">
                 <table className="service-table" aria-label="Netrani scuba booking proof checklist">
@@ -265,7 +258,7 @@ export default function ScubaDivingMurudeshwar() {
               </div>
               <div className="service-hero__actions">
                 <a
-                  href="https://wa.me/917829975777?text=I%20want%20to%20book%20Scuba%20Diving"
+                  href="https://wa.me/917406329777?text=I%20want%20to%20book%20Scuba%20Diving"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-3d btn-3d--red"
@@ -438,8 +431,9 @@ export default function ScubaDivingMurudeshwar() {
               ))}
             </div>
             <p className="pricing-section__note">
-              Only the roughly ₹3,500 beginner starting point was matched to a current public operator example. Other
-              retained bands are planning examples; confirm live rates, operator, eligibility and every inclusion.
+              Listed prices reflect Netrani Scuba Dive&apos;s current package tiers (₹1,500 Non-Diver Boat Pass, ₹1,999
+              Intro Try Dive, ₹3,500 Deep Reef Dive, and ₹4,500 VIP Extended Experience). Confirm live slot availability,
+              medical/age eligibility (10–59 years), and exact inclusions before booking.
             </p>
           </section>
         </div>
@@ -509,10 +503,11 @@ export default function ScubaDivingMurudeshwar() {
             <div className="service-card__body">
               <p className="service-lede service-lede--flush">
                 When people search for <strong>scuba diving in Murudeshwar</strong>, they are usually looking for Netrani
-                Island. For most beginners, the typical <strong>Murudeshwar scuba diving price</strong> is{" "}
-                <strong>₹3,500 to ₹4,500 per person</strong>, depending on inclusions. Netrani (also called Pigeon Island)
-                is offshore, and your scuba day is built around a morning boat departure, training, and a guided dive
-                session.
+                Island. Current Netrani Scuba Dive packages start at <strong>₹1,999 per person</strong> for the{" "}
+                <Link href="/intro-scuba-diving">Intro Scuba Try Dive</Link> and <strong>₹3,500 to ₹4,500 per person</strong>{" "}
+                for the <Link href="/netrani-scuba-diving">Full Netrani Island Dive &amp; VIP packages</Link>. Netrani (also
+                called Pigeon Island) is offshore, and your scuba day is built around a morning boat departure,
+                training, and a guided dive session.
               </p>
               <p className="service-lede service-lede--spaced">
                 If you are comparing results for <strong>scuba diving Murudeshwar</strong>,{" "}
@@ -800,16 +795,16 @@ export default function ScubaDivingMurudeshwar() {
                 experience, not a certification course. You get training and a supervised dive with an instructor.
               </p>
               <p className="service-lede service-lede--spaced">
-                Quick answer: most people pay <strong>₹3,500 to ₹4,500 per person</strong> for beginner scuba diving in
-                Murudeshwar. On this page, we explain price the way a traveller can actually use it: per person, what is
-                included, and what changes the final cost.
+                Quick answer: packages range from <strong>₹1,999 per person</strong> for the Intro Scuba Try Dive
+                (10–15 minutes) to <strong>₹3,500–₹4,500 per person</strong> for Full Netrani Island Deep Reef and VIP
+                dives. Below is what is covered in each tier and what to confirm before paying.
               </p>
               <div className="service-table-wrap">
                 <table className="service-table" aria-label="Scuba diving price per person in Murudeshwar">
                   <thead>
                     <tr>
                       <th scope="col">Package type</th>
-                      <th scope="col">Typical price (per person)</th>
+                      <th scope="col">Current price (per person)</th>
                       <th scope="col">Best for</th>
                       <th scope="col">Includes</th>
                     </tr>
@@ -817,19 +812,27 @@ export default function ScubaDivingMurudeshwar() {
                   <tbody>
                     <tr>
                       <td>
-                        <strong>DSD (Beginner)</strong>
+                        <strong>Intro Scuba Try Dive</strong>
                       </td>
-                      <td>₹3,500 to ₹4,500</td>
-                      <td>Eligible first-timers after health, water-comfort and skills checks</td>
-                      <td>Confirm boat + training + equipment + guided dive + media; plans vary</td>
+                      <td>₹1,999</td>
+                      <td>First-timers &amp; eligible non-swimmers wanting a 10–15 min shallow dive (5–8m)</td>
+                      <td>Boat transfer, briefing, scuba gear, 1:1 certified instructor &amp; HD photos/videos</td>
                     </tr>
                     <tr>
                       <td>
-                        <strong>Premium / Add-ons</strong>
+                        <strong>Full Netrani Deep Reef Dive</strong>
                       </td>
-                      <td>Varies by inclusion</td>
-                      <td>Travellers comparing media or group-size add-ons</td>
-                      <td>May offer extra media or smaller groups; require a written deliverable</td>
+                      <td>₹3,500</td>
+                      <td>Eligible beginners &amp; travellers wanting 30–40 min up to 12m</td>
+                      <td>Boat cruise, gear, 1:1 guidance, surface snorkeling, snacks &amp; HD media</td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <strong>VIP Extended Experience</strong>
+                      </td>
+                      <td>₹4,500</td>
+                      <td>Travellers wanting 45–55 min extended deep reef time</td>
+                      <td>Boat cruise, gear, 1:1 divemaster, surface snorkeling, snacks &amp; HD media</td>
                     </tr>
                   </tbody>
                 </table>
@@ -848,7 +851,7 @@ export default function ScubaDivingMurudeshwar() {
               </p>
               <div className="service-stack text-center">
                 <a
-                  href="https://wa.me/917829975777?text=I%20want%20to%20book%20Scuba%20Diving"
+                  href="https://wa.me/917406329777?text=I%20want%20to%20book%20Scuba%20Diving"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-3d btn-3d--red service-btn-center"
@@ -857,8 +860,8 @@ export default function ScubaDivingMurudeshwar() {
                 </a>
                 <p className="service-note mt-2">
                   Prefer a call?{" "}
-                  <a href="tel:+917829975777" className="external-link">
-                    +91 78299 75777
+                  <a href="tel:+917406329777" className="external-link">
+                    +91 74063 29777
                   </a>
                   .
                 </p>
@@ -978,17 +981,17 @@ export default function ScubaDivingMurudeshwar() {
         <div className="service-container">
           <header className="mb-12 text-center">
             <span className="section__subtitle">Package</span>
-            <h2 className="section__title">Discover Scuba Diving (DSD)</h2>
+            <h2 className="section__title">Full Netrani Deep Reef Dive (DSD)</h2>
             <p className="section__description">
-              A first-experience option for eligible beginners. Allow much of the day and use the assigned operator's
-              written reporting and return schedule.
+              Full Netrani Island reef experience (30–40 minutes up to 12 metres) for eligible beginners. Allow much of
+              the day and use your confirmed reporting and return schedule.
             </p>
           </header>
           <div className="service-card">
             <div className="service-price-card__head service-price-card__head--split netrani-cta">
               <div>
-                <h3>Beginner-friendly scuba + boat ride</h3>
-                <p>Confirm boat, training, equipment, instructor support and photos/videos</p>
+                <h3>Full Netrani Deep Reef Dive + boat cruise</h3>
+                <p>30–40 min guided dive (up to 12m), 1:1 instructor, gear, snorkeling, snacks &amp; HD photos/videos</p>
               </div>
               <div className="service-price-card__price">
                 <small>Starting at</small>
@@ -1005,13 +1008,13 @@ export default function ScubaDivingMurudeshwar() {
                 ))}
               </ul>
               <div className="service-stack text-center mt-6">
-                <a href="tel:+917829975777" className="btn-3d netrani-btn-blue service-btn-center">
+                <a href="tel:+917406329777" className="btn-3d netrani-btn-blue service-btn-center">
                   Check Slot, Operator &amp; Payment Terms
                 </a>
                 <p className="service-note mt-2">
                   Prefer WhatsApp?{" "}
                   <a
-                    href="https://wa.me/917829975777?text=I%20want%20to%20book%20Scuba%20Diving"
+                    href="https://wa.me/917406329777?text=I%20want%20to%20book%20Scuba%20Diving"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="external-link"
@@ -1115,7 +1118,7 @@ export default function ScubaDivingMurudeshwar() {
               </p>
               <div className="service-stack text-center mt-6">
                 <a
-                  href="https://wa.me/917829975777?text=I%20want%20to%20book%20Scuba%20Diving"
+                  href="https://wa.me/917406329777?text=I%20want%20to%20book%20Scuba%20Diving"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-3d btn-3d--red service-btn-center"
@@ -1565,15 +1568,15 @@ export default function ScubaDivingMurudeshwar() {
             </p>
             <div className="service-cta__actions">
               <a
-                href="https://wa.me/917829975777?text=I%20want%20to%20book%20Scuba%20Diving"
+                href="https://wa.me/917406329777?text=I%20want%20to%20book%20Scuba%20Diving"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-3d btn-3d--red btn-3d--lg"
               >
                 <i className="ri-whatsapp-line" aria-hidden="true"></i> Check Price &amp; Slots
               </a>
-              <a href="tel:+917829975777" className="btn-3d btn-3d--lg netrani-btn-blue">
-                <i className="ri-phone-line" aria-hidden="true"></i> Call: +91 78299 75777
+              <a href="tel:+917406329777" className="btn-3d btn-3d--lg netrani-btn-blue">
+                <i className="ri-phone-line" aria-hidden="true"></i> Call: +91 74063 29777
               </a>
             </div>
           </div>

@@ -28,22 +28,18 @@ export async function generateMetadata({
 
   const pageTitle = post.metaTitle || post.title;
   const pageDescription = post.description;
+  const cleanKeywords = Array.from(
+    new Set(
+      [...post.tags.map((tag) => tag.trim()), "Netrani Scuba Dive"]
+        .filter(Boolean)
+        .map((keyword) => keyword.toLowerCase())
+    )
+  );
 
   return {
     title: pageTitle,
     description: pageDescription,
-    keywords: [
-      ...post.tags.map((t) => `${t.toLowerCase()} murudeshwar`),
-      "murudeshwara scuba diving",
-      "murudeshwar scuba diving",
-      "netrani island scuba diving",
-      "scuba diving in murudeshwar",
-      "netrani scuba",
-      "gandhada gudi netrani",
-      "puneeth rajkumar netrani scuba",
-      "amoghavarsha netrani",
-      "scuba diving in karnataka",
-    ],
+    keywords: cleanKeywords,
     alternates: {
       canonical: `https://www.netraniscubadive.in/blog/${slug}`,
     },

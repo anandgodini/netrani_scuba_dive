@@ -23,37 +23,22 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Netrani Scuba Dive | Premier Scuba Diving Packages & Netrani Island Booking",
+  title: "Netrani Scuba Dive | Netrani Island & Murudeshwar Scuba Diving",
   description:
-    "Explore scuba diving at Netrani Island with Netrani Scuba Dive. Transparent packages from ₹3,500, beginner guidance, and complimentary HD underwater photos.",
+    "Explore Netrani Island scuba diving from Murudeshwar with Netrani Scuba Dive. Packages start from ₹1,999 (Intro Try Dive) and ₹3,500 (Deep Reef Dive) with 1:1 certified instructor guidance.",
   keywords: [
     "Netrani Scuba Dive",
     "Netrani Island scuba diving",
     "Scuba diving in Murudeshwar",
-    "Murudeshwara scuba dive",
-    "Netrani Island diving",
-    "Best scuba diving in Murudeshwar",
-    "Scuba diving near Netrani Island",
-    "Beginner scuba diving in Murudeshwar",
-    "Scuba diving packages in Murudeshwar",
-    "netrani scuba",
-    "netrani scuba diving",
-    "netrani island murudeshwar",
-    "scuba diving for non swimmers",
-    "pigeon island scuba diving",
-    "best scuba diving in karnataka",
-    "scuba diving in karnataka",
-    "murudeshwar beach scuba diving",
-    "padi scuba diving murudeshwar",
-    "netrani dive packages",
-    "scuba diving cost in murudeshwar",
-    "scuba diving timings murudeshwar",
+    "Intro scuba try dive Murudeshwar",
+    "Netrani scuba packages",
+    "Scuba diving in Karnataka",
   ],
   metadataBase: new URL("https://www.netraniscubadive.in"),
   openGraph: {
-    title: "Netrani Scuba Dive | Premier Scuba Diving Packages & Netrani Island Booking",
+    title: "Netrani Scuba Dive | Netrani Island & Murudeshwar Scuba Diving",
     description:
-      "Explore scuba diving at Netrani Island with Netrani Scuba Dive. Transparent package pricing from ₹3,500, beginner & non-swimmer guidance, and free HD underwater photos.",
+      "Book Netrani Island scuba diving from Murudeshwar. Verified packages from ₹1,999 (Intro Try Dive) and ₹3,500 (Full Netrani Dive) with 1:1 beginner guidance.",
     url: "https://www.netraniscubadive.in",
     siteName: "Netrani Scuba Dive",
     images: [
@@ -71,7 +56,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Netrani Scuba Dive | Packages & Netrani Island Booking",
     description:
-      "Discover scuba diving at Netrani Island with packages from ₹3,500. Certified instructors, full gear, and free HD underwater photos.",
+      "Discover Netrani Island scuba diving from Murudeshwar with packages starting at ₹1,999, certified 1:1 beginner instruction, and transparent inclusions.",
     images: ["/hero.webp"],
   },
   icons: {
