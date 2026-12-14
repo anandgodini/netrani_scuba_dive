@@ -5703,10 +5703,10 @@ For most first-time travellers, the clearest starting point is comparing defined
 
 Netrani Scuba Dive is well suited for first-time divers and travellers who want to compare clearly defined package options before arriving in Murudeshwar.
 
-Its website currently publishes three scuba diving options:
-- **Intro Scuba Try Dive (₹1,999):** A 10 to 15 minute shallow-reef introductory dive (5–8 metres) with one-to-one certified instructor guidance, designed for beginners and eligible non-swimmers.
-- **Full Netrani Island Deep Reef Dive (₹3,500):** A 30 to 40 minute guided Netrani reef dive (up to 12 metres) including boat transfer, scuba equipment, underwater media, and refreshments.
-- **VIP Extended Deep Dive (₹4,500):** An extended Netrani Island dive package for visitors looking for longer guided underwater exploration. ([Netrani Scuba Dive](https://www.netraniscubadive.in/))
+Its website currently lists three scuba diving options (published durations and depths depend on day-to-day sea conditions and instructor assessment):
+- **Intro Scuba Try Dive (₹1,999):** Published as a 10 to 15 minute shallow-reef introductory dive (5–8 metres) with one-to-one certified instructor guidance, designed for beginners and eligible non-swimmers.
+- **Full Netrani Island Deep Reef Dive (₹3,500):** Published as a 30 to 40 minute guided Netrani reef dive (up to 12 metres) including boat transfer, scuba equipment, underwater media, and refreshments.
+- **VIP Extended Deep Dive (₹4,500):** Published as a 45 to 55 minute guided deep reef dive (up to 12 metres) with one-to-one certified divemaster guidance, boat transfer, scuba equipment, surface snorkeling gear, refreshments, and underwater media. ([Netrani Scuba Dive](https://www.netraniscubadive.in/))
 
 **Best for:** Visitors who want to understand the difference between a shorter introductory try dive and a full Netrani Island reef experience before paying.
 
@@ -5718,11 +5718,11 @@ If you're booking the activity as part of a larger trip, our [scuba diving booki
 
 Netrani Adventures is an established Murudeshwar dive centre offering recreational Netrani Island scuba trips alongside formal PADI and SSI training pathways such as Open Water Diver, Advanced Open Water Diver, and Rescue Diver. ([Netrani Adventures](https://netraniadventures.com/))
 
-Its recreational trip overview includes boat transport, snorkeling, underwater photography, refreshments, one-to-one divemaster guidance, scuba gear, and onboard facilities.
+Its current public package page lists boat transport, snorkeling, underwater photography and videography, snacks and fruits, one-to-one instructor guidance, scuba gear, and fresh-up/changing-room access.
 
 **Best for:** Visitors comparing recreational Netrani dives who may also want formal diver certification courses with the same dive centre.
 
-**Things to confirm:** Confirm live pricing, seasonal schedules, and package inclusions directly on the operator's website or desk before making travel arrangements, rather than relying on older archived promotions.
+**Things to confirm:** Confirm live pricing, seasonal schedules, and package inclusions directly on the operator's website or desk before making travel arrangements.
 
 For broader destination context, read our guide to [the best scuba diving in Netrani Island](/blog/best-scuba-diving-in-murudeshwara) before selecting a package.
 
@@ -7669,8 +7669,8 @@ If you are planning a scuba diving trip to **Netrani Island, Murudeshwar**, this
 ## Key Information
 
 * **Direct Operator Support:** Call [+91 74063 29777](tel:+917406329777) for instant confirmation.
-* **Timing:** Morning reporting from 8 AM daily.
-* **Season:** October to May. Closed during monsoon.
+* **Timing:** Morning reporting is generally scheduled around 8:00–9:00 AM; confirm your exact reporting time with the operator.
+* **Season:** October to May is the main planning season; monsoon operations may be restricted or paused subject to sea conditions and maritime guidelines.
 
 ---
 
@@ -7728,8 +7728,8 @@ If you are planning a scuba diving trip to **Netrani Island, Murudeshwar**, this
 ## Key Information
 
 * **Direct Operator Support:** Call [+91 74063 29777](tel:+917406329777) for instant confirmation.
-* **Timing:** Morning reporting from 8 AM daily.
-* **Season:** October to May. Closed during monsoon.
+* **Timing:** Morning reporting is generally scheduled around 8:00–9:00 AM; confirm your exact reporting time with the operator.
+* **Season:** October to May is the main planning season; monsoon operations may be restricted or paused subject to sea conditions and maritime guidelines.
 
 ---
 
@@ -7783,8 +7783,8 @@ If you are planning a scuba diving trip to **Netrani Island, Murudeshwar**, this
 ## Key Information
 
 * **Direct Operator Support:** Call [+91 74063 29777](tel:+917406329777) for instant confirmation.
-* **Timing:** Morning reporting from 8 AM daily.
-* **Season:** October to May. Closed during monsoon.
+* **Timing:** Morning reporting is generally scheduled around 8:00–9:00 AM; confirm your exact reporting time with the operator.
+* **Season:** October to May is the main planning season; monsoon operations may be restricted or paused subject to sea conditions and maritime guidelines.
 
 ---
 
@@ -7975,8 +7975,8 @@ If you are planning a scuba diving trip to **Netrani Island, Murudeshwar**, this
 ## Key Information
 
 * **Direct Operator Support:** Call [+91 74063 29777](tel:+917406329777) for instant confirmation.
-* **Timing:** Morning reporting from 8 AM daily.
-* **Season:** October to May. Closed during monsoon.
+* **Timing:** Morning reporting is generally scheduled around 8:00–9:00 AM; confirm your exact reporting time with the operator.
+* **Season:** October to May is the main planning season; monsoon operations may be restricted or paused subject to sea conditions and maritime guidelines.
 
 ---
 
@@ -8034,8 +8034,8 @@ If you are planning a scuba diving trip to **Netrani Island, Murudeshwar**, this
 ## Key Information
 
 * **Direct Operator Support:** Call [+91 74063 29777](tel:+917406329777) for instant confirmation.
-* **Timing:** Morning reporting from 8 AM daily.
-* **Season:** October to May. Closed during monsoon.
+* **Timing:** Morning reporting is generally scheduled around 8:00–9:00 AM; confirm your exact reporting time with the operator.
+* **Season:** October to May is the main planning season; monsoon operations may be restricted or paused subject to sea conditions and maritime guidelines.
 
 ---
 
@@ -8338,9 +8338,9 @@ To help you organize these activities, here are three travel circuits based on t
 
 ## Practical Tips for Tourists in Murudeshwar
 
-- **Best Season:** Plan your trip between **October and May**. Boating and scuba diving are closed from June to September due to monsoon regulations.
+- **Best Season:** October to May is generally the main planning window. Boating and scuba diving may be restricted or paused during the monsoon months (June to September) depending on sea conditions and maritime guidelines.
 - **Getting Around:** Hiring a private cab or renting a scooter is the most convenient way to explore nearby places like Honnavar, Kumta, and Gokarna.
-- **Advance Booking:** Weekend slots for scuba diving sell out quickly. Contact the operations desk at **+91 74063 29777** a few days in advance to secure your boat seat.
+- **Advance Booking:** Weekend and holiday boat availability can be limited. Contact the operations desk at **+91 74063 29777** in advance to confirm slot availability and reserve your boat seat.
 - **Dress Code:** If you plan to enter the Murudeshwar Temple sanctum, dress modestly. Swimwear and shorts are not allowed inside the temple premises.
 
 ---
