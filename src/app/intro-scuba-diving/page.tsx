@@ -219,7 +219,7 @@ export default function IntroScubaDiving() {
     },
     {
       title: "Peak Diving Months & Sea Visibility",
-      desc: "Seasonal weather and sea visibility breakdown for Murudeshwar, with monsoon closure timelines.",
+      desc: "Seasonal sea conditions and weather guidance for planning your Netrani Island dive.",
       href: "/blog/best-time-scuba-diving-murudeshwar",
       label: "Seasonal Calendar",
     },

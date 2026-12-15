@@ -81,7 +81,7 @@ export default function Home() {
     },
     {
       q: "Which months offer the clearest underwater visibility in Murudeshwar?",
-      a: "The ideal season for scuba diving in Murudeshwar is from October through May. During these months, the Arabian Sea is calm and water visibility around Netrani Island typically ranges between 15 and 30 metres. Scuba diving operations remain closed during the annual monsoon period from June to September for safety.",
+      a: "October through May is a commonly reported planning window outside the southwest monsoon, when Arabian Sea conditions are often calmer. However, daily trips depend on wind, swell, currents, and weather. Underwater visibility around Netrani Island varies naturally with sea and coastal conditions and cannot be guaranteed. Monsoon weather, roughly June to September, can frequently disrupt or pause offshore trips. Confirm current availability with the operator before booking.",
       link: "/blog/best-time-scuba-diving-murudeshwar",
       linkText: "Inspect Seasonal Visibility Guide ->",
     },
@@ -576,7 +576,7 @@ export default function Home() {
               Netrani Scuba Diving Packages &amp; Pricing
             </h2>
             <p className="text-black/85 text-sm md:text-base leading-relaxed font-medium pt-2">
-              Explore our transparent scuba options tailored for both first-timers and active ocean explorers. Every package guarantees your 19 km boat crossing to Netrani Island, dedicated one-on-one certified instructor supervision, sterilized international-standard gear, and complimentary high-definition underwater footage. Season operates October through May (closed during monsoon).
+              Explore our transparent scuba options tailored for both first-timers and active ocean explorers. Every package guarantees your 19 km boat crossing to Netrani Island, dedicated one-on-one certified instructor supervision, sterilized international-standard gear, and complimentary high-definition underwater footage. October through May is a commonly reported planning window. Actual trip availability depends on sea conditions, weather, and operator schedules, particularly during the southwest monsoon.
             </p>
           </ScrollReveal>
 
@@ -1059,7 +1059,7 @@ export default function Home() {
                 Peak Diving Months &amp; Sea Visibility
               </h3>
               <p className="text-black/75 text-xs leading-relaxed mb-4 font-medium">
-                Seasonal weather and sea visibility breakdown for Murudeshwar, with monsoon closure timelines.
+                Seasonal sea conditions and weather guidance for planning your Murudeshwar dive.
               </p>
               <span className="text-black text-xs font-bold flex items-center gap-1 uppercase tracking-wider">
                 Read Guide <span>-&gt;</span>

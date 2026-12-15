@@ -48,7 +48,7 @@ export default function WeatherStats() {
           Netrani Island Reef
         </span>
         <span className="text-xs text-black/70 font-medium">
-          Visibility: <strong className="text-black font-bold">15 – 30 Metres</strong>
+          Visibility: <strong className="text-black font-bold">Varies with sea &amp; weather</strong>
         </span>
       </div>
 
