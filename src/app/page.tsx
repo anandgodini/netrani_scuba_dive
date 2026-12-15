@@ -18,7 +18,7 @@ import BookingSection from "@/components/BookingSection";
 export const metadata: Metadata = {
   title: "Netrani Scuba Dive | Packages & Netrani Island Dive Booking",
   description:
-    "Experience scuba diving at Netrani Island with Netrani Scuba Dive. Packages from ₹3,500, beginner guidance, sanitized gear, and free HD underwater photos.",
+    "Experience scuba diving at Netrani Island with Netrani Scuba Dive. Intro Try Dive starts at ₹1,999 and Deep Reef Dive starts at ₹3,500 with 1:1 guidance.",
   keywords: [
     "Netrani Scuba Dive",
     "Netrani Island scuba diving",
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Netrani Scuba Dive | Packages & Netrani Island Dive Booking",
     description:
-      "Experience scuba diving at Netrani Island with Netrani Scuba Dive. Transparent packages from ₹3,500, beginner & non-swimmer guidance, sanitized gear, and free HD underwater photos.",
+      "Book Netrani Island scuba diving with Netrani Scuba Dive. Intro Try Dive starts at ₹1,999 and Deep Reef Dive starts at ₹3,500 with 1:1 guidance & sanitized gear.",
     url: "https://www.netraniscubadive.in",
     siteName: "Netrani Scuba Dive",
     images: [
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Netrani Scuba Dive | Packages & Netrani Island Booking",
     description:
-      "Discover scuba diving at Netrani Island with packages from ₹3,500. Certified instructors, full gear, and free HD underwater photos.",
+      "Discover Netrani Island scuba diving with Intro Try Dive from ₹1,999 and Deep Reef Dive from ₹3,500, certified 1:1 instructors, and sanitized gear.",
     images: ["/images/colorblock/hero-diver.jpg"],
   },
 };
@@ -194,7 +194,7 @@ export default function Home() {
         "latitude": 14.0945,
         "longitude": 74.4844,
       },
-      "priceRange": "₹1999 - ₹4500",
+      "priceRange": "₹1,999 - ₹4,500",
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",
         "dayOfWeek": [
@@ -213,6 +213,23 @@ export default function Home() {
         "@type": "OfferCatalog",
         "name": "Netrani Scuba Dive Packages",
         "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Intro Scuba Try Dive",
+              "description":
+                "Beginner-friendly 10-15 minute shallow reef scuba session (5-8 metres) at Netrani Island with boat transfer, scuba gear, and 1:1 certified instructor supervision.",
+              "url": "https://www.netraniscubadive.in/intro-scuba-diving",
+              "provider": {
+                "@type": "SportsActivityLocation",
+                "name": "Netrani Scuba Dive",
+              },
+            },
+            "price": "1999",
+            "priceCurrency": "INR",
+            "availability": "https://schema.org/InStock",
+          },
           {
             "@type": "Offer",
             "itemOffered": {
@@ -273,7 +290,7 @@ export default function Home() {
       "url": "https://www.netraniscubadive.in",
       "name": "Netrani Scuba Dive",
       "description":
-        "Book scuba diving at Netrani Island with packages starting from ₹3,500.",
+        "Book scuba diving at Netrani Island with packages starting from ₹1,999 (Intro Try Dive) and ₹3,500 (Deep Reef Dive).",
     },
     {
       "@context": "https://schema.org",
