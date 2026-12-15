@@ -4,111 +4,122 @@
 - **Legal / Brand Name:** Netrani Scuba Dive
 - **Website URL:** https://www.netraniscubadive.in
 - **Address:** Temple Main Road, Murudeshwar Beach, Murudeshwar, Bhatkal Taluk, Uttara Kannada District, Karnataka 581350, India
-- **Geo Coordinates:** Latitude 14.0945° N, Longitude 74.4844° E
-- **Official Email & Contact:** murudeshwar.scuba.dive@gmail.com | https://www.netraniscubadive.in/contact
+- **Geo Coordinates:** 14.0945, 74.4844 (Latitude 14.0945° N, Longitude 74.4844° E)
+- **Phone / WhatsApp:** +91 74063 29777
+- **Official Email & Contact Page:** murudeshwar.scuba.dive@gmail.com | https://www.netraniscubadive.in/contact
 - **Instagram:** https://www.instagram.com/murudeshwar_scuba_dive/
 - **Languages Spoken:** English, Kannada, Hindi
 
-## 2. Core Value Proposition & Operations
-Netrani Scuba Dive is a premier scuba diving center and ocean tour operator located at Murudeshwar in Karnataka. The operations center around daily sea excursions to **Netrani Island** (Pigeon Island), recognized as the premier scuba diving and snorkeling reef on the western coast of mainland India.
+---
+
+## 2. Core Operations & Safety Standards
+Netrani Scuba Dive operates and coordinates guided scuba diving excursions from Murudeshwar, Karnataka to **Netrani Island** (Pigeon Island), an offshore reef destination approximately 19 km off Murudeshwar Beach in the Arabian Sea. Public landing on Netrani Island is restricted, and scuba sessions take place from moored offshore boats.
 
 ### Key Operational Metrics
-- **Daily Operating Hours:** 8:00 AM to 3:00 PM
-- **Reporting Time:** 7:30 AM – 8:30 AM at Temple Main Road desk near Murudeshwar Beach
-- **Boat Journey Time:** Approx. 1 hour each way (19 km offshore)
-- **Active Season:** October 1st to May 31st (Monsoon closure June through September)
-- **Equipment Provided:** PADI-standard BCD (Buoyancy Control Device), regulators, aluminum tanks, 3mm neoprene wetsuits, silicone dive masks, and snorkeling fins.
+- **Daily Operating Hours:** 08:00 AM–03:00 PM, Monday–Sunday
+- **Morning Reporting Guidance:** Approximately 8:00–9:00 AM at the designated Murudeshwar reporting point, subject to booking confirmation with the operator
+- **Boat Journey Time:** Approximately 60–75 minutes each way (19 km offshore), subject to vessel, departure point, and sea conditions
+- **Seasonal Window:** October through May is the broad planning window outside the southwest monsoon, while all offshore trips depend on daily sea and weather conditions. Monsoon months (roughly June through September) frequently disrupt or pause offshore trips.
+- **Underwater Visibility & Marine Habitats:** Visibility varies with weather, wind, swell, currents, tides, and coastal runoff. Netrani Island offers rocky formations, coral reef habitats, and coastal marine life, though specific animal or species sightings cannot be guaranteed.
+- **Equipment Provided:** Sanitized scuba equipment including Buoyancy Control Device (BCD), regulators, dive tanks, neoprene wetsuits, silicone masks, and fins.
 
 ---
 
 ## 3. Package Inclusions & Pricing
 
-### Package 1: Intro Scuba Try Dive (Beginner & Non-Swimmer Friendly)
-- **Price:** ₹1,999 per participant
-- **Target Audience:** First-time divers, non-swimmers, families, and budget travelers.
+### Package 1: Intro Scuba Try Dive
+- **Price:** ₹1,999 per person
+- **Target Audience:** Eligible first-time divers wanting a shorter introductory shallow-reef session.
 - **Underwater Duration:** 10 – 15 minutes
-- **Depth Range:** 5 – 8 metres
+- **Depth Range:** 5 – 8 metres (actual depth depends on conditions and instructor discretion)
 - **Key Inclusions:**
-  - Round-trip boat journey from Murudeshwar to Netrani Island
-  - 1:1 certified dive instructor accompaniment
-  - Pre-dive shallow water breathing demonstration
-  - Surface snorkeling gear during boat stay
-  - Underwater photos and videos
-  - Safety equipment and life jackets on board
+  - Round-trip boat transfer from Murudeshwar to Netrani Island
+  - Pre-dive safety briefing and breathing orientation
+  - Sanitized scuba gear rental and 1:1 certified instructor supervision
+  - Complimentary HD underwater photos and videos (confirm exact inclusions and eligibility in writing before booking)
+- **URL:** https://www.netraniscubadive.in/intro-scuba-diving
 
-### Package 2: Full Netrani Island Scuba Diving Package
-- **Price:** ₹3,500 per participant (starting / currently confirmed)
-- **Target Audience:** Divers wanting extended bottom time, marine enthusiasts, couples, and photography lovers.
+### Package 2: Netrani Island Deep Reef Dive
+- **Price:** ₹3,500 per person
+- **Target Audience:** Beginners and adventure travellers seeking full guided reef exploration.
 - **Underwater Duration:** 30 – 40 minutes
-- **Depth Range:** Up to 12 metres
+- **Depth Range:** Up to 12 metres (actual depth depends on conditions and instructor discretion)
 - **Key Inclusions:**
-  - Full round-trip boat transfer to Netrani Island
-  - Dedicated 1:1 PADI divemaster/instructor support
-  - Full gear setup including tank, wetsuit, BCD, and regulator
-  - Unlimited surface snorkeling sessions while anchored
+  - Round-trip boat transfer to Netrani Island
+  - 1:1 certified instructor / divemaster guidance. Confirm the assigned dive operator and verify the instructor's active PADI or SSI credentials before booking.
+  - Full sanitized scuba gear setup (wetsuit, BCD, regulator, tank, mask, fins)
+  - Surface snorkelling session while anchored
   - Light onboard refreshments and seasonal fruits
-  - Comprehensive underwater photo and video coverage
+  - Complimentary HD underwater photos and videos
+- **URL:** https://www.netraniscubadive.in/netrani-scuba-diving
 
-### Package 3: VIP Option (Extended Netrani Dive)
-- **Price:** ₹4,500 per participant (starting / currently confirmed)
-- **Target Audience:** Divers seeking extended bottom time and full reef exploration.
+### Package 3: VIP Extended Experience
+- **Price:** ₹4,500 per person
+- **Target Audience:** Divers seeking maximum guided bottom time around the Netrani reef.
 - **Underwater Duration:** 45 – 55 minutes
-- **Depth Range:** Up to 12 metres
+- **Depth Range:** Up to 12 metres (actual depth depends on conditions and instructor discretion)
 - **Key Inclusions:**
   - Round-trip boat transfer to Netrani Island
   - Dedicated 1:1 certified divemaster guidance
-  - Sanitized scuba gear, surface snorkeling, fresh fruits and refreshments on board, and underwater photos and videos
+  - Sanitized scuba gear, surface snorkelling, fresh fruits and refreshments on board, and complimentary HD underwater photos and videos
+- **URL:** https://www.netraniscubadive.in/#booking-form
 
-### Companion Option: Non-Diver Boat Pass (Not a Scuba Package)
-- **Price:** ₹1,500 per participant (starting / currently confirmed)
+### Companion Option: Non-Diver Boat Pass (Offshore Cruise Only — Not a Scuba Package)
+- **Price:** ₹1,500 per person
 - **Target Audience:** Non-diving companions wishing to join the offshore boat cruise; guests outside the 10–59 scuba age range (including children under 10 or adults aged 60+) must contact the operator directly to check non-diving passenger eligibility and seat availability.
-- **Details:** Non-Diver Boat Pass for non-diving guests joining the offshore cruise (confirm exact pass inclusions directly when booking).
+- **Details:** Includes round-trip boat ride and onboard life-jacket safety support only. Does **not** include scuba diving, snorkelling equipment, or underwater media. Confirm boat seat availability and pass terms with the operator before booking.
+- **URL:** https://www.netraniscubadive.in/scuba-diving-murudeshwar
 
 ### Group / Bulk / Corporate / College Bookings
 - **Eligibility:** 10+ participants
-- **Inclusions:** Custom group quotes, boat allocation, and tailored schedules (enquire via https://www.netraniscubadive.in/bulk-scuba-booking or https://www.netraniscubadive.in/contact).
+- **Inclusions:** Custom group coordination, boat allocation enquiries, and tailored group pricing enquiries via https://www.netraniscubadive.in/bulk-scuba-booking or https://www.netraniscubadive.in/contact.
 
-*Note: All package prices are starting / currently confirmed prices subject to seasonal updates and availability.*
+*Note: All package prices reflect currently published per-person rates; confirm live slot availability, eligibility, and written package inclusions with the operator before paying.*
 
 ---
 
 ## 4. Frequently Asked Questions (Factual Answers)
 
 ### Q: Can non-swimmers do scuba diving in Murudeshwar?
-**A:** Yes. Over 70% of guests are non-swimmers. Introductory scuba diving does not require swimming abilities because divers wear a Buoyancy Control Device (BCD) that keeps them floating effortlessly at the surface, and a certified 1:1 instructor controls underwater depth, navigation, and ascent at all times.
+**A:** Eligible non-swimmers and beginners may participate in guided introductory scuba dives using Buoyancy Control Device (BCD) flotation support and continuous 1:1 certified instructor supervision. However, a blanket promise that swimming or water comfort is never relevant is misleading: every participant must complete the briefing and meet the operator's health, safety, and individual water-comfort/skills assessment requirements.
 
 ### Q: Where is Murudeshwar scuba diving located?
-**A:** Diving trips depart from Murudeshwar Beach, situated near the world-famous Murudeshwar Shiva Temple in Uttara Kannada, Karnataka (PIN: 581350). The underwater dive takes place at Netrani Island, 19 km off the coast.
+**A:** Trips depart from Murudeshwar Beach near the Murudeshwar Temple road area in Uttara Kannada, Karnataka (PIN: 581350). Scuba diving takes place approximately 19 km offshore around Netrani Island (Pigeon Island) from moored dive boats, as public landing on the island is restricted.
 
-### Q: What is the age limit for scuba diving at Netrani Island?
-**A:** Minimum age is 10 years and maximum eligible age is 59 years (10–59 years). People aged 60 or above are not accepted to scuba dive by this operator, even if medically fit. Medical fitness screening applies to every participant, and minors require written parental or guardian consent, fit suitability, and operator approval. For guests outside the 10–59 scuba age range (such as children under 10 or adults aged 60+), contact the operator directly to check non-diving boat passenger eligibility and availability.
+### Q: What is the age limit and medical screening policy for scuba diving at Netrani Island?
+**A:** Minimum eligible scuba age is 10 years and maximum eligible age is 59 years (10–59 years). Guests aged 60 or above cannot scuba dive with this operator, even if medically fit. Every participant must complete the Diver Medical Participant Questionnaire, and written clearance from a qualified physician is required whenever indicated by the questionnaire (an instructor cannot override medical screening). Minors require guardian consent, suitable conditions, and operator approval. Non-diving companions outside this age range may contact +91 74063 29777 to ask about Non-Diver Boat Pass eligibility.
 
 ### Q: What is the best time of year to visit Murudeshwar for scuba diving?
-**A:** The broad diving season runs from October through May outside the southwest monsoon, while daily operations remain subject to sea and weather conditions. Recreational offshore trips are generally paused during rough monsoon months (roughly June to September).
+**A:** October through May is the broad planning window outside the southwest monsoon, while daily trips remain subject to sea, wind, swell, and coastal conditions. Offshore recreational diving is frequently disrupted or paused during rough monsoon months (roughly June through September). No fixed opening date or guaranteed underwater visibility range is promised in advance.
 
-### Q: What is included in the scuba diving price?
-**A:** Scuba diving packages include boat transfers to Netrani Island, scuba equipment rental, certified instructor guidance, surface snorkeling, and underwater photos and videos. Confirm exact package inclusions before booking.
+### Q: What are the daily timings and boat duration?
+**A:** Scuba operating hours are 08:00 AM–03:00 PM daily (Monday–Sunday). Morning reporting is generally scheduled around 8:00–9:00 AM, and the 19 km boat ride typically takes approximately 60–75 minutes each way depending on the vessel, departure point, and sea state. Always use the written reporting point and timing confirmed by the operator for your dive date.
 
-### Q: How do I book a scuba diving slot?
-**A:** Advance booking enquiries can be made via https://www.netraniscubadive.in/contact to check open slots, confirm current package rates and inclusions, and review applicable operator booking and weather terms before paying.
+### Q: How do I book a scuba diving slot and what is the weather policy?
+**A:** Call or WhatsApp +91 74063 29777 or enquire via https://www.netraniscubadive.in/contact. Confirmations generally require a ₹500 per-person advance deposit (balance settled at morning check-in). Under the published booking terms (https://www.netraniscubadive.in/terms), guest cancellations 48 hours or more before the scheduled dive date qualify for a 100% advance deposit refund. Cancellations within 48 hours are non-refundable, and morning no-shows forfeit the deposit. If the operator cancels a trip because of weather, high sea swells, or maritime safety advisories, guests are offered a 100% deposit refund or complimentary rescheduling to another date. Always confirm the assigned operator's written booking, refund, and weather terms before paying.
 
 ### Q: How do I reach Murudeshwar?
 **A:**
-- **By Train:** Murudeshwar Railway Station (MRDW) on the Konkan Railway route connects to Bangalore, Mangalore, Goa, and Mumbai.
-- **By Road:** Murudeshwar lies directly on National Highway 66 (NH 66) with regular KSRTC and private sleeper buses from Bangalore, Mangalore, Udupi, and Pune.
-- **By Air:** Nearest airport is Mangalore International Airport (IXE), 165 km south, followed by Goa International Airports (GOI/GOX), 200 km north.
+- **By Train:** Murudeshwar Railway Station (MRDW) on the Konkan Railway line connects Murudeshwar with Bengaluru, Mangaluru, Goa, and Mumbai (verify active train schedules on official Indian Railways sources).
+- **By Road:** Murudeshwar sits along National Highway 66 (NH 66) with coastal highway buses and road access from Bengaluru, Mangaluru, Udupi, and Goa.
+- **By Air:** The nearest commercial airport south of Murudeshwar is Mangaluru International Airport (IXE), approximately 155–165 km by road; north of Murudeshwar are Goa's Dabolim (GOI) and Manohar International (GOX) airports, approximately 200 km by road.
 
 ---
 
 ## 5. Directory of Authoritative Links
 - Main Website: https://www.netraniscubadive.in
-- Netrani Package: https://www.netraniscubadive.in/netrani-scuba-diving
-- Intro Try Dive: https://www.netraniscubadive.in/intro-scuba-diving
-- Group Bookings: https://www.netraniscubadive.in/bulk-scuba-booking
-- How To Reach: https://www.netraniscubadive.in/how-to-reach-murudeshwar
-- Gallery: https://www.netraniscubadive.in/gallery
+- Summary LLM Document: https://www.netraniscubadive.in/llms.txt
+- Murudeshwar Scuba Booking & Price Guide: https://www.netraniscubadive.in/scuba-diving-murudeshwar
+- Netrani Island Deep Reef Dive Package (₹3,500): https://www.netraniscubadive.in/netrani-scuba-diving
+- Intro Scuba Try Dive (₹1,999): https://www.netraniscubadive.in/intro-scuba-diving
+- Group & Bulk Bookings: https://www.netraniscubadive.in/bulk-scuba-booking
+- How To Reach Murudeshwar: https://www.netraniscubadive.in/how-to-reach-murudeshwar
+- Underwater Media Gallery: https://www.netraniscubadive.in/gallery
 - Team & Instructors: https://www.netraniscubadive.in/team
 - Contact Us: https://www.netraniscubadive.in/contact
+- Booking & Weather Terms: https://www.netraniscubadive.in/terms
+- Blog & Guides Index: https://www.netraniscubadive.in/blog
+- Netrani Dive-Site & Visibility Guide: https://www.netraniscubadive.in/blog/scuba-diving-murudeshwar-netrani-island-guide
 - Price Guide: https://www.netraniscubadive.in/blog/murudeshwar-scuba-diving-price-cost
 - Timings Guide: https://www.netraniscubadive.in/blog/scuba-diving-timings
 - Age Limit Guide: https://www.netraniscubadive.in/blog/scuba-diving-age-limit
