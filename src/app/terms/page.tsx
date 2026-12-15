@@ -20,14 +20,23 @@ export const metadata: Metadata = {
       "Review our booking policy, cancellation terms, refund procedures, and weather-related rescheduling guidelines at Netrani Scuba Dive.",
     url: "https://www.netraniscubadive.in/terms",
     siteName: "Netrani Scuba Dive",
+    images: [
+      {
+        url: "/hero.webp",
+        width: 1376,
+        height: 768,
+        alt: "Netrani Scuba Dive at Netrani Island coral reef with certified instructors",
+      },
+    ],
     locale: "en_IN",
     type: "website",
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Terms & Conditions - Netrani Scuba Dive",
     description:
       "Review our booking policy, cancellation terms, refund procedures, and weather-related rescheduling guidelines.",
+    images: ["/hero.webp"],
   },
 };
 

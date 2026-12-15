@@ -19,14 +19,23 @@ export const metadata: Metadata = {
       "Learn how Netrani Scuba Dive collects, stores, and protects your information when booking scuba diving packages.",
     url: "https://www.netraniscubadive.in/privacy-policy",
     siteName: "Netrani Scuba Dive",
+    images: [
+      {
+        url: "/hero.webp",
+        width: 1376,
+        height: 768,
+        alt: "Netrani Scuba Dive at Netrani Island coral reef with certified instructors",
+      },
+    ],
     locale: "en_IN",
     type: "website",
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Privacy Policy - Netrani Scuba Dive",
     description:
       "Learn how Netrani Scuba Dive collects, stores, and protects your information when booking scuba diving packages.",
+    images: ["/hero.webp"],
   },
 };
 
