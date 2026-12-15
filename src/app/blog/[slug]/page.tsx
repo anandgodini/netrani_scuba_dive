@@ -524,6 +524,9 @@ export default async function BlogPostPage({ params }: PageProps) {
     },
   ];
 
+  const stripMarkdownLinks = (text: string) =>
+    text.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
+
   if (post.faq && post.faq.length > 0) {
     jsonLd.push({
       "@context": "https://schema.org",
@@ -533,7 +536,7 @@ export default async function BlogPostPage({ params }: PageProps) {
         "name": item.question,
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": item.answer,
+          "text": stripMarkdownLinks(item.answer),
         },
       })),
     } as any);
