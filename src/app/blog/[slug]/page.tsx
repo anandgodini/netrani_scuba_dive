@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { getAllPosts, getPostBySlug, formatIsoDate } from "@/data/posts";
+import { getRelatedPosts } from "@/lib/related-posts";
 
 interface PageProps {
   params: Promise<{
@@ -77,6 +78,9 @@ export default async function BlogPostPage({ params }: PageProps) {
     notFound();
   }
 
+  const allPosts = getAllPosts();
+  const relatedPosts = getRelatedPosts(slug, allPosts, 3);
+  const badgeColors = ["bg-[#ffd731]", "bg-[#e9ccff]", "bg-[#55db9c]"];
   const isGandhadaGudi = slug === "gandhada-gudi-netrani-scuba-diving-puneeth-rajkumar";
 
   // Helper to parse inline markdown (bold, italic, links)
@@ -857,94 +861,56 @@ export default async function BlogPostPage({ params }: PageProps) {
       </section>
 
       {/* Related Articles Section — Sea Blue (#bfe5ff) Section */}
-      <section className="bg-[#bfe5ff] py-20 md:py-28 border-t border-black relative overflow-hidden">
-        <div className="container mx-auto px-6 lg:px-8 max-w-6xl relative z-10">
-          <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
-            <div className="space-y-1">
-              <span className="inline-block px-3.5 py-1 bg-white text-black font-bold text-xs uppercase tracking-[0.032em] border border-black rounded-full shadow-[3px_3px_0px_#000000]">
-                Curated Travel Journal
-              </span>
-              <h2 className="font-lateral text-3xl md:text-5xl font-extrabold text-black uppercase tracking-tight leading-[0.80]">
-                Discover More Netrani Guides
-              </h2>
+      {relatedPosts.length > 0 && (
+        <section className="bg-[#bfe5ff] py-20 md:py-28 border-t border-black relative overflow-hidden">
+          <div className="container mx-auto px-6 lg:px-8 max-w-6xl relative z-10">
+            <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+              <div className="space-y-1">
+                <span className="inline-block px-3.5 py-1 bg-white text-black font-bold text-xs uppercase tracking-[0.032em] border border-black rounded-full shadow-[3px_3px_0px_#000000]">
+                  Curated Travel Journal
+                </span>
+                <h2 className="font-lateral text-3xl md:text-5xl font-extrabold text-black uppercase tracking-tight leading-[0.80]">
+                  Discover More Netrani Guides
+                </h2>
+              </div>
+              <Link
+                href="/blog"
+                className="text-xs font-bold text-black inline-flex items-center gap-1.5 uppercase tracking-[0.032em] hover:underline"
+              >
+                View All {allPosts.length} Guides →
+              </Link>
             </div>
-            <Link
-              href="/blog"
-              className="text-xs font-bold text-black inline-flex items-center gap-1.5 uppercase tracking-[0.032em] hover:underline"
-            >
-              View All 20+ Guides →
-            </Link>
+
+            <div className="grid md:grid-cols-3 gap-6">
+              {relatedPosts.map((relPost, idx) => (
+                <Link
+                  key={relPost.slug}
+                  href={`/blog/${relPost.slug}`}
+                  className="group bg-white text-black border border-black rounded-[28px] p-8 hover:bg-[#dceeff] transition-colors flex flex-col justify-between"
+                >
+                  <div>
+                    <span
+                      className={`inline-block px-3 py-1 ${badgeColors[idx % badgeColors.length]} text-black font-bold text-[11px] uppercase tracking-[0.032em] border border-black rounded-full`}
+                    >
+                      {relPost.category}
+                    </span>
+                    <h3 className="text-base font-bold text-black transition-colors mt-3 leading-snug tracking-tight group-hover:underline">
+                      {relPost.title}
+                    </h3>
+                    <p className="text-neutral-700 text-xs leading-relaxed mt-2 line-clamp-3 font-medium">
+                      {relPost.description}
+                    </p>
+                  </div>
+                  <span className="text-xs font-bold text-black mt-6 inline-flex items-center gap-1.5 pt-3 border-t border-black/20">
+                    <span>Read guide</span>
+                    <span className="w-2 h-2 rounded-full bg-[#55db9c]"></span>
+                  </span>
+                </Link>
+              ))}
+            </div>
           </div>
-
-          <div className="grid md:grid-cols-3 gap-6">
-            {/* Card 1 */}
-            <Link
-              href="/blog/netrani-island-scuba-diving"
-              className="group bg-white text-black border border-black rounded-[28px] p-8 hover:bg-[#dceeff] transition-colors flex flex-col justify-between"
-            >
-              <div>
-                <span className="inline-block px-3 py-1 bg-[#ffd731] text-black font-bold text-[11px] uppercase tracking-[0.032em] border border-black rounded-full">
-                  Island Guide
-                </span>
-                <h3 className="text-base font-bold text-black transition-colors mt-3 leading-snug tracking-tight group-hover:underline">
-                  Discover Netrani Island: Distance, Marine Life &amp; Travel
-                </h3>
-                <p className="text-neutral-700 text-xs leading-relaxed mt-2 line-clamp-3 font-medium">
-                  Everything you need to know about Karnataka’s heart-shaped Pigeon Island, situated 19 km off Murudeshwar beach.
-                </p>
-              </div>
-              <span className="text-xs font-bold text-black mt-6 inline-flex items-center gap-1.5 pt-3 border-t border-black/20">
-                <span>Read guide</span>
-                <span className="w-2 h-2 rounded-full bg-[#55db9c]"></span>
-              </span>
-            </Link>
-
-            {/* Card 2 */}
-            <Link
-              href="/blog/murudeshwar-scuba-diving-price-cost"
-              className="group bg-white text-black border border-black rounded-[28px] p-8 hover:bg-[#dceeff] transition-colors flex flex-col justify-between"
-            >
-              <div>
-                <span className="inline-block px-3 py-1 bg-[#e9ccff] text-black font-bold text-[11px] uppercase tracking-[0.032em] border border-black rounded-full">
-                  Pricing &amp; Cost
-                </span>
-                <h3 className="text-base font-bold text-black transition-colors mt-3 leading-snug tracking-tight group-hover:underline">
-                  Murudeshwar Scuba Diving Price &amp; Cost Guide
-                </h3>
-                <p className="text-neutral-700 text-xs leading-relaxed mt-2 line-clamp-3 font-medium">
-                  Compare Intro Try Dive (₹1,999), Full Netrani Dive (₹3,500), VIP option (₹4,500), and Non-Diver Pass (₹1,500) inclusions and budget tips.
-                </p>
-              </div>
-              <span className="text-xs font-bold text-black mt-6 inline-flex items-center gap-1.5 pt-3 border-t border-black/20">
-                <span>Read guide</span>
-                <span className="w-2 h-2 rounded-full bg-[#55db9c]"></span>
-              </span>
-            </Link>
-
-            {/* Card 3 */}
-            <Link
-              href="/blog/best-time-scuba-diving-murudeshwar"
-              className="group bg-white text-black border border-black rounded-[28px] p-8 hover:bg-[#dceeff] transition-colors flex flex-col justify-between"
-            >
-              <div>
-                <span className="inline-block px-3 py-1 bg-[#55db9c] text-black font-bold text-[11px] uppercase tracking-[0.032em] border border-black rounded-full">
-                  Best Season
-                </span>
-                <h3 className="text-base font-bold text-black transition-colors mt-3 leading-snug tracking-tight group-hover:underline">
-                  Best Time for Scuba Diving in Murudeshwar &amp; Netrani
-                </h3>
-                <p className="text-neutral-700 text-xs leading-relaxed mt-2 line-clamp-3 font-medium">
-                  Month-by-month ocean visibility breakdown (15-30m), weather conditions, and monsoon safety schedule.
-                </p>
-              </div>
-              <span className="text-xs font-bold text-black mt-6 inline-flex items-center gap-1.5 pt-3 border-t border-black/20">
-                <span>Read guide</span>
-                <span className="w-2 h-2 rounded-full bg-[#55db9c]"></span>
-              </span>
-            </Link>
-          </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       {/* Final Booking Call to Action */}
       <section className="bg-white py-20 px-6 relative border-t border-black">
