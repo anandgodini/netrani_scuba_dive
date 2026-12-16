@@ -113,7 +113,7 @@ export default function BlogListing() {
         "description": post.description,
         "url": `https://www.netraniscubadive.in/blog/${post.slug}`,
         "datePublished": formatIsoDate(post.date),
-        "image": `https://www.netraniscubadive.in${post.coverImage || '/images/netrani-diver.jpg'}`,
+        "image": `https://www.netraniscubadive.in${(post.ogImage ?? post.coverImage) || '/images/netrani-diver.jpg'}`,
         "author": {
           "@type": "Organization",
           "name": "Netrani Scuba Dive",

@@ -9,6 +9,7 @@ export interface BlogPost {
   readTime: string;
   date: string;
   coverImage: string;
+  ogImage?: string;
   content: string;
   faq?: Array<{
     question: string;
@@ -5308,7 +5309,7 @@ Explore our [beginner-friendly scuba diving experience](/intro-scuba-diving) and
     title: "Murudeshwar to Netrani Island: Distance, Boat Journey and Travel Guide",
     metaTitle: "Murudeshwar to Netrani Island: Distance & Boat Trip",
     subtitle: "Planning a boat trip from Murudeshwar to Netrani Island? Discover exact offshore distances, boat timings, travel stages, reporting locations, and sea safety tips.",
-    description: "Guide to travelling from Murudeshwar to Netrani Island: ~19.35 km (10.5 nautical miles) offshore distance, 60–75 min boat crossing, Temple Main Road reporting, and island rules.",
+    description: "Murudeshwar to Netrani Island guide: ~19.35 km offshore, boat crossing, Temple Main Road reporting point, and island travel rules.",
     category: "Travel",
     tags: [
           "murudeshwar to netrani island distance",
@@ -6820,6 +6821,7 @@ No. Netrani's rocky reefs and coral formations support marine life in a wild coa
     readTime: "8 min read",
     date: "07 Dec 2026",
     coverImage: "/images/netrani-diver.png",
+    ogImage: "/images/og/netrani-diver-og.jpg",
     faq: [
       {
         "question": "Where does a scuba dive in Murdeshwar take place?",
@@ -7134,6 +7136,7 @@ Offshore boat departures depend on sea and weather conditions. Before confirming
     readTime: "8 min read",
     date: "12 Jan 2026",
     coverImage: "/images/group-divers.png",
+    ogImage: "/images/og/group-divers-og.jpg",
     faq: [
       {
         question: "What are the Netrani scuba diving timings?",
@@ -7719,6 +7722,7 @@ Offshore crossings between Murudeshwar and Netrani Island operate in open Arabia
     readTime: "7 min read",
     date: "01 Feb 2026",
     coverImage: "/images/group-divers.png",
+    ogImage: "/images/og/group-divers-og.jpg",
     content: `
 Welcome to our comprehensive guide on **Scuba Trip From Udupi & Manipal (2026): Cab, Bus & Group Plan**.
 
@@ -8204,6 +8208,7 @@ Yes. Because Netrani Island scuba boat trips operate in morning slots and return
     readTime: "9 min read",
     date: "21 Aug 2026",
     coverImage: "/images/group-divers.png",
+    ogImage: "/images/og/group-divers-og.jpg",
     faq: [
       {
         question: "What are the best adventure activities in Murudeshwar?",

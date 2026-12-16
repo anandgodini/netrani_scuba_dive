@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     siteName: "Netrani Scuba Dive",
     images: [
       {
-        url: "/images/group-divers.png",
+        url: "/images/og/group-divers-og.jpg",
         width: 1200,
         height: 630,
         alt: "First-time divers enjoying an introductory scuba dive at Netrani Island with Netrani Scuba Dive",
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     title: "Intro Scuba Try Dive | Netrani Scuba Dive",
     description:
       "Beginner-friendly scuba diving try package at Netrani Island starting at ₹1,999 with 1:1 guidance and free HD media.",
-    images: ["/images/group-divers.png"],
+    images: ["/images/og/group-divers-og.jpg"],
   },
 };
 
@@ -250,7 +250,7 @@ export default function IntroScubaDiving() {
       "@id": "https://www.netraniscubadive.in/intro-scuba-diving/#service",
       "name": "Intro Scuba Try Dive Package",
       "serviceType": "Beginner Scuba Diving Experience",
-      "image": "https://www.netraniscubadive.in/images/group-divers.png",
+      "image": "https://www.netraniscubadive.in/images/og/group-divers-og.jpg",
       "description": "Try scuba diving at Netrani Island with Netrani Scuba Dive. Perfect entry package for beginners and non-swimmers. Includes 1:1 instructor guidance, gear rental, and free HD photos & videos.",
       "provider": {
         "@type": "SportsActivityLocation",

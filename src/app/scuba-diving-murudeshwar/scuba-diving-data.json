@@ -97,7 +97,7 @@
     },
     "primaryImageOfPage": {
       "@type": "ImageObject",
-      "url": "https://www.netraniscubadive.in/images/netrani-diver.png"
+      "url": "https://www.netraniscubadive.in/images/og/netrani-diver-og.jpg"
     },
     "datePublished": "2024-01-01",
     "dateModified": "2026-12-14"
@@ -111,7 +111,7 @@
     "description": "Scuba diving in Murudeshwar at Netrani Island with beginner-friendly guidance, local coordination, and transparent packages from ₹1,999 to ₹4,500.",
     "url": "https://www.netraniscubadive.in/scuba-diving-murudeshwar",
     "telephone": "+917406329777",
-    "image": "https://www.netraniscubadive.in/images/netrani-diver.png",
+    "image": "https://www.netraniscubadive.in/images/og/netrani-diver-og.jpg",
     "logo": "https://www.netraniscubadive.in/logo.png",
     "email": "murudeshwar.scuba.dive@gmail.com",
     "priceRange": "₹1,999 - ₹4,500",
@@ -240,7 +240,7 @@
     "@type": "Product",
     "@id": "https://www.netraniscubadive.in/scuba-diving-murudeshwar#product",
     "name": "Netrani Island Scuba Diving Package",
-    "image": "https://www.netraniscubadive.in/images/netrani-diver.png",
+    "image": "https://www.netraniscubadive.in/images/og/netrani-diver-og.jpg",
     "description": "Guided scuba diving packages at Netrani Island, Murudeshwar starting at ₹1,999 (Intro Scuba Try Dive), ₹3,500 (Deep Reef Dive), and ₹4,500 (VIP Extended Experience).",
     "brand": {
       "@type": "Brand",

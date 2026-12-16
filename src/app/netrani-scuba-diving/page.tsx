@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     siteName: "Netrani Scuba Dive",
     images: [
       {
-        url: "/images/netrani-diver.png",
+        url: "/images/og/netrani-diver-og.jpg",
         width: 1200,
         height: 630,
         alt: "Scuba diver exploring vibrant coral reef ecosystem at Netrani Island with Netrani Scuba Dive",
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     title: "Netrani Scuba Diving Package | Netrani Scuba Dive",
     description:
       "Complete Netrani Island scuba diving packages. Official price starting at ₹3,500 with gear, 1:1 instructor, and HD photos included.",
-    images: ["/images/netrani-diver.png"],
+    images: ["/images/og/netrani-diver-og.jpg"],
   },
 };
 
@@ -325,7 +325,7 @@ export default function NetraniScubaDiving() {
       "@id": "https://www.netraniscubadive.in/netrani-scuba-diving/#service",
       "name": "Netrani Island Scuba Diving Package",
       "serviceType": "Scuba Diving Excursion",
-      "image": "https://www.netraniscubadive.in/images/netrani-diver.png",
+      "image": "https://www.netraniscubadive.in/images/og/netrani-diver-og.jpg",
       "description": "Full Netrani Island scuba diving experience with Netrani Scuba Dive. Includes scenic boat crossing, 30-40 mins dive time, gear rental, PADI instructor guidance, and free HD photos & videos.",
       "provider": {
         "@type": "SportsActivityLocation",

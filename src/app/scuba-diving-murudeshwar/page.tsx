@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     locale: "en_IN",
     images: [
       {
-        url: "/images/netrani-diver.png",
+        url: "/images/og/netrani-diver-og.jpg",
         width: 1200,
         height: 630,
         alt: "Netrani Island scuba diving with Netrani Scuba Dive",
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     title: "Netrani Scuba Diving Price from ₹1,999 | Netrani Scuba Dive",
     description:
       "Netrani scuba from ₹1,999 Intro Try Dive & ₹3,500 Deep Reef Dive with inclusion, eligibility, booking and weather-policy checks.",
-    images: ["/images/netrani-diver.png"],
+    images: ["/images/og/netrani-diver-og.jpg"],
   },
 };
 

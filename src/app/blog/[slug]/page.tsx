@@ -51,7 +51,7 @@ export async function generateMetadata({
       siteName: "Netrani Scuba Dive",
       images: [
         {
-          url: post.coverImage || "/images/netrani-scuba-cover.png",
+          url: (post.ogImage ?? post.coverImage) || "/images/netrani-scuba-cover.png",
           width: 1200,
           height: 630,
           alt: post.title,
@@ -65,7 +65,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: pageTitle,
       description: pageDescription,
-      images: [post.coverImage || "/images/netrani-scuba-cover.png"],
+      images: [(post.ogImage ?? post.coverImage) || "/images/netrani-scuba-cover.png"],
     },
   };
 }
@@ -463,7 +463,7 @@ export default async function BlogPostPage({ params }: PageProps) {
       "headline": post.title,
       "description": post.description,
       "datePublished": formatIsoDate(post.date),
-      "image": `https://www.netraniscubadive.in${post.coverImage || "/images/netrani-scuba-cover.png"}`,
+      "image": `https://www.netraniscubadive.in${(post.ogImage ?? post.coverImage) || "/images/netrani-scuba-cover.png"}`,
       "author": {
         "@type": "Organization",
         "name": "Netrani Scuba Dive",
