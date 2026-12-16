@@ -163,7 +163,7 @@ export async function POST(request: Request) {
       {
         success: true,
         message:
-          "Booking enquiry submitted successfully. Our certified dive coordinator will contact you shortly.",
+          "Booking enquiry submitted successfully. Our booking coordinator will contact you shortly.",
         booking: {
           fullName: fullName.trim(),
           phone: standardPhone,

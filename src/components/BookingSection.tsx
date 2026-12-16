@@ -267,7 +267,7 @@ export default function BookingSection() {
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#ffd731] text-black border border-black shadow-[2px_2px_0px_#000000]">
             <span className="w-2.5 h-2.5 rounded-full bg-[#fb4903] animate-pulse"></span>
             <span className="font-bold text-xs uppercase tracking-[0.032em]">
-              Instant Slot Reservation Desk
+              Slot Booking Enquiry Desk
             </span>
           </div>
 
@@ -276,7 +276,7 @@ export default function BookingSection() {
           </h2>
 
           <p className="text-black/80 text-sm md:text-base leading-relaxed font-medium pt-1 max-w-2xl mx-auto">
-            Reserve your morning boat trip to Netrani Island (08:00–09:00 AM reporting) with 1:1 dive guide assistance. Complete the quick form below for instant booking confirmation.
+            Submit your booking enquiry for the morning boat trip to Netrani Island (08:00–09:00 AM reporting) with 1:1 dive guide assistance. Our desk will call or WhatsApp you shortly to confirm boat availability, reporting details, and the ₹500 per-person advance deposit.
           </p>
 
           {/* Key Highlights Trust Row */}
@@ -612,11 +612,11 @@ export default function BookingSection() {
                       {isSubmitting ? (
                         <>
                           <span className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin"></span>
-                          <span>Confirming Slot...</span>
+                          <span>Submitting Enquiry...</span>
                         </>
                       ) : (
                         <>
-                          <span>Book Your Slot</span>
+                          <span>Request Booking Slot</span>
                           <span className="w-2.5 h-2.5 rounded-full bg-[#55db9c]"></span>
                           <span>→</span>
                         </>

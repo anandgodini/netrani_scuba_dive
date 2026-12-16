@@ -284,7 +284,7 @@ export function generateCustomerConfirmationHtml(data: BookingNotificationData):
           <tr>
             <td style="padding: 28px 32px;">
               <p style="margin: 0 0 20px 0; font-size: 15px; line-height: 1.5; color: #111111;">
-                Our certified dive coordinator is reviewing your preferred slot and will call/WhatsApp you shortly to confirm boat seating and give you the Murudeshwar beach reporting directions.
+                Our booking coordinator is reviewing your preferred slot and will call/WhatsApp you shortly to confirm boat seating, the ₹500 per-person advance deposit details, and your Murudeshwar beach reporting directions.
               </p>
 
               <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="border: 1px solid #000000; border-radius: 16px; overflow: hidden; background-color: #ffffff; margin-bottom: 24px;">
@@ -356,7 +356,7 @@ Requested Details:
 - Booking Date: ${data.bookingDate}
 - Contact Phone: ${data.phone}
 
-Our certified dive coordinator will call/WhatsApp you shortly to confirm boat seating and give you the Murudeshwar beach reporting directions.
+Our booking coordinator will call/WhatsApp you shortly to confirm boat seating, the ₹500 per-person advance deposit details, and your Murudeshwar beach reporting directions.
 
 Questions? Call our dive desk at +91 74063 29777 or visit https://www.netraniscubadive.in
   `.trim();
