@@ -1,3 +1,5 @@
+import { formatBookingSessionLabel } from "@/lib/booking-session";
+
 export interface BookingWhatsAppDraft {
   fullName?: string;
   phone?: string;
@@ -32,7 +34,7 @@ export function formatWhatsAppBookingMessage(data: BookingWhatsAppDraft): string
     `📞 *Phone Number:* ${data.phone?.trim() || "Not provided"}`,
     `✉️ *Email Address:* ${data.email?.trim() || "Not provided"}`,
     `📦 *Package:* ${data.package?.trim() || "Not selected"}`,
-    `⏰ *Session:* ${data.session ? `${data.session.trim()} Session` : "Not selected"}`,
+    `⏰ *Session:* ${formatBookingSessionLabel(data.session)}`,
     `📅 *Booking Date:* ${data.bookingDate?.trim() || "Not selected"}`,
   ];
 

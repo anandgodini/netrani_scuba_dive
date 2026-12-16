@@ -1,5 +1,6 @@
 import { Resend } from "resend";
 import nodemailer from "nodemailer";
+import { formatBookingSessionLabel } from "@/lib/booking-session";
 
 export interface BookingNotificationData {
   fullName: string;
@@ -161,7 +162,7 @@ export function generateBookingEmailHtml(data: BookingNotificationData): string 
                     Selected Session
                   </td>
                   <td style="padding: 12px 18px; font-size: 14px; font-weight: 800; color: #000000; border-bottom: 1px solid #e0e0e0;">
-                    ${data.session} Session
+                    ${formatBookingSessionLabel(data.session)}
                   </td>
                 </tr>
                 <tr>
@@ -233,7 +234,7 @@ Customer Name:      ${data.fullName}
 Phone Number:       ${data.phone}
 Customer Email:     ${data.email}
 Selected Package:   ${data.package}
-Selected Session:   ${data.session}
+Selected Session:   ${formatBookingSessionLabel(data.session)}
 Booking Date:       ${data.bookingDate}
 Submitted At:       ${data.submittedAt}
 
@@ -298,7 +299,7 @@ export function generateCustomerConfirmationHtml(data: BookingNotificationData):
                 </tr>
                 <tr>
                   <td style="padding: 10px 16px; font-size: 13px; font-weight: 700; color: #555; border-bottom: 1px solid #e0e0e0;">Session</td>
-                  <td style="padding: 10px 16px; font-size: 13px; font-weight: 800; color: #000; border-bottom: 1px solid #e0e0e0;">${data.session} Session</td>
+                  <td style="padding: 10px 16px; font-size: 13px; font-weight: 800; color: #000; border-bottom: 1px solid #e0e0e0;">${formatBookingSessionLabel(data.session)}</td>
                 </tr>
                 <tr>
                   <td style="padding: 10px 16px; font-size: 13px; font-weight: 700; color: #555; border-bottom: 1px solid #e0e0e0;">Booking Date</td>
@@ -313,9 +314,9 @@ export function generateCustomerConfirmationHtml(data: BookingNotificationData):
               <div style="background-color: #f7f7f7; border: 1px solid #000000; border-radius: 12px; padding: 16px; font-size: 13px; line-height: 1.5; color: #222222; margin-bottom: 24px;">
                 <strong>What&apos;s Included:</strong>
                 <ul style="margin: 8px 0 0 0; padding-left: 20px;">
-                  <li>1:1 Certified PADI Dive Master assistance (zero swimming required)</li>
+                  <li>1:1 Dive Guide Assistance (zero swimming required)</li>
                   <li>Boat cruise from Murudeshwar Beach to Netrani Island &amp; back</li>
-                  <li>Complimentary 4K HD underwater action photos &amp; video recording</li>
+                  <li>Complimentary HD underwater action photos &amp; video recording</li>
                   <li>All scuba gear, sanitized wetsuits, mask, and life vest</li>
                 </ul>
               </div>
@@ -351,7 +352,7 @@ We have received your advance scuba diving booking request for Netrani Island.
 
 Requested Details:
 - Package: ${data.package}
-- Session: ${data.session}
+- Session: ${formatBookingSessionLabel(data.session)}
 - Booking Date: ${data.bookingDate}
 - Contact Phone: ${data.phone}
 
@@ -374,7 +375,7 @@ export async function sendBookingNotificationEmail(
 ): Promise<EmailDispatchResult> {
   const recipient = getOwnerEmail();
   const fromEmail = getSenderEmail();
-  const subject = `🤿 New Scuba Booking Enquiry: ${data.fullName} - ${data.bookingDate} (${data.session})`;
+  const subject = `🤿 New Scuba Booking Enquiry: ${data.fullName} - ${data.bookingDate} (${formatBookingSessionLabel(data.session)})`;
   const html = generateBookingEmailHtml(data);
   const text = generateBookingEmailText(data);
 

@@ -180,7 +180,7 @@ export default function IntroScubaDiving() {
     },
     {
       q: "What is the total duration of the trip?",
-      a: "The activity is structured as a comprehensive morning sea expedition. Reporting begins around 8:00 AM, followed by the boat cruise to Netrani, guided dive turns, surface snorkeling, and a return to Murudeshwar beach by early afternoon.",
+      a: "The activity runs within the 8:00 AM to 3:00 PM daily operating window, subject to sea conditions. Morning reporting is generally scheduled around 8:00–9:00 AM (approx. 60–75 minutes boat crossing each way, depending on vessel and weather), with return to Murudeshwar beach typically around 2:30 PM to 3:30 PM.",
     },
     {
       q: "How deep will I go during the Intro Try Dive?",
@@ -352,7 +352,6 @@ export default function IntroScubaDiving() {
           {/* Price Module — White Pill with 1px Black Border */}
           <div className="inline-flex flex-wrap items-center gap-4 p-4 px-8 bg-white border border-black rounded-full shadow-[4px_4px_0px_#000000]">
             <p className="text-4xl md:text-5xl font-extrabold text-black tracking-tight">₹1,999</p>
-            <p className="text-neutral-500 line-through font-bold text-2xl">₹3,000</p>
             <span className="px-3.5 py-1 bg-[#55db9c] text-black font-bold text-xs uppercase tracking-[0.032em] rounded-full border border-black">
               per person
             </span>

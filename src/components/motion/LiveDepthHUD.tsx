@@ -37,38 +37,38 @@ export default function LiveDepthHUD() {
     if (d < 4) {
       return {
         name: "Surface Calm",
-        sub: "Boat Anchorage",
+        sub: "Boat Anchorage (0M)",
         color: "#bfe5ff",
         textColor: "#000000",
       };
     }
-    if (d < 10) {
+    if (d < 9) {
       return {
-        name: "Coral Try Dive",
-        sub: "Shallow Reef 5M-8M",
+        name: "Beginner Try Dive",
+        sub: "Beginner: 5M–8M Reef",
         color: "#55db9c",
         textColor: "#000000",
       };
     }
-    if (d < 18) {
+    if (d <= 12.5) {
       return {
-        name: "Pinnacle Reef",
-        sub: "Coral Gardens 12M",
+        name: "Beginner 12M Max",
+        sub: "Beginner Packages: Up to 12M",
         color: "#ffd731",
         textColor: "#000000",
       };
     }
-    if (d < 26) {
+    if (d < 20) {
       return {
-        name: "Pelagic Trench",
-        sub: "Moray & Rays 20M+",
+        name: "Certified Reef Zone",
+        sub: "Certified Divers: 12M–20M",
         color: "#e9ccff",
         textColor: "#000000",
       };
     }
     return {
-      name: "Sanctuary Floor",
-      sub: "Deep Abyss 30M",
+      name: "Certified Diver Depth",
+      sub: "Certified Divers Only: 20M–30M",
       color: "#4da2ff",
       textColor: "#000000",
     };

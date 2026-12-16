@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     "cost of scuba diving in murudeshwar",
     "scuba diving for non swimmers murudeshwar",
     "murudeshwar water sports",
-    "padi scuba diving murudeshwar",
+    "guided scuba diving murudeshwar",
   ],
   alternates: {
     canonical: "https://www.netraniscubadive.in/scuba-diving-murudeshwar",
@@ -100,7 +100,7 @@ export default function ScubaDivingMurudeshwar() {
             <DiverMaskSticker label="NETRANI 12M" />
           </div>
           <div className="absolute bottom-6 right-24 hidden xl:block -rotate-6 animate-float-reverse">
-            <TankSticker label="PADI CENTER" />
+            <TankSticker label="NETRANI SCUBA" />
           </div>
         </div>
         <div className="service-container relative z-10">
@@ -146,7 +146,7 @@ export default function ScubaDivingMurudeshwar() {
                 <span>Intro &amp; Deep Reef slots</span>
               </div>
               <div className="netrani-trust-item">
-                <strong>PADI</strong>
+                <strong>Credentials</strong>
                 <span>check the assigned centre listing</span>
               </div>
               <div className="netrani-trust-item">
@@ -266,7 +266,7 @@ export default function ScubaDivingMurudeshwar() {
                   <i className="ri-whatsapp-line" aria-hidden="true"></i> Confirm Inclusions
                 </a>
                 <a href="#testimonials" className="btn-3d netrani-btn-blue">
-                  <i className="ri-chat-check-line" aria-hidden="true"></i> See Booking Scenarios
+                  <i className="ri-chat-check-line" aria-hidden="true"></i> See Dive Photos
                 </a>
               </div>
             </div>
@@ -315,13 +315,13 @@ export default function ScubaDivingMurudeshwar() {
               <div className="netrani-split">
                 <div>
                   <span className="section__subtitle">Trusted booking help</span>
-                  <h2 className="section__title netrani-h2">Why book Netrani scuba through Book Murudeshwar?</h2>
+                  <h2 className="section__title netrani-h2">Why book Netrani scuba through Netrani Scuba Dive?</h2>
                   <p className="section__description">
                     We provide local booking support for travellers comparing scuba diving in Murudeshwar. Ask us to
                     identify the proposed operator and set out the price, inclusions, reporting time and weather terms
                     in writing. Pay only after those details and the cancellation policy are clear.
                   </p>
-                  <div className="netrani-proof-grid" aria-label="Book Murudeshwar scuba proof">
+                  <div className="netrani-proof-grid" aria-label="Netrani Scuba Dive booking information">
                     {pageData.whyBookReasoning.map((item, idx) => (
                       <div key={idx} className="netrani-proof">
                         <i className={item.icon} aria-hidden="true"></i>
@@ -360,12 +360,12 @@ export default function ScubaDivingMurudeshwar() {
         <div className="service-container">
           <div className="service-card">
             <div className="service-card__body">
-              <span className="section__subtitle">Booking examples</span>
-              <h2 className="section__title netrani-h2">Useful booking scenarios &amp; visual gallery</h2>
+              <span className="section__subtitle">Dive gallery</span>
+              <h2 className="section__title netrani-h2">Underwater Dive Gallery</h2>
               <p className="section__description">
-                These graphics are retained as <strong>editorial examples</strong> of useful booking conversations and actual scuba explorations around Netrani. Use them to see what to ask about price, eligibility, weather and media delivery; request independently verifiable recent reviews for the assigned operator if those matter to your decision.
+                These three underwater photographs illustrate rocky reef marine life and recreational scuba diving around Netrani. When planning your booking, confirm price, eligibility, weather terms, media delivery, and request independently verifiable recent reviews for the assigned operator if those matter to your decision.
               </p>
-              <div className="netrani-testimonial-grid" aria-label="Illustrative scuba booking conversation scenarios">
+              <div className="netrani-testimonial-grid" aria-label="Underwater dive photographs">
                 {pageData.bookingScenarios.map((scenario, idx) => (
                   <figure key={idx} className="netrani-testimonial-shot">
                     <Image

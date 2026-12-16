@@ -771,7 +771,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                     href="/gallery"
                     className="px-4 py-2 bg-white text-black border border-black hover:bg-[#ffd731] rounded-full transition-colors font-bold"
                   >
-                    Photos &amp; Videos Gallery
+                    Underwater Dive Photos
                   </Link>
                   <Link
                     href="/team"
@@ -802,6 +802,14 @@ export default async function BlogPostPage({ params }: PageProps) {
                 <hr className="border-t border-black/20" />
 
                 <div className="space-y-3 text-xs">
+                  <div className="flex justify-between items-center p-4 bg-[#bfe5ff]/60 rounded-[20px] border border-black">
+                    <div>
+                      <p className="text-black font-bold">Intro Scuba Try Dive</p>
+                      <p className="text-[11px] text-neutral-600 font-medium">10–15 min shallow reef dive (5–8m)</p>
+                    </div>
+                    <span className="text-black font-extrabold text-base">₹1,999</span>
+                  </div>
+
                   <div className="flex justify-between items-center p-4 bg-[#ffd731]/30 rounded-[20px] border border-black">
                     <div>
                       <p className="text-black font-bold">Full Netrani Dive</p>

@@ -38,13 +38,13 @@ export default function Navbar() {
       <div className="w-full bg-[#000000] border-b border-[#000000] overflow-hidden py-1.5 pointer-events-auto select-none transition-colors">
         <div className="slush-marquee-track flex items-center gap-6 whitespace-nowrap text-[12px] font-bold tracking-[0.032em] text-[#ffffff] uppercase font-sans">
           <span>★ NETRANI SCUBA DIVE • KARNATAKA’S HEART-SHAPED CORAL REEF</span>
-          <span className="text-[#ffd731]">• SLOTS FROM ₹3,500</span>
-          <span>• PADI CERTIFIED OCEAN GUIDES</span>
+          <span className="text-[#ffd731]">• SLOTS FROM ₹1,999</span>
+          <span>• GUIDED SCUBA EXPERIENCES</span>
           <span className="text-[#55db9c]">• 100% TRANSPARENT PRICING</span>
           <span>• CALL +91 74063 29777</span>
           <span>★ NETRANI SCUBA DIVE • KARNATAKA’S HEART-SHAPED CORAL REEF</span>
-          <span className="text-[#ffd731]">• SLOTS FROM ₹3,500</span>
-          <span>• PADI CERTIFIED OCEAN GUIDES</span>
+          <span className="text-[#ffd731]">• SLOTS FROM ₹1,999</span>
+          <span>• GUIDED SCUBA EXPERIENCES</span>
           <span className="text-[#55db9c]">• 100% TRANSPARENT PRICING</span>
           <span>• CALL +91 74063 29777</span>
         </div>

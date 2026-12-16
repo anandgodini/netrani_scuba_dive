@@ -1,4 +1,9 @@
 import { sendBookingNotificationEmail } from "@/lib/email";
+import { isValidBookingPackage } from "@/lib/booking-packages";
+import {
+  BOOKING_SESSION_LABEL,
+  isValidBookingSession,
+} from "@/lib/booking-session";
 
 export async function POST(request: Request) {
   try {
@@ -63,17 +68,13 @@ export async function POST(request: Request) {
         ? `+91 ${cleanDigits.slice(0, 5)} ${cleanDigits.slice(5)}`
         : `+91 ${cleanDigits.slice(2, 7)} ${cleanDigits.slice(7)}`;
 
-    // Field 3: Package — Required dropdown with ₹3,500 and ₹4,500 options
-    if (
-      !selectedPackage ||
-      typeof selectedPackage !== "string" ||
-      (!selectedPackage.includes("3,500") && !selectedPackage.includes("4,500"))
-    ) {
+    // Field 3: Package — Strictly allow only the three approved scuba packages (₹1,999, ₹3,500, ₹4,500)
+    if (!isValidBookingPackage(selectedPackage)) {
       return Response.json(
         {
           success: false,
           error:
-            "Please select a valid scuba package (₹3,500 or ₹4,500 option).",
+            "Please select a valid scuba package (₹1,999, ₹3,500, or ₹4,500 option).",
         },
         { status: 400 }
       );
@@ -95,16 +96,12 @@ export async function POST(request: Request) {
       );
     }
 
-    // Field 5: Session — Required dropdown with Day and Afternoon options
-    if (
-      !session ||
-      typeof session !== "string" ||
-      !["Day", "Afternoon"].includes(session.trim())
-    ) {
+    // Field 5: Session — Accept only canonical Morning reporting window
+    if (!isValidBookingSession(session)) {
       return Response.json(
         {
           success: false,
-          error: "Please select a session (Day or Afternoon).",
+          error: `Only the ${BOOKING_SESSION_LABEL} session is available.`,
         },
         { status: 400 }
       );

@@ -75,7 +75,7 @@ export default function Home() {
   const faqs = [
     {
       q: "How much does scuba diving cost at Netrani Island per person?",
-      a: "Netrani Scuba Dive package prices start at ₹3,500 for the Netrani Island Deep Reef Dive (30–40 minutes underwater) and ₹4,500 for the VIP Extended Experience (45–55 minutes underwater). Both packages include the scenic boat cruise to Netrani Island, full gear rental, personal 1:1 certified divemaster guidance, surface snorkeling, and complimentary HD photos and videos.",
+      a: "Netrani Scuba Dive package prices start at ₹1,999 for the Intro Scuba Try Dive (10–15 minutes underwater at 5–8 metres), ₹3,500 for the Netrani Island Deep Reef Dive (30–40 minutes underwater up to 12 metres), and ₹4,500 for the VIP Extended Experience (45–55 minutes underwater up to 12 metres). All three scuba packages include the boat cruise to Netrani Island, full gear rental, personal 1:1 certified instructor guidance, and complimentary HD photos and videos; the ₹3,500 and ₹4,500 packages also include surface snorkeling and onboard refreshments.",
       link: "/blog/murudeshwar-scuba-diving-price-cost",
       linkText: "View Complete Pricing Guide ->",
     },
@@ -99,7 +99,7 @@ export default function Home() {
     },
     {
       q: "What is the daily schedule and boat departure time for Netrani Island?",
-      a: "Boats depart daily between 8:00 AM and 9:00 AM from Murudeshwar beach. The boat journey to Netrani Island takes approximately 60 to 75 minutes. After dive rotations and surface snorkeling, the boat returns to Murudeshwar by 2:30 PM to 3:30 PM. Advance reservation is recommended.",
+      a: "Morning reporting and boat departures are generally scheduled between 8:00 AM and 9:00 AM from Murudeshwar beach, subject to booking confirmation and sea conditions. The boat journey to Netrani Island takes approximately 60 to 75 minutes depending on vessel and weather, with return to Murudeshwar typically around 2:30 PM to 3:30 PM. Advance reservation is recommended.",
       link: "/blog/scuba-diving-timings",
       linkText: "Check Daily Schedule Guide ->",
     },
@@ -153,7 +153,7 @@ export default function Home() {
     },
     {
       q: "Are underwater photos and videos included in the package price?",
-      a: "Yes. High-definition underwater photos and action video clips captured by your instructor are included free of charge with both the ₹3,500 Netrani Deep Dive and ₹4,500 VIP Extended Experience. Media files are transferred directly to your mobile phone or shared via private cloud link on the same day.",
+      a: "Yes. High-definition underwater photos and action video clips captured by your instructor are included free of charge with all three scuba packages: the ₹1,999 Intro Scuba Try Dive, the ₹3,500 Netrani Deep Dive, and the ₹4,500 VIP Extended Experience (the ₹1,500 Non-Diver Boat Pass excludes scuba gear and underwater media). Media files are transferred directly to your mobile phone or shared via private cloud link on the same day.",
       link: "/blog/netrani-island-scuba-diving-photos-and-videos",
       linkText: "Learn About Underwater Media ->",
     },
@@ -345,14 +345,14 @@ export default function Home() {
           {/* Sticker Badges Row rendered visibly in initial HTML */}
           <div className="flex flex-wrap items-center justify-center gap-3 mb-8 md:mb-10">
             <span className="slush-sticker-badge bg-[#ffd731] text-black shadow-[2px_2px_0px_#000000] font-bold">
-              <span className="text-black">★★★★★</span> 5,000+ Happy Customers
+              Murudeshwar Departure
             </span>
             <span className="slush-sticker-badge bg-[#55db9c] text-black shadow-[2px_2px_0px_#000000]">
               <span className="w-2.5 h-2.5 rounded-full bg-black animate-pulse-glow"></span>
               ★ Netrani Island Coral Sanctuary
             </span>
             <span className="slush-sticker-badge bg-[#e9ccff] text-black hidden sm:inline-flex shadow-[2px_2px_0px_#000000]">
-              PADI Certified Guides
+              Guided Dive Experiences
             </span>
             <span className="slush-sticker-badge bg-white text-black hidden md:inline-flex shadow-[2px_2px_0px_#000000]">
               October – May Diving Season
@@ -374,7 +374,7 @@ export default function Home() {
           {/* Soft Highlight Sticker Chips rendered visibly in initial HTML */}
           <div className="flex flex-wrap justify-center gap-3 max-w-4xl mb-10 md:mb-12">
             <span className="px-4 py-2 rounded-full bg-white border border-black text-xs font-bold uppercase tracking-[0.032em] shadow-[2px_2px_0px_#000000] hover:bg-[#ffd731] transition-colors">
-              Transparent Pricing from ₹3,500
+              Transparent Pricing from ₹1,999
             </span>
             <span className="px-4 py-2 rounded-full bg-white border border-black text-xs font-bold uppercase tracking-[0.032em] shadow-[2px_2px_0px_#000000] hover:bg-[#d8efff] transition-colors">
               Morning Boat Slots 8:00–9:00 AM
@@ -417,6 +417,14 @@ export default function Home() {
             </a>
 
             <Link
+              href="/intro-scuba-diving"
+              className="slush-pill-btn bg-[#ffd731] text-black text-sm md:text-base px-8 py-4 shadow-[4px_4px_0px_#000000] hover:shadow-[2px_2px_0px_#000000] hover:bg-[#ffe466]"
+            >
+              <span>Intro Try Dive (₹1,999)</span>
+              <span>→</span>
+            </Link>
+
+            <Link
               href="/netrani-scuba-diving"
               className="slush-pill-btn bg-white text-black text-sm md:text-base px-8 py-4 shadow-[4px_4px_0px_#000000] hover:shadow-[2px_2px_0px_#000000] hover:bg-[#e9ccff]"
             >
@@ -425,18 +433,18 @@ export default function Home() {
             </Link>
           </div>
 
-          {/* Mobile / Tablet 5,000+ Happy Customers Highlight */}
+          {/* Mobile / Tablet Service Highlight */}
           <div className="md:hidden mt-6 inline-flex items-center gap-3 bg-white border border-black rounded-full px-5 py-2.5 shadow-[3px_3px_0px_#000000]">
             <div className="flex -space-x-1.5">
               <span className="w-6 h-6 rounded-full bg-[#55db9c] border border-black flex items-center justify-center text-[10px]">🤿</span>
-              <span className="w-6 h-6 rounded-full bg-[#ffd731] border border-black flex items-center justify-center text-[10px]">⭐</span>
+              <span className="w-6 h-6 rounded-full bg-[#ffd731] border border-black flex items-center justify-center text-[10px]">🌊</span>
             </div>
             <div className="text-left leading-tight">
               <div className="text-[11px] font-extrabold text-black uppercase tracking-tight">
-                5,000+ Happy Customers
+                Netrani Island Scuba Trips
               </div>
               <div className="text-[10px] text-black/70 font-semibold">
-                Rated 4.9/5 by Netrani Divers
+                Guided Reef Diving • Booking Assistance
               </div>
             </div>
           </div>
@@ -453,24 +461,24 @@ export default function Home() {
                     Guided Netrani Island Diving &amp; Marine Coral Excursions
                   </p>
                   <p className="text-xs text-black/75 font-medium">
-                    Murudeshwar, Karnataka • 1:1 PADI Certified Guides • Sanitized Equipment
+                    Murudeshwar, Karnataka • 1:1 Guided Dive Experiences • Sanitized Equipment
                   </p>
                 </div>
               </div>
 
-              {/* Prominent Hero Statistics Area: 5,000+ Happy Customers */}
+              {/* Hero Service & Departure Summary */}
               <div className="flex items-center gap-3 px-6 border-x border-black/20">
                 <div className="flex -space-x-2">
                   <span className="w-9 h-9 rounded-full bg-[#55db9c] border border-black flex items-center justify-center text-xs font-bold shadow-sm">🤿</span>
                   <span className="w-9 h-9 rounded-full bg-[#ffd731] border border-black flex items-center justify-center text-xs font-bold shadow-sm">🌊</span>
-                  <span className="w-9 h-9 rounded-full bg-[#e9ccff] border border-black flex items-center justify-center text-xs font-bold shadow-sm">⭐</span>
+                  <span className="w-9 h-9 rounded-full bg-[#e9ccff] border border-black flex items-center justify-center text-xs font-bold shadow-sm">🧭</span>
                 </div>
                 <div className="text-left">
-                  <div className="flex items-center gap-1 text-[#fb4903] text-xs font-bold">
-                    ★★★★★ <span className="text-black font-extrabold text-sm ml-1">4.9/5</span>
+                  <div className="text-black font-extrabold text-xs uppercase tracking-tight">
+                    Guided Reef Diving
                   </div>
-                  <span className="text-black text-xs font-extrabold uppercase tracking-tight block">
-                    5,000+ Happy Customers
+                  <span className="text-black/75 text-xs font-semibold block">
+                    Netrani Island Scuba Trips • Booking Assistance
                   </span>
                 </div>
               </div>
@@ -481,10 +489,7 @@ export default function Home() {
                     <span className="text-xs font-bold text-black/60 mr-1.5 uppercase tracking-wider">
                       Starts at
                     </span>
-                    ₹3,500
-                  </span>
-                  <span className="text-black/50 text-sm line-through font-bold">
-                    ₹4,500
+                    ₹1,999
                   </span>
                 </div>
                 <a
@@ -549,10 +554,10 @@ export default function Home() {
             <StaggerItem distance={36} className="h-full">
               <div className="bg-[#e9ccff] border border-black p-7 rounded-[30px] shadow-[4px_4px_0px_#000000] hover:-translate-y-1 transition-all duration-300 h-full flex flex-col justify-between">
                 <div>
-                  <span className="text-3xl md:text-5xl font-extrabold font-lateral text-black tracking-tight block">20M+</span>
-                  <span className="text-xs font-bold text-black uppercase tracking-[0.032em] block mt-1">Pelagic Blue Trench</span>
+                  <span className="text-3xl md:text-5xl font-extrabold font-lateral text-black tracking-tight block">20M - 30M</span>
+                  <span className="text-xs font-bold text-black uppercase tracking-[0.032em] block mt-1">Certified Diver Depth Profile</span>
                 </div>
-                <p className="text-xs text-black/80 mt-2 font-medium leading-relaxed">Stingrays, moray eels, barracudas, and sea turtles</p>
+                <p className="text-xs text-black/80 mt-2 font-medium leading-relaxed">Outer reef zones (20–30m) for certified divers only; beginner packages cap at 12m</p>
               </div>
             </StaggerItem>
           </StaggerGroup>
@@ -580,8 +585,88 @@ export default function Home() {
             </p>
           </ScrollReveal>
 
-          <StaggerGroup className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-5xl mx-auto" staggerDelay={0.14}>
-            {/* Card 1: Full Netrani Dive — White Slush Card with 1px black outline */}
+          <StaggerGroup className="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-6xl mx-auto" staggerDelay={0.14}>
+            {/* Card 1: Intro Scuba Try Dive — White Slush Card */}
+            <StaggerItem distance={44}>
+              <div className="group relative rounded-[36px] overflow-hidden bg-[#ffffff] border border-black flex flex-col p-8 md:p-10 transition-transform hover:-translate-y-1 h-full">
+                <div className="h-64 rounded-[24px] overflow-hidden relative shrink-0 mb-6 border border-black">
+                  <Image
+                    alt="First-time beginner diver experiencing Intro Scuba Try Dive at Netrani Island with Netrani Scuba Dive"
+                    src="/images/colorblock/intro-dive.jpg"
+                    fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 400px"
+                    className="object-cover group-hover:scale-105 transition-transform duration-700"
+                  />
+                  <div className="absolute top-4 right-4 bg-[#55db9c] text-black font-bold text-xs px-3.5 py-1 rounded-full border border-black uppercase tracking-[0.032em]">
+                    Beginner Special
+                  </div>
+                </div>
+
+                <div className="flex-grow flex flex-col text-black">
+                  <div className="bg-[#bfe5ff] border border-black rounded-full py-1 px-3.5 inline-block mb-3.5 self-start">
+                    <span className="text-[11px] font-bold text-black uppercase tracking-[0.032em]">
+                      Try Dive Experience
+                    </span>
+                  </div>
+                  <h3 className="text-2xl md:text-3xl font-lateral font-extrabold text-black mb-4 leading-[0.85] uppercase">
+                    Intro Scuba <br /> Try Dive
+                  </h3>
+                  <ul className="space-y-3 mb-8 text-black/85 text-sm flex-grow font-medium">
+                    <li className="flex items-start gap-3">
+                      <span className="w-5 h-5 rounded-full bg-[#55db9c] border border-black flex items-center justify-center text-xs font-bold shrink-0">✓</span>
+                      <span>
+                        19 km scenic offshore boat cruise to <strong className="text-black font-bold">Netrani Island</strong>
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <span className="w-5 h-5 rounded-full bg-[#55db9c] border border-black flex items-center justify-center text-xs font-bold shrink-0">✓</span>
+                      <span>
+                        10 to 15 minutes shallow reef dive (5–8m depth)
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <span className="w-5 h-5 rounded-full bg-[#55db9c] border border-black flex items-center justify-center text-xs font-bold shrink-0">✓</span>
+                      <span>Dedicated 1:1 certified instructor supervision</span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <span className="w-5 h-5 rounded-full bg-[#55db9c] border border-black flex items-center justify-center text-xs font-bold shrink-0">✓</span>
+                      <span>Complimentary HD underwater photos &amp; videos</span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <span className="w-5 h-5 rounded-full bg-[#55db9c] border border-black flex items-center justify-center text-xs font-bold shrink-0">✓</span>
+                      <span>Equipment briefing &amp; sanitized diving gear rental</span>
+                    </li>
+                  </ul>
+
+                  <div className="flex items-baseline gap-2.5 mb-7 mt-auto pt-4 border-t border-black/20">
+                    <span className="text-black text-3xl md:text-5xl font-extrabold font-lateral tracking-tight">
+                      ₹1,999
+                    </span>
+                    <span className="text-black/70 text-xs font-bold uppercase tracking-wider">
+                      / Person
+                    </span>
+                  </div>
+
+                  <div className="flex gap-3">
+                    <Link
+                      href="/intro-scuba-diving"
+                      className="flex-1 flex items-center justify-center bg-[#ffffff] hover:bg-[#dceeff] border border-black text-black font-bold text-xs py-3.5 px-4 rounded-full transition-transform active:scale-95 text-center uppercase tracking-[0.032em]"
+                    >
+                      Intro Details
+                    </Link>
+                    <a
+                      href="#booking-form"
+                      className="flex-1 flex items-center justify-center gap-2 bg-[#000000] hover:bg-neutral-800 text-white font-bold text-xs py-3.5 px-4 rounded-full border border-black transition-transform active:scale-95 text-center uppercase tracking-[0.032em]"
+                    >
+                      <span>Book Intro Dive</span>
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#55db9c]"></span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </StaggerItem>
+
+            {/* Card 2: Full Netrani Dive — White Slush Card with 1px black outline */}
             <StaggerItem distance={44}>
               <div className="group relative rounded-[36px] overflow-hidden bg-[#ffffff] border border-black flex flex-col p-8 md:p-10 transition-transform hover:-translate-y-1 h-full">
                 <div className="h-64 rounded-[24px] overflow-hidden relative shrink-0 mb-6 border border-black">
@@ -621,7 +706,7 @@ export default function Home() {
                     </li>
                     <li className="flex items-start gap-3">
                       <span className="w-5 h-5 rounded-full bg-[#55db9c] border border-black flex items-center justify-center text-xs font-bold shrink-0">✓</span>
-                      <span>One-on-one certified PADI / SSI divemaster by your side</span>
+                      <span>One-on-one guided dive supervision by your side</span>
                     </li>
                     <li className="flex items-start gap-3">
                       <span className="w-5 h-5 rounded-full bg-[#55db9c] border border-black flex items-center justify-center text-xs font-bold shrink-0">✓</span>
@@ -644,9 +729,6 @@ export default function Home() {
                   <div className="flex items-baseline gap-2.5 mb-7 mt-auto pt-4 border-t border-black/20">
                     <span className="text-black text-3xl md:text-5xl font-extrabold font-lateral tracking-tight">
                       ₹3,500
-                    </span>
-                    <span className="text-black/50 text-base line-through font-bold">
-                      ₹4,500
                     </span>
                     <span className="text-black/70 text-xs font-bold uppercase tracking-wider">
                       / Person
@@ -672,13 +754,13 @@ export default function Home() {
               </div>
             </StaggerItem>
 
-            {/* Card 2: VIP Extended Experience — White Slush Card */}
+            {/* Card 3: VIP Extended Experience — White Slush Card */}
             <StaggerItem distance={44}>
               <div className="group relative rounded-[36px] overflow-hidden bg-[#ffffff] border border-black flex flex-col p-8 md:p-10 transition-transform hover:-translate-y-1 h-full">
                 <div className="h-64 rounded-[24px] overflow-hidden relative shrink-0 mb-6 border border-black">
                   <Image
                     alt="VIP extended deep dive with certified divemaster at Netrani Island with Netrani Scuba Dive"
-                    src="/images/colorblock/intro-dive.jpg"
+                    src="/images/colorblock/coral-reef.jpg"
                     fill
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 500px"
                     className="object-cover group-hover:scale-105 transition-transform duration-700"
@@ -712,7 +794,7 @@ export default function Home() {
                     </li>
                     <li className="flex items-start gap-3">
                       <span className="w-5 h-5 rounded-full bg-[#55db9c] border border-black flex items-center justify-center text-xs font-bold shrink-0">✓</span>
-                      <span>One-on-one certified PADI / SSI divemaster by your side</span>
+                      <span>One-on-one guided dive supervision by your side</span>
                     </li>
                     <li className="flex items-start gap-3">
                       <span className="w-5 h-5 rounded-full bg-[#55db9c] border border-black flex items-center justify-center text-xs font-bold shrink-0">✓</span>
@@ -735,9 +817,6 @@ export default function Home() {
                   <div className="flex items-baseline gap-2.5 mb-7 mt-auto pt-4 border-t border-black/20">
                     <span className="text-black text-3xl md:text-5xl font-extrabold font-lateral tracking-tight">
                       ₹4,500
-                    </span>
-                    <span className="text-black/50 text-base line-through font-bold">
-                      ₹6,000
                     </span>
                     <span className="text-black/70 text-xs font-bold uppercase tracking-wider">
                       / Person
@@ -796,7 +875,7 @@ export default function Home() {
                     Package Pricing &amp; Inclusions
                   </h3>
                   <p className="text-sm leading-relaxed text-black/80 mb-6 font-medium">
-                    The Full Netrani Dive starts at ₹3,500 per person, while the VIP Extended Experience is ₹4,500. Both options include the boat cruise, full gear rental, 1:1 instructor guidance, and complimentary HD media.
+                    Intro Scuba Try Dive starts at ₹1,999 per person, the Full Netrani Dive is ₹3,500, and the VIP Extended Experience is ₹4,500. All three scuba options include boat transit, gear rental, 1:1 certified instructor guidance, and complimentary HD media.
                   </p>
                 </div>
                 <div>
@@ -821,7 +900,7 @@ export default function Home() {
                     Morning Departure Schedule
                   </h3>
                   <p className="text-sm leading-relaxed text-black/80 mb-6 font-medium">
-                    Daily dive boats depart between 8:00 AM and 9:00 AM from Murudeshwar beach. The round trip to Netrani Island and dive rotations return to shore by early afternoon.
+                    Morning reporting and boat departures are generally scheduled between 8:00 AM and 9:00 AM from Murudeshwar beach, subject to booking confirmation and sea conditions. After dive rotations at Netrani Island, boats typically return to shore around 2:30 PM to 3:30 PM depending on weather.
                   </p>
                 </div>
                 <div>
@@ -893,7 +972,7 @@ export default function Home() {
                 Three Steps to Verify Your Dive Booking
               </h3>
               <p className="text-sm md:text-base text-black/80 leading-relaxed font-medium">
-                Before paying any advance deposit, verify your operator&apos;s direct contact, review authentic underwater photography, and confirm instructor allocation for total peace of mind.
+                Before paying any advance deposit, verify your operator&apos;s direct contact, view underwater reef photos, and confirm instructor allocation for total peace of mind.
               </p>
             </div>
 
@@ -927,17 +1006,17 @@ export default function Home() {
                       <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"></path><circle cx="12" cy="13" r="3"></circle></svg>
                     </div>
                     <h4 className="text-base font-bold text-black mb-2 uppercase">
-                      Inspect Authentic Underwater Media
+                      Explore Underwater Dive Photos
                     </h4>
                     <p className="text-xs leading-relaxed text-black/75 mb-5 font-medium">
-                      Browse authentic underwater photos and video clips captured by our team at Netrani Island to see actual water clarity and marine life.
+                      Browse underwater dive photos of Netrani Island reef formations, marine life, and recreational scuba sessions.
                     </p>
                   </div>
                   <Link
                     href="/gallery"
                     className="text-xs font-bold text-black hover:underline uppercase tracking-[0.032em]"
                   >
-                    Browse Media Gallery →
+                    Browse Underwater Dive Photos →
                   </Link>
                 </div>
               </StaggerItem>

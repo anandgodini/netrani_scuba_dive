@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     "murudeshwara netrani scuba diving",
     "netrani scuba diving price",
     "netrani island booking",
-    "padi scuba netrani island",
+    "guided scuba netrani island",
   ],
   alternates: {
     canonical: "https://www.netraniscubadive.in/netrani-scuba-diving",
@@ -326,7 +326,7 @@ export default function NetraniScubaDiving() {
       "name": "Netrani Island Scuba Diving Package",
       "serviceType": "Scuba Diving Excursion",
       "image": "https://www.netraniscubadive.in/images/og/netrani-diver-og.jpg",
-      "description": "Full Netrani Island scuba diving experience with Netrani Scuba Dive. Includes scenic boat crossing, 30-40 mins dive time, gear rental, PADI instructor guidance, and free HD photos & videos.",
+      "description": "Full Netrani Island scuba diving experience with Netrani Scuba Dive. Includes scenic boat crossing, 30-40 mins dive time, gear rental, 1:1 dive guide assistance, and free HD photos & videos.",
       "provider": {
         "@type": "SportsActivityLocation",
         "name": "Netrani Scuba Dive",
@@ -345,14 +345,26 @@ export default function NetraniScubaDiving() {
         "@type": "AdministrativeArea",
         "name": "Murudeshwar, Karnataka, India"
       },
-      "offers": {
-        "@type": "Offer",
-        "url": "https://www.netraniscubadive.in/netrani-scuba-diving",
-        "priceCurrency": "INR",
-        "price": "3500",
-        "priceValidUntil": "2027-12-31",
-        "availability": "https://schema.org/InStock"
-      }
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Netrani Island Deep Reef Dive",
+          "url": "https://www.netraniscubadive.in/netrani-scuba-diving",
+          "priceCurrency": "INR",
+          "price": "3500",
+          "priceValidUntil": "2027-12-31",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "VIP Extended Experience",
+          "url": "https://www.netraniscubadive.in/#booking-form",
+          "priceCurrency": "INR",
+          "price": "4500",
+          "priceValidUntil": "2027-12-31",
+          "availability": "https://schema.org/InStock"
+        }
+      ]
     },
     {
       "@context": "https://schema.org",
@@ -419,7 +431,7 @@ export default function NetraniScubaDiving() {
 
         {/* Floating Playful Stickers */}
         <div className="absolute top-28 right-8 md:right-24 z-10 hidden sm:block animate-float-slow">
-          <DiverMaskSticker className="w-16 h-16 md:w-20 md:h-20" label="PADI 12M" />
+          <DiverMaskSticker className="w-16 h-16 md:w-20 md:h-20" label="12M REEF DIVE" />
         </div>
         <div className="absolute bottom-16 right-12 md:right-40 z-10 hidden sm:block animate-float-reverse">
           <TankSticker className="w-14 h-14 md:w-16 md:h-16" label="FULL DIVE" />
@@ -444,7 +456,6 @@ export default function NetraniScubaDiving() {
           {/* Price Module — White Pill with 1px Black Border */}
           <div className="inline-flex flex-wrap items-center gap-4 p-4 px-8 bg-white border border-black rounded-full shadow-[4px_4px_0px_#000000]">
             <p className="text-4xl md:text-5xl font-extrabold text-black tracking-tight">₹3,500</p>
-            <p className="text-neutral-500 line-through font-bold text-2xl">₹4,500</p>
             <span className="px-3.5 py-1 bg-[#55db9c] text-black font-bold text-xs uppercase tracking-[0.032em] rounded-full border border-black">
               per person
             </span>
@@ -553,7 +564,7 @@ export default function NetraniScubaDiving() {
                     The reassuring answer is: <strong className="text-black font-bold bg-[#ffd731] px-2 py-0.5 border border-black rounded">Absolutely, yes.</strong> Scuba diving does not require swimming skills or treading water. You stay effortlessly afloat on the surface wearing your BCD (Buoyancy Control Device) jacket. Underwater, your certified instructor holds your harness, managing your buoyancy, depth, and direction while you simply relax and breathe naturally through your regulator.
                   </p>
                   <p className="border-l-4 border-black pl-4 font-bold text-black bg-[#e9ccff] py-2.5 rounded-r-xl">
-                    Over 70% of our daily participants with Netrani Scuba Dive are first-time non-swimmers who have an unforgettable, secure experience.
+                    First-time divers and eligible non-swimmers can join guided introductory Netrani dives, subject to medical screening, sea conditions, and instructor assessment.
                   </p>
                 </div>
               </div>
@@ -605,7 +616,7 @@ export default function NetraniScubaDiving() {
                 >
                   Murudeshwar scuba timings guide
                 </Link>
-                . This section only shows the usual package flow.
+                . This section only shows the usual package flow; exact reporting and return timings vary with sea conditions.
               </p>
             </div>
             

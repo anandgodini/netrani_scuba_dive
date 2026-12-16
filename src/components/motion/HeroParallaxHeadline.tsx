@@ -64,7 +64,7 @@ export default function HeroParallaxHeadline() {
         className="absolute -top-10 left-2 sm:-left-8 hidden md:block pointer-events-auto"
       >
         <div className="animate-float-slow">
-          <DiverMaskSticker label="PADI 12M DIVE" />
+          <DiverMaskSticker label="12M REEF DIVE" />
         </div>
       </motion.div>
 
@@ -94,7 +94,7 @@ export default function HeroParallaxHeadline() {
         className="absolute -bottom-10 right-4 sm:-right-6 hidden lg:block pointer-events-auto"
       >
         <div className="animate-float-slow">
-          <DepthSticker depth="30M DEPTH" />
+          <DepthSticker depth="20–30M CERTIFIED" />
         </div>
       </motion.div>
 

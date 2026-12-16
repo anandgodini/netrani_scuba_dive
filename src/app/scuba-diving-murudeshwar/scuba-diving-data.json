@@ -430,18 +430,18 @@
   "bookingScenarios": [
     {
       "img": "/images/gallery/gallery-4.webp",
-      "alt": "Illustrative booking scenario and actual scuba exploration photo 1",
-      "caption": "Example questions about booking and dive-day guidance"
+      "alt": "Underwater reef fish swimming near a rocky coral slope",
+      "caption": "Underwater reef fish and marine life near a rocky slope"
     },
     {
       "img": "/images/gallery/gallery-5.webp",
-      "alt": "Illustrative booking scenario and actual scuba exploration photo 2",
-      "caption": "Example questions about price and weather terms"
+      "alt": "Scuba divers underwater wearing masks, regulators, and buoyancy gear",
+      "caption": "Divers underwater gesturing with hand signals"
     },
     {
       "img": "/images/gallery/gallery-6.webp",
-      "alt": "Illustrative booking scenario and actual scuba exploration photo 3",
-      "caption": "Example questions about eligibility and media delivery"
+      "alt": "A group of scuba divers underwater giving the OK hand signal",
+      "caption": "A group of divers underwater giving OK hand signals"
     }
   ],
   "pricingPlans": [
@@ -497,7 +497,7 @@
       "desc": "Extended deep-reef bottom time at Netrani Island with personalized 1:1 divemaster supervision and full media coverage.",
       "features": [
         "45–55 min bottom time",
-        "1:1 PADI/SSI divemaster",
+        "1:1 dive guide supervision",
         "Boat, gear, snacks & HD media"
       ],
       "ctaLink": "https://wa.me/917406329777?text=Hi!%20Please%20share%20VIP%20Extended%20Experience%20(4500)%20slots.",
@@ -600,7 +600,7 @@
       "href": "#faq"
     },
     {
-      "label": "Booking examples",
+      "label": "Dive gallery",
       "href": "#testimonials"
     },
     {
@@ -729,7 +729,7 @@
   ],
   "bookingComparison": [
     {
-      "route": "Book Murudeshwar local support",
+      "route": "Netrani Scuba Dive local support",
       "bestFor": "Travellers who want price, slot, pickup, and inclusion clarity",
       "verify": "Package type, reporting time, media, payment terms, weather plan",
       "risk": "Written details reduce ambiguity but do not remove activity risk"

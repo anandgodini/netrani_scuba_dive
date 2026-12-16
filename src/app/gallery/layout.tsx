@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Netrani Scuba Diving Gallery: Photos & Videos",
+  title: "Netrani Scuba Diving Gallery: Underwater Dive Photos",
   description:
-    "Explore real underwater scuba diving photos and videos from Netrani Island, Murudeshwar. See vibrant coral reefs, exotic marine life, and guided dive moments.",
+    "Explore underwater scuba diving photos from Netrani Island, Murudeshwar. See coral reefs, marine life, and guided dive scenes.",
   keywords: [
     "Netrani scuba diving gallery",
     "Netrani Island underwater photos",
     "Murudeshwar scuba diving photos",
-    "scuba diving videos Netrani",
+    "underwater dive photos Netrani",
     "Netrani coral reef images",
     "Murudeshwar diving pictures",
   ],
@@ -16,9 +16,9 @@ export const metadata: Metadata = {
     canonical: "https://www.netraniscubadive.in/gallery",
   },
   openGraph: {
-    title: "Netrani Scuba Diving Gallery: Photos & Videos",
+    title: "Netrani Scuba Diving Gallery: Underwater Dive Photos",
     description:
-      "Explore real underwater scuba diving photos and videos from Netrani Island, Murudeshwar. See vibrant coral reefs, exotic marine life, and guided dive moments.",
+      "Explore underwater scuba diving photos from Netrani Island, Murudeshwar. See coral reefs, marine life, and guided dive scenes.",
     url: "https://www.netraniscubadive.in/gallery",
     siteName: "Netrani Scuba Dive",
     images: [
@@ -34,9 +34,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Netrani Island Scuba Diving Underwater Gallery | Photos & Videos",
+    title: "Netrani Island Scuba Diving Gallery | Underwater Dive Photos",
     description:
-      "Explore real underwater scuba diving photos and videos from Netrani Island, Murudeshwar with Netrani Scuba Dive. Vibrant coral reefs, exotic marine life & diver moments.",
+      "Explore underwater scuba diving photos from Netrani Island, Murudeshwar with Netrani Scuba Dive. Coral reefs, marine life & diver scenes.",
     images: ["/images/murudeshwara/murudeshwar_scuba_diving.webp"],
   },
 };

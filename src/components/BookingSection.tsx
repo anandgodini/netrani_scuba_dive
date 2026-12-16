@@ -4,6 +4,15 @@ import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import ScrollReveal from "@/components/motion/ScrollReveal";
 import { getWhatsAppBookingUrl } from "@/lib/whatsapp";
+import { BOOKING_PACKAGES, isValidBookingPackage } from "@/lib/booking-packages";
+import {
+  CANONICAL_BOOKING_SESSION,
+  BOOKING_SESSION_LABEL,
+  BOOKING_RETURN_NOTE,
+  isValidBookingSession,
+  normalizeBookingSession,
+  formatBookingSessionLabel,
+} from "@/lib/booking-session";
 
 interface FormData {
   fullName: string;
@@ -24,7 +33,7 @@ export default function BookingSection() {
     phone: "",
     package: "",
     email: "",
-    session: "",
+    session: CANONICAL_BOOKING_SESSION,
     bookingDate: "",
   });
 
@@ -53,7 +62,15 @@ export default function BookingSection() {
         if (saved) {
           const parsed = JSON.parse(saved);
           if (parsed && typeof parsed === "object") {
-            setFormData((prev) => ({ ...prev, ...parsed }));
+            const normalizedSession = normalizeBookingSession(parsed.session);
+            const sanitizedDraft = { ...parsed, session: normalizedSession };
+            setFormData((prev) => ({ ...prev, ...sanitizedDraft }));
+            if (parsed.session !== normalizedSession) {
+              sessionStorage.setItem(
+                "scuba_booking_draft",
+                JSON.stringify(sanitizedDraft)
+              );
+            }
           }
         }
       } catch {}
@@ -81,12 +98,9 @@ export default function BookingSection() {
       newErrors.phone = "Please enter a valid 10-digit Indian mobile number (e.g. 98765 43210).";
     }
 
-    // 3. Package — Required dropdown with ₹3,500 and ₹4,500 options
-    if (
-      !formData.package ||
-      (!formData.package.includes("3,500") && !formData.package.includes("4,500"))
-    ) {
-      newErrors.package = "Please choose a scuba package (₹3,500 or ₹4,500 option).";
+    // 3. Package — Required dropdown with ₹1,999, ₹3,500, and ₹4,500 options
+    if (!isValidBookingPackage(formData.package)) {
+      newErrors.package = "Please choose a valid scuba package (₹1,999, ₹3,500, or ₹4,500 option).";
     }
 
     // 4. Email ID — Required, with email validation
@@ -95,9 +109,9 @@ export default function BookingSection() {
       newErrors.email = "Please enter a valid email address.";
     }
 
-    // 5. Session — Required dropdown with Day and Afternoon options
-    if (!formData.session || !["Day", "Afternoon"].includes(formData.session)) {
-      newErrors.session = "Please select either Day or Afternoon session.";
+    // 5. Session — Required canonical Morning reporting window
+    if (!isValidBookingSession(formData.session)) {
+      newErrors.session = `Please select ${BOOKING_SESSION_LABEL}.`;
     }
 
     // 6. Date of Booking — Required date picker that prevents past dates
@@ -228,7 +242,7 @@ export default function BookingSection() {
       phone: "",
       package: "",
       email: "",
-      session: "",
+      session: CANONICAL_BOOKING_SESSION,
       bookingDate: "",
     });
     if (typeof window !== "undefined") {
@@ -262,19 +276,19 @@ export default function BookingSection() {
           </h2>
 
           <p className="text-black/80 text-sm md:text-base leading-relaxed font-medium pt-1 max-w-2xl mx-auto">
-            Reserve your morning or afternoon boat crossing to Netrani Island with certified 1:1 PADI guide assistance. Complete the quick form below for instant booking confirmation.
+            Reserve your morning boat trip to Netrani Island (08:00–09:00 AM reporting) with 1:1 dive guide assistance. Complete the quick form below for instant booking confirmation.
           </p>
 
           {/* Key Highlights Trust Row */}
           <div className="flex flex-wrap items-center justify-center gap-2.5 pt-3">
             <span className="px-3.5 py-1.5 rounded-full bg-[#d8efff] border border-black text-[11px] font-bold uppercase tracking-wider text-black">
-              ★ 5,000+ Happy Divers
+              Netrani Island Scuba Trips
             </span>
             <span className="px-3.5 py-1.5 rounded-full bg-[#e9ccff] border border-black text-[11px] font-bold uppercase tracking-wider text-black">
-              🤿 1:1 PADI Guide
+              🤿 1:1 Dive Guide Assistance
             </span>
             <span className="px-3.5 py-1.5 rounded-full bg-[#55db9c] border border-black text-[11px] font-bold uppercase tracking-wider text-black">
-              📸 Free 4K HD Photos &amp; Video
+              📸 Free HD Photos &amp; Video
             </span>
             <span className="px-3.5 py-1.5 rounded-full bg-[#ffd731] border border-black text-[11px] font-bold uppercase tracking-wider text-black">
               🛡️ Zero Swimming Required
@@ -327,7 +341,9 @@ export default function BookingSection() {
                   </div>
                   <div className="flex justify-between border-b border-black/15 pb-2">
                     <span className="text-black/60 font-bold uppercase">Session</span>
-                    <span className="text-black font-extrabold">{confirmedBooking.session} Session</span>
+                    <span className="text-black font-extrabold">
+                      {formatBookingSessionLabel(confirmedBooking.session)}
+                    </span>
                   </div>
                   <div className="flex justify-between border-b border-black/15 pb-2">
                     <span className="text-black/60 font-bold uppercase">Date of Booking</span>
@@ -450,7 +466,7 @@ export default function BookingSection() {
                     )}
                   </div>
 
-                  {/* FIELD 3: Package — Required dropdown with ₹3,500 and ₹4,500 options */}
+                  {/* FIELD 3: Package — Required dropdown with ₹1,999, ₹3,500, and ₹4,500 options */}
                   <div className="space-y-1.5">
                     <label
                       htmlFor="booking-package"
@@ -471,12 +487,11 @@ export default function BookingSection() {
                         } rounded-2xl shadow-[3px_3px_0px_#000000] focus:ring-2 focus:ring-[#ffd731] transition-all appearance-none cursor-pointer pr-10`}
                       >
                         <option value="">Select Scuba Package *</option>
-                        <option value="Netrani Scuba Diving Package - ₹3,500">
-                          Netrani Island Scuba Diving Package — ₹3,500 / person
-                        </option>
-                        <option value="VIP Extended Experience - ₹4,500">
-                          VIP Extended Experience (Extended Deep Dive) — ₹4,500 / person
-                        </option>
+                        {BOOKING_PACKAGES.map((pkg) => (
+                          <option key={pkg.value} value={pkg.value}>
+                            {pkg.label}
+                          </option>
+                        ))}
                       </select>
                       <div className="absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-black font-extrabold text-xs">
                         ▼
@@ -517,7 +532,7 @@ export default function BookingSection() {
                     )}
                   </div>
 
-                  {/* FIELD 5: Session — Required dropdown with Day and Afternoon options */}
+                  {/* FIELD 5: Session — Canonical Morning reporting window */}
                   <div className="space-y-1.5">
                     <label
                       htmlFor="booking-session"
@@ -537,14 +552,17 @@ export default function BookingSection() {
                           errors.session ? "border-[#fb4903] ring-2 ring-[#fb4903]/30" : "border-black"
                         } rounded-2xl shadow-[3px_3px_0px_#000000] focus:ring-2 focus:ring-[#ffd731] transition-all appearance-none cursor-pointer pr-10`}
                       >
-                        <option value="">Select Dive Session *</option>
-                        <option value="Day">Day Session (08:00 AM – 01:30 PM)</option>
-                        <option value="Afternoon">Afternoon Session (01:30 PM – 05:30 PM)</option>
+                        <option value={CANONICAL_BOOKING_SESSION}>
+                          {BOOKING_SESSION_LABEL}
+                        </option>
                       </select>
                       <div className="absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-black font-extrabold text-xs">
                         ▼
                       </div>
                     </div>
+                    <p className="text-black/75 text-[11px] font-semibold pt-0.5">
+                      {BOOKING_RETURN_NOTE}
+                    </p>
                     {errors.session && (
                       <p className="text-[#fb4903] text-[11px] font-bold flex items-center gap-1 pt-0.5">
                         <span>●</span> {errors.session}

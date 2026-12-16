@@ -142,7 +142,7 @@ export function InflatableRibbon({
  */
 export function DiverMaskSticker({
   className = "",
-  label = "PADI DIVE",
+  label = "NETRANI DIVE",
 }: {
   className?: string;
   label?: string;
@@ -221,7 +221,7 @@ export function StarfishSticker({
 export function DepthSticker({
   className = "",
   label,
-  depth = "30M DEPTH",
+  depth = "20–30M CERTIFIED",
 }: {
   className?: string;
   label?: string;
@@ -246,7 +246,7 @@ export function DepthSticker({
 
 export function CheckmarkSticker({
   className = "",
-  label = "PADI CERTIFIED",
+  label = "GUIDED SCUBA",
 }: {
   className?: string;
   label?: string;

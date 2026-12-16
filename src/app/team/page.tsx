@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import {
   InflatableRibbon,
@@ -8,14 +7,14 @@ import {
 } from "@/components/SlushElements";
 
 export const metadata: Metadata = {
-  title: "Our Team: PADI Certified Divemasters | Netrani Scuba",
+  title: "Our Team: Dive Guides & Boat Captains | Netrani Scuba",
   description:
-    "Meet the experienced PADI certified scuba instructors, divemasters, and boat captains at Netrani Scuba Dive.",
+    "Meet the experienced scuba dive guides, instructors, and boat captains at Netrani Scuba Dive.",
   keywords: [
     "Netrani Scuba Dive team",
-    "padi instructors murudeshwar",
+    "scuba instructors murudeshwar",
     "scuba diving team murudeshwara",
-    "certified divemasters netrani island",
+    "dive guides netrani island",
     "murudeshwar scuba guides",
     "safe scuba diving in murudeshwar",
   ],
@@ -23,9 +22,9 @@ export const metadata: Metadata = {
     canonical: "https://www.netraniscubadive.in/team",
   },
   openGraph: {
-    title: "Our Team: PADI Certified Divemasters | Netrani Scuba",
+    title: "Our Team: Dive Guides & Boat Captains | Netrani Scuba",
     description:
-      "Meet the experienced PADI certified scuba instructors, divemasters, and boat captains at Netrani Scuba Dive.",
+      "Meet the experienced scuba dive guides, instructors, and boat captains at Netrani Scuba Dive.",
     url: "https://www.netraniscubadive.in/team",
     siteName: "Netrani Scuba Dive",
     images: [
@@ -33,7 +32,7 @@ export const metadata: Metadata = {
         url: "/images/gallery/gallery-1.webp",
         width: 1200,
         height: 630,
-        alt: "PADI Certified Instructors and Guides at Netrani Scuba Dive",
+        alt: "Scuba Dive Guides and Boat Crew at Netrani Scuba Dive",
       },
     ],
     locale: "en_IN",
@@ -41,37 +40,29 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "PADI Certified Instructors & Guides | Netrani Scuba Dive",
+    title: "Scuba Dive Guides & Boat Crew | Netrani Scuba Dive",
     description:
-      "Meet the experienced PADI certified scuba instructors, divemasters, and boat captains at Netrani Scuba Dive.",
+      "Meet the experienced scuba dive guides, instructors, and boat captains at Netrani Scuba Dive.",
     images: ["/images/gallery/gallery-1.webp"],
   },
 };
 
 export default function Team() {
-  const members = [
+  const highlights = [
     {
-      name: "Captain Raghu",
-      role: "Lead Boat Captain",
-      desc: "With over 15 years of coastal maritime navigation between Murudeshwar beach and Netrani Island, Captain Raghu handles ocean crossings with deep local knowledge of Arabian Sea swells, weather patterns, and safe anchorage.",
-      image: "/images/gallery/gallery-7.jpg",
-      experience: "15+ Years at Sea",
+      badge: "Murudeshwar Desk",
+      title: "Harbor & Slot Coordination",
+      desc: "Contact our Murudeshwar dive desk before travel to check daily boat departures, confirm your Temple Main Road reporting point, and get current sea-condition updates.",
+      href: "/contact",
+      cta: "Contact Booking Desk →",
     },
     {
-      name: "Vikram Shenoy",
-      role: "PADI Master Scuba Diver Trainer",
-      desc: "With more than 3,000 logged dives, Vikram oversees instructor training, emergency first response protocols, and equipment inspection to ensure every dive adheres to global safety standards.",
-      image: "/images/gallery/gallery-8.jpg",
-      experience: "3,000+ Logged Dives",
+      badge: "Pre-Dive Protocol",
+      title: "Briefing & Safety Verification",
+      desc: "Before your dive, confirm guide assignments, age and medical eligibility rules (ages 10–59), scuba equipment briefings, and weather rescheduling policies directly.",
+      href: "/scuba-diving-murudeshwar",
+      cta: "Review Booking Checklist →",
     },
-    // Temporarily hidden: Pending verified photo asset (gallery-9.jpg returns 404)
-    // {
-    //   name: "Pooja Hegde",
-    //   role: "PADI Scuba Instructor",
-    //   desc: "Guiding first-time and beginner divers at Netrani across 5 active seasons, Pooja's patient orientation and reassuring underwater guidance help even hesitant non-swimmers dive with total confidence.",
-    //   image: "/images/gallery/gallery-9.jpg",
-    //   experience: "5+ Seasons at Netrani",
-    // },
   ];
 
   const jsonLd = [
@@ -80,23 +71,8 @@ export default function Team() {
       "@type": "AboutPage",
       "@id": "https://www.netraniscubadive.in/team/#aboutpage",
       "url": "https://www.netraniscubadive.in/team",
-      "name": "Meet the Team: PADI Certified Instructors & Guides",
-      "description": "Meet the experienced PADI certified scuba instructors, divemasters, and boat captains at Netrani Scuba Dive.",
-      "mainEntity": {
-        "@type": "ItemList",
-        "numberOfItems": members.length,
-        "itemListElement": members.map((m, idx) => ({
-          "@type": "ListItem",
-          "position": idx + 1,
-          "item": {
-            "@type": "Person",
-            "name": m.name,
-            "jobTitle": m.role,
-            "description": m.desc,
-            "image": `https://www.netraniscubadive.in${m.image}`,
-          },
-        })),
-      },
+      "name": "Dive Desk & Team Overview | Netrani Scuba Dive",
+      "description": "Coordination desk, pre-dive safety briefing, and local Murudeshwar support overview for Netrani Scuba Dive.",
     },
     {
       "@context": "https://schema.org",
@@ -156,41 +132,52 @@ export default function Team() {
         </div>
       </section>
 
-      {/* Team Cards — Paper White (#ffffff) Section */}
-      <section className="py-20 md:py-28 px-6 relative z-10 max-w-6xl mx-auto">
-        <div className="grid gap-8 md:grid-cols-3">
-          {members.map((m, idx) => {
+      {/* Factual Desk & Coordination Cards — Paper White (#ffffff) Section */}
+      <section className="py-20 md:py-28 px-6 relative z-10 max-w-5xl mx-auto">
+        <div className="grid gap-8 md:grid-cols-2">
+          {highlights.map((item, idx) => {
             return (
               <div
                 key={idx}
-                className="bg-white border border-black rounded-[28px] p-5 flex flex-col transition-all duration-300 hover:bg-[#d8efff] shadow-[4px_4px_0px_#000000] hover:shadow-[6px_6px_0px_#000000] hover:-translate-y-1"
+                className="bg-white border border-black rounded-[28px] p-7 md:p-8 flex flex-col justify-between transition-all duration-300 hover:bg-[#d8efff] shadow-[4px_4px_0px_#000000] hover:shadow-[6px_6px_0px_#000000] hover:-translate-y-1"
               >
-                <div className="h-72 relative rounded-[20px] overflow-hidden border border-black bg-[#e9e9e9] mb-5">
-                  <Image
-                    src={m.image}
-                    alt={`${m.name} - ${m.role} at Netrani Scuba Dive`}
-                    fill
-                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                    className="object-cover transition-transform duration-500 hover:scale-105"
-                  />
-                  <div className="absolute top-3.5 right-3.5 bg-[#ffd731] text-black border border-black px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-[0.032em] shadow-[2px_2px_0px_#000000]">
-                    {m.experience}
-                  </div>
+                <div className="space-y-4">
+                  <span className="inline-block text-xs font-bold uppercase tracking-[0.032em] px-3.5 py-1 bg-[#e9ccff] text-black border border-black rounded-full">
+                    {item.badge}
+                  </span>
+                  <h2 className="text-2xl font-bold text-black tracking-tight">{item.title}</h2>
+                  <p className="text-neutral-800 text-sm leading-relaxed font-medium">
+                    {item.desc}
+                  </p>
                 </div>
-                <div className="px-2 pb-2 flex-grow flex flex-col justify-between">
-                  <div className="space-y-3">
-                    <span className="inline-block text-xs font-bold uppercase tracking-[0.032em] px-3.5 py-1 bg-[#e9ccff] text-black border border-black rounded-full">
-                      {m.role}
-                    </span>
-                    <h2 className="text-2xl font-bold text-black tracking-tight">{m.name}</h2>
-                    <p className="text-neutral-800 text-sm leading-relaxed font-medium pt-1">
-                      {m.desc}
-                    </p>
-                  </div>
+                <div className="pt-6 mt-6 border-t border-black/15">
+                  <Link
+                    href={item.href}
+                    className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.032em] text-black hover:underline"
+                  >
+                    {item.cta}
+                  </Link>
                 </div>
               </div>
             );
           })}
+        </div>
+
+        <div className="mt-10 bg-[#ffd731]/25 border border-black rounded-[24px] p-6 md:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div className="space-y-1">
+            <h3 className="text-sm font-extrabold uppercase tracking-[0.032em] text-black">
+              Direct Murudeshwar Dive Desk
+            </h3>
+            <p className="text-xs text-black/80 font-medium">
+              Temple Main Road, Murudeshwar Beach • +91 74063 29777 • Individual crew profiles will return once verified portraits and records are published.
+            </p>
+          </div>
+          <a
+            href="tel:+917406329777"
+            className="slush-btn-black text-xs px-6 py-3 shrink-0"
+          >
+            Call Dive Desk →
+          </a>
         </div>
       </section>
     </main>

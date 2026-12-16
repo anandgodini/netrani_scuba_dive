@@ -21,7 +21,7 @@ export default function Gallery() {
     },
     {
       src: "/images/murudeshwara/netrani_island_scuba_diving.webp",
-      alt: "PADI certified dive instructor guiding a first-time scuba diver near Netrani coral reefs",
+      alt: "Dive guide assisting a first-time scuba diver near Netrani coral reefs",
       location: "Netrani Island, Murudeshwar",
       category: "divers",
     },
@@ -111,7 +111,7 @@ export default function Gallery() {
       "@id": "https://www.netraniscubadive.in/gallery/#imagegallery",
       "url": "https://www.netraniscubadive.in/gallery",
       "name": "Netrani Island Scuba Diving Underwater Gallery",
-      "description": "Real underwater photos and videos from our daily scuba diving trips with Netrani Scuba Dive at Netrani Island.",
+      "description": "Underwater scuba diving photographs of Netrani Island coral reefs, marine life, and beginner diving scenes.",
       "image": images.map((img) => ({
         "@type": "ImageObject",
         "url": `https://www.netraniscubadive.in${img.src}`,
@@ -164,7 +164,7 @@ export default function Gallery() {
         <div className="max-w-5xl mx-auto relative z-20 space-y-8">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-black text-black font-bold text-xs uppercase tracking-[0.032em] shadow-[3px_3px_0px_#000000]">
             <span className="w-2.5 h-2.5 rounded-full bg-[#55db9c] border border-black animate-pulse"></span>
-            <span>Real Photography Archive</span>
+            <span>Underwater Dive Photos</span>
           </div>
           
           <h1 className="font-lateral text-5xl sm:text-7xl md:text-8xl lg:text-[96px] font-extrabold tracking-tight leading-[0.80] text-black uppercase">
@@ -175,7 +175,7 @@ export default function Gallery() {
           </h1>
 
           <p className="text-black max-w-2xl mx-auto text-base md:text-lg font-medium leading-relaxed">
-            Explore real captures from our morning expeditions at Netrani Island with <strong className="text-black font-bold">Netrani Scuba Dive</strong>—including vibrant coral reef ecosystems, colorful marine life, and first-time diver milestones.
+            Browse underwater dive photos from Netrani Island—including coral reef formations, coastal marine life, and beginner scuba diving scenes.
           </p>
 
           {/* Filter Control — Pill with 1px Black Border & Tactile Shadow */}
