@@ -19,6 +19,239 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "first-time-scuba-diving-in-murudeshwar",
+    title: "First-Time Scuba Diving in Murudeshwar: Everything You Should Know Before Your Dive",
+    metaTitle: "Murudeshwar Scuba Dive: First-Time Diver's Complete Guide",
+    subtitle: "Planning your first underwater adventure? Scuba diving in Murudeshwar is an exciting way to explore the marine world around Netrani Island, Karnataka.",
+    description: "Planning a Murudeshwar scuba dive? Discover Netrani Island, beginner diving tips, safety guidelines, boat journey details and booking information.",
+    category: "Beginners",
+    tags: [
+      "Murudeshwar Scuba Dive",
+      "First-Time Scuba Diving",
+      "Beginner Scuba Diving",
+      "Netrani Island",
+      "Intro Scuba Try Dive",
+      "Scuba Diving Safety",
+    ],
+    readTime: "7 min read",
+    date: "17 Dec 2026",
+    coverImage: "/images/blog/scuba-instructor-hand-signal.jpg",
+    ogImage: "/images/og/netrani-diver-og.jpg",
+    faq: [
+      {
+        question: "Where can I experience scuba diving near Murudeshwar?",
+        answer: "Scuba diving trips from Murudeshwar take participants by boat to the diving areas around Netrani Island in the Arabian Sea.",
+      },
+      {
+        question: "Is scuba diving suitable for first-time divers?",
+        answer: "An introductory scuba experience is designed for eligible beginners. Participants must complete medical screening, understand the safety briefing and follow the dive guide's instructions.",
+      },
+      {
+        question: "What is the beginner scuba diving depth at Netrani Island?",
+        answer: "Beginner introductory experiences have a maximum planned depth of 12 metres. Actual depth depends on the dive plan, conditions and participant suitability.",
+      },
+      {
+        question: "What is the reporting time for scuba diving?",
+        answer: "The usual morning reporting window is 8:00 AM–9:00 AM. Follow the specific reporting instructions shared by the booking coordinator.",
+      },
+      {
+        question: "How long does the Murudeshwar scuba diving trip take?",
+        answer: "The boat crossing generally takes around 60–75 minutes each way. The expected return to Murudeshwar is approximately 2:30 PM–3:30 PM, subject to sea conditions and operations.",
+      },
+      {
+        question: "Does the ₹1,999 introductory package include underwater photos and videos?",
+        answer: "The listed ₹1,999 Intro Scuba Try Dive package includes complimentary HD underwater photos and videos. Check the current package details when submitting your booking enquiry.",
+      },
+      {
+        question: "Can non-swimmers try scuba diving?",
+        answer: "Swimming ability alone does not determine eligibility. Participants must disclose their swimming ability, complete medical screening and satisfy the operator's safety requirements.",
+      },
+      {
+        question: "How can I enquire about a scuba diving booking?",
+        answer: "You can submit an enquiry through the [Netrani Scuba Dive website](/contact). The booking coordinator will contact you regarding availability, reporting details and the advance payment process.",
+      },
+    ],
+    content: `Planning your first underwater adventure? Scuba diving in Murudeshwar is an exciting way to explore the marine world around Netrani Island, Karnataka. Whether you are travelling with friends, planning a family adventure or trying something completely new, a little preparation can make your experience more comfortable and enjoyable.
+
+Many travellers search for terms like "murdeshwar scub dive" when planning their underwater adventure. The experience generally takes place around Netrani Island, which is accessed by boat from the Murudeshwar coast.
+
+If this is your first dive, here is a practical guide covering what to expect, what to carry, how to prepare and what to check before booking.
+
+## 1. Where Does Scuba Diving in Murudeshwar Take Place?
+
+Murudeshwar is the coastal starting point for scuba diving trips to Netrani Island. Netrani is an island in the Arabian Sea known for its underwater marine environment.
+
+The diving experience involves travelling by boat from the Murudeshwar coast to the island's diving area. Once there, participants receive instructions and prepare for their underwater session.
+
+You can explore the available options on our [Murudeshwar scuba diving packages page](/scuba-diving-murudeshwar).
+
+## 2. What Happens During Your First Scuba Dive?
+
+If you have never scuba dived before, you might wonder what the experience involves. A typical introductory diving experience includes several stages.
+
+### Step 1: Morning Reporting
+
+Participants are generally asked to report between 8:00 AM and 9:00 AM. Arriving within the reporting window helps with the registration and preparation process.
+
+Follow the reporting instructions shared with you after your booking enquiry.
+
+### Step 2: Boat Journey to the Diving Area
+
+After the initial arrangements, participants travel by boat towards the Netrani Island diving area.
+
+The boat crossing generally takes around 60–75 minutes, depending on sea and weather conditions.
+
+Carry your essentials in a small bag and follow the crew's instructions during the journey.
+
+### Step 3: Safety Briefing and Equipment Preparation
+
+Before entering the water, participants receive instructions about the diving experience.
+
+The briefing helps first-time divers understand:
+
+* How to breathe through the scuba regulator.
+* How to communicate underwater using hand signals.
+* How to equalise ear pressure.
+* How to follow the dive guide's instructions.
+* How to respond if they feel uncomfortable.
+
+Listen carefully to the briefing. Never enter the water without understanding the instructions provided by your dive team.
+
+### Step 4: Underwater Experience
+
+During an introductory dive, a dive guide assists the participant underwater.
+
+Beginner experiences are limited to a maximum depth of 12 metres, subject to the dive plan and conditions. The actual depth and duration depend on safety considerations and individual comfort.
+
+You do not need previous scuba diving experience for an introductory dive, but you must complete the required medical screening and follow the operator's eligibility requirements.
+
+### Step 5: Return Journey
+
+After the diving activities, participants return by boat to Murudeshwar.
+
+The expected return is approximately 2:30 PM–3:30 PM, subject to sea conditions and operational arrangements. Avoid planning another important activity too close to the expected return time.
+
+## 3. What Should You Carry for Scuba Diving?
+
+Packing the right essentials can make your trip more comfortable.
+
+Here is a simple checklist:
+
+* Comfortable clothes for the boat journey.
+* An extra set of dry clothes.
+* Towel.
+* Personal toiletries.
+* Waterproof pouch for essential belongings.
+* Any necessary personal medication.
+* Valid identification, if requested during registration.
+* Drinking water for your journey, as advised by the operator.
+
+Avoid carrying unnecessary valuables. Follow the crew's instructions about where to keep personal belongings during the activity.
+
+## 4. Do You Need to Know Swimming Before Scuba Diving?
+
+Swimming ability and scuba diving are not the same thing. However, you should never assume that being a non-swimmer automatically makes you eligible for every diving activity.
+
+The operator must assess your medical fitness, comfort in the water and suitability for the activity.
+
+During an introductory experience, the dive guide provides assistance and instructions. Always disclose your swimming ability honestly and follow the operator's screening process.
+
+## 5. What Is the Maximum Diving Depth for Beginners?
+
+Depth depends on the type of diving experience.
+
+For introductory beginner packages, the maximum planned depth is 12 metres. Certified divers may be considered for dives around 20–30 metres, depending on their certification, experience, conditions and the operator's dive plan.
+
+Do not compare your dive with another participant's depth. A safe and comfortable experience is more important than reaching a particular number.
+
+## 6. What Is Included in the ₹1,999 Introductory Scuba Experience?
+
+The ₹1,999 Intro Scuba Try Dive package listed by Netrani Scuba Dive includes the introductory scuba experience and complimentary HD underwater photos and videos.
+
+Before making a payment, read the current package details and confirm the arrangements for your selected date.
+
+For complete information, visit our [Intro Scuba Diving package page](/intro-scuba-diving).
+
+Remember that package availability and boat operations can depend on weather and sea conditions.
+
+## 7. Important Safety Checks Before Booking
+
+Before confirming any scuba diving experience, take a few minutes to understand the safety arrangements.
+
+Consider these questions:
+
+* Will I receive a safety briefing before entering the water?
+* Who will guide me during the underwater experience?
+* What medical screening is required?
+* What happens if sea conditions are unsuitable?
+* What exactly is included in the package price?
+* How will my booking be confirmed?
+
+Scuba diving should never be rushed. Share relevant medical information honestly and follow the instructions of the diving team.
+
+The operator's stated participant age eligibility is 10–59 years. Participants aged 60 and above are not eligible for scuba diving with this operator. Minors require guardian consent, and all participants must complete medical screening.
+
+## 8. Best Way to Prepare for Your Murudeshwar Scuba Trip
+
+A few simple preparations can make your experience smoother:
+
+**Get enough rest:** Avoid beginning your trip feeling exhausted.
+
+**Eat appropriately:** Follow the operator's pre-activity food and health instructions.
+
+**Stay hydrated:** Drink sufficient water, especially during travel.
+
+**Arrive on time:** Follow the assigned morning reporting window.
+
+**Stay calm:** First-time divers may feel nervous. Listen to the briefing and communicate any discomfort to your guide.
+
+**Follow instructions:** Do not touch marine life, coral or underwater objects. Observe the marine environment responsibly.
+
+## 9. Plan Your Scuba Diving Experience with Netrani Scuba Dive
+
+If you are visiting Murudeshwar and want to experience the underwater world around Netrani Island, understanding the process before travelling can help you plan with confidence.
+
+Netrani Scuba Dive provides introductory scuba diving options for eligible first-time participants, along with packages for other diving experiences.
+
+Explore the [available scuba diving packages](/scuba-diving-murudeshwar) or visit our [contact page](/contact) to submit a booking enquiry.
+
+Our booking coordinator can help you understand boat availability, reporting instructions and the advance payment process.
+
+## Frequently Asked Questions
+
+### 1. Where can I experience scuba diving near Murudeshwar?
+Scuba diving trips from Murudeshwar take participants by boat to the diving areas around Netrani Island in the Arabian Sea.
+
+### 2. Is scuba diving suitable for first-time divers?
+An introductory scuba experience is designed for eligible beginners. Participants must complete medical screening, understand the safety briefing and follow the dive guide's instructions.
+
+### 3. What is the beginner scuba diving depth at Netrani Island?
+Beginner introductory experiences have a maximum planned depth of 12 metres. Actual depth depends on the dive plan, conditions and participant suitability.
+
+### 4. What is the reporting time for scuba diving?
+The usual morning reporting window is 8:00 AM–9:00 AM. Follow the specific reporting instructions shared by the booking coordinator.
+
+### 5. How long does the Murudeshwar scuba diving trip take?
+The boat crossing generally takes around 60–75 minutes each way. The expected return to Murudeshwar is approximately 2:30 PM–3:30 PM, subject to sea conditions and operations.
+
+### 6. Does the ₹1,999 introductory package include underwater photos and videos?
+The listed ₹1,999 Intro Scuba Try Dive package includes complimentary HD underwater photos and videos. Check the current package details when submitting your booking enquiry.
+
+### 7. Can non-swimmers try scuba diving?
+Swimming ability alone does not determine eligibility. Participants must disclose their swimming ability, complete medical screening and satisfy the operator's safety requirements.
+
+### 8. How can I enquire about a scuba diving booking?
+You can submit an enquiry through the [Netrani Scuba Dive website](/contact). The booking coordinator will contact you regarding availability, reporting details and the advance payment process.
+
+## Final Thoughts
+
+Your first scuba diving experience should be about discovering the underwater world safely and comfortably. Preparing in advance, understanding the boat journey, listening to the safety briefing and following your dive guide's instructions can help you enjoy the experience.
+
+If Murudeshwar is on your travel list, consider adding a Netrani Island scuba diving experience to your itinerary.
+
+**Explore the underwater world responsibly with Netrani Scuba Dive.**`,
+  },
+  {
     slug: "murudeshwar-scuba-dive-near-netrani-island",
     title: "Murudeshwar Scuba Dive Near Netrani Island: A Destination Guide for Travellers",
     metaTitle: "Murudeshwar Scuba Dive Near Netrani Island: Travel Guide",
