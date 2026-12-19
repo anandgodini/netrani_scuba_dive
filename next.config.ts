@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
+import { getMergeRedirects } from "./src/data/merge-redirects";
 
 const nextConfig: NextConfig = {
   compress: true,
+  skipTrailingSlashRedirect: true,
   images: {
     formats: ["image/avif", "image/webp"],
     deviceSizes: [640, 750, 828, 1080, 1200, 1920],
@@ -35,6 +37,7 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      ...getMergeRedirects(),
       {
         source: "/:path*",
         has: [
@@ -269,6 +272,11 @@ const nextConfig: NextConfig = {
       {
         source: "/blog/murudeshwar-scuba-diving-operator",
         destination: "/blog/murudeshwar-scuba-diving-complete-guide-netrani-island",
+        permanent: true,
+      },
+      {
+        source: "/:path+/",
+        destination: "/:path+",
         permanent: true,
       },
     ];
